@@ -1,0 +1,76 @@
+{
+  "title": "Neutral consonants: b, f, l, m, p, s, v, z",
+  "topic": "Pronunciation",
+  "intro": "{Hezký den!} You already know two groups of Czech consonants. After the hard ones we write {y}, after the soft ones we write {i}. Today you meet the third and last group: the <b>neutral consonants</b>, in Czech {obojetné souhlásky}. The good news: they sound almost exactly like in English. The only tricky part is spelling, because after them we can write both {i} and {y}.",
+  "goals": [
+    "The eight neutral consonants: {b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}",
+    "The three consonant groups and which i or y follows them",
+    "Small pronunciation details that make you sound more Czech",
+    "Useful everyday words for each letter"
+  ],
+  "sections": [
+    {
+      "h": "Three groups of consonants",
+      "html": "<table><thead><tr><th>Group</th><th>Letters</th><th>After them we write</th></tr></thead><tbody><tr><td>Hard ({tvrdé})</td><td>{h}, {ch}, {k}, {r}, {d}, {t}, {n}</td><td>{y}, {ý}</td></tr><tr><td>Soft ({měkké})</td><td>{ž}, {š}, {č}, {ř}, {c}, {j}, {ď}, {ť}, {ň}</td><td>{i}, {í}</td></tr><tr><td>Neutral ({obojetné})</td><td>{b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}</td><td>both {i} and {y}</td></tr></tbody></table><p>The Czech word {obojetný} means “two-sided”: these consonants can go both ways. Czech children learn the group as a short chant, in this exact order: {b, f, l, m, p, s, v, z}. Say it aloud a few times and you will remember it too.</p>"
+    },
+    {
+      "h": "{I} or {y}? Both are possible",
+      "html": "<p>After a neutral consonant, some words are written with {i} and some with {y}. In speech you hear <b>no difference</b>: {i} and {y} sound exactly the same. So this is only a question of spelling.</p><ul><li>{být} — to be, and {bít} — to beat: they sound the same.</li><li>{mýt} — to wash, and {mít} — to have: they sound the same.</li><li>{syn} — son, {sýr} — cheese, but {síla} — strength.</li><li>{byt} — flat, apartment, but {pivo} — beer.</li></ul><div class=\"tip\">Czech schoolchildren learn lists of words where {y} comes after a neutral consonant. They are called {vyjmenovaná slova}, “the listed words”. You don't need to learn these lists now. Simply learn the spelling of each new word together with its meaning, and the pattern will grow by itself.</div>"
+    },
+    {
+      "h": "Pronunciation: easy, with a few details",
+      "html": "<p>These eight letters sound practically like in English. A few small details help you sound natural:</p><ul><li>{p} is said <b>without a puff of air</b>. Hold your hand in front of your mouth: in English “pet” you feel air, in Czech {pes} — dog, you should feel almost nothing.</li><li>{l} is always the light l of “leaf”, never the dark l of “milk” or “full”. Keep it light in {film} and {velký}.</li><li>{s} is always the sharp s of “sun”, never a z sound like in “rose”. So {prosím} — please, has a clear s.</li><li>{z} is always the buzzing z of “zoo”: {zima}, {zelený}.</li><li>{v} is always a real v, never w: {voda} — water.</li><li>{f} appears mostly in international words: {film}, {farma}, {fotka}.</li><li>{m} is the same as in English: {máma} — mum.</li></ul><div class=\"tip\">Two listening hints. First, {sedm} — seven, and {osm} — eight, are normally pronounced with a small vowel before the m, like “sedum” and “osum”. Second, at the end of a word {b} sounds like {p}, {v} like {f} and {z} like {s}: {chléb} — bread sounds like “chlép”, {lev} — lion sounds like “lef”.</div>"
+    },
+    {
+      "h": "Words for each letter",
+      "html": "<p>Read every word aloud and repeat it after the Czech voice.</p><ul><li><b>B</b>: {budu} — I will be, {bota} — shoe, {byt} — flat, {bratr} — brother</li><li><b>F</b>: {film} — film, movie, {fialový} — purple, violet, {fotka} — photo, {farma} — farm</li><li><b>L</b>: {léto} — summer, {levný} — cheap, {lékárna} — pharmacy, {lépe} — better</li><li><b>M</b>: {doma} — at home, {potom} — then, later, {máma} — mum, {modrý} — blue</li><li><b>P</b>: {pátek} — Friday, {pes} — dog, {proč} — why, {Praha} — Prague</li><li><b>S</b>: {sedm} — seven, {prosím} — please, {slunce} — sun, {syn} — son</li><li><b>V</b>: {velký} — big, {voda} — water, {venku} — outside, {káva} — coffee</li><li><b>Z</b>: {brzy} — soon, early, {zima} — winter, cold, {zelený} — green, {zítra} — tomorrow</li></ul><div class=\"tip\">{zima} means winter, and it is also used for cold weather: {Je zima.} — It is cold.</div>"
+    },
+    {
+      "h": "Read aloud",
+      "html": "<ul><li>{Zítra budu doma.} — Tomorrow I will be at home.</li><li>{Venku je zima.} — It is cold outside.</li><li>{Kávu, prosím.} — A coffee, please.</li><li>{V pátek jedu do Prahy.} — On Friday I am going to Prague.</li><li>{Proč je pes venku?} — Why is the dog outside?</li></ul>"
+    }
+  ],
+  "vocab": [
+    ["bota", "shoe", ""],
+    ["byt", "flat, apartment", "written with {y}"],
+    ["fotka", "photo", ""],
+    ["fialový", "purple, violet", ""],
+    ["léto", "summer", ""],
+    ["levný", "cheap", ""],
+    ["doma", "at home", ""],
+    ["máma", "mum", ""],
+    ["modrý", "blue", ""],
+    ["pátek", "Friday", ""],
+    ["pes", "dog", ""],
+    ["proč", "why", ""],
+    ["sedm", "seven", "sounds like “sedum”"],
+    ["prosím", "please", ""],
+    ["syn", "son", ""],
+    ["velký", "big", ""],
+    ["voda", "water", ""],
+    ["káva", "coffee", ""],
+    ["zelený", "green", ""],
+    ["zítra", "tomorrow", ""]
+  ],
+  "summary": "<ul><li>Neutral consonants: {b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}, in Czech {obojetné souhlásky}.</li><li>After them we write {i} or {y}, depending on the word. Both sound the same.</li><li>Pronunciation is like English: {p} without a puff of air, light {l}, sharp {s}, real {v}.</li><li>Hard consonants take {y}, soft ones take {i}, neutral ones take both.</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "What do we call the group {b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}?", "options": ["Neutral consonants", "Hard consonants", "Soft consonants"], "answer": 0, "explain": "In Czech: {obojetné souhlásky}."},
+    {"type": "choice", "q": "After a neutral consonant you can write…", "options": ["only {i}", "only {y}", "both {i} and {y}"], "answer": 2, "shuffle": false},
+    {"type": "choice", "q": "Which consonant is neutral?", "options": ["{k}", "{č}", "{v}", "{ň}"], "answer": 2},
+    {"type": "choice", "q": "Which letter is <b>not</b> neutral?", "options": ["{b}", "{m}", "{z}", "{r}"], "answer": 3, "explain": "{r} is a hard consonant."},
+    {"type": "choice", "q": "Do {být} and {bít} sound different?", "options": ["No, they sound the same", "Yes, {y} sounds different from {i}"], "answer": 0, "shuffle": false, "explain": "{i} and {y} sound the same. The difference is only in spelling."},
+    {"type": "choice", "q": "How does the Czech {l} sound in {film}?", "options": ["Light, like the l in “leaf”", "Dark, like the l in “milk”"], "answer": 0, "shuffle": false},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "pes", "options": ["{pátek}", "{pes}", "{proč}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "voda", "options": ["{voda}", "{doma}", "{bota}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "zítra", "options": ["{zima}", "{zelený}", "{zítra}"], "answer": 2},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "slunce", "options": ["{sedm}", "{prosím}", "{slunce}"], "answer": 2},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "levný", "options": ["{léto}", "{levný}", "{lépe}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "fotka", "options": ["{farma}", "{fotka}", "{fialový}"], "answer": 1},
+    {"type": "match", "q": "Match the Czech word with its meaning.", "pairs": [["pes", "dog"], ["voda", "water"], ["káva", "coffee"], ["pátek", "Friday"], ["syn", "son"], ["bota", "shoe"]]},
+    {"type": "match", "q": "Match the adjectives.", "pairs": [["velký", "big"], ["levný", "cheap"], ["modrý", "blue"], ["zelený", "green"], ["fialový", "purple"]]},
+    {"type": "choice", "q": "What does {Venku je zima.} mean?", "options": ["It is cold outside.", "Tomorrow is winter.", "The water is outside."], "answer": 0},
+    {"type": "type", "q": "Type the Czech word for “please”.", "answer": ["prosím"]},
+    {"type": "type", "q": "Type the Czech name of the city Prague.", "answer": ["Praha"]},
+    {"type": "type", "q": "Type the Czech word for “seven”.", "answer": ["sedm"], "explain": "Written {sedm}, usually said like “sedum”."}
+  ]
+}

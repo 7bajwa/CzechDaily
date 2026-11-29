@@ -1,0 +1,84 @@
+{
+  "title": "The Czech alphabet: an overview",
+  "topic": "Letters and sounds",
+  "intro": "{Dobré ráno!} Today you meet the whole Czech alphabet. Czech uses the same Latin letters as English, but some letters carry small marks above them, and these marks change the sound. Some familiar letters are also pronounced differently from English. This lesson is an <b>overview</b>: you do not need to remember every letter or every word today. In the next lessons we go through the vowels and the consonants group by group, slowly and with lots of practice.",
+  "goals": [
+    "How the Czech alphabet is built: 42 letters, including {ch}",
+    "The three small marks: {háček}, {čárka} and {kroužek}",
+    "One or two example words for every letter",
+    "The five sounds English speakers must watch: {c}, {j}, {ch}, {r} and {ř}"
+  ],
+  "sections": [
+    {
+      "h": "How the Czech alphabet works",
+      "html": "<p>The Czech alphabet has <b>42 letters</b>. Most of them look exactly like English letters. The rest are letters with a small mark above them. There are three marks:</p><ul><li>The <b>hook</b>, in Czech {háček}, as in {č}, {š}, {ž}, {ř}, {ň}, {ě}. It changes the sound: {c} is “ts”, but {č} is “ch” as in “chip”.</li><li>The <b>stick</b>, in Czech {čárka}, as in {á}, {é}, {í}, {ó}, {ú}, {ý}. It makes a vowel <b>long</b>.</li><li>The <b>ring</b>, in Czech {kroužek}, used only on {ů}. It also means a long vowel.</li></ul><p>On the small letters {ď} and {ť} the hook looks like a little apostrophe: {teď}, {ať}. It is still a hook.</p><p>One more surprise: {ch} counts as <b>one letter</b>. In the dictionary it comes after {h}, not inside {c}. So the word {chléb} is found after all the words that begin with {h}.</p><div class=\"tip\"><b>Good news:</b> Czech is written almost exactly as it is spoken. Every letter has one main sound, and you pronounce every letter you see. Once you know the letters, you can read any Czech word aloud.</div>"
+    },
+    {
+      "h": "The vowels at a glance",
+      "html": "<p>Czech has five basic vowel sounds, and each can be short or long. The long ones carry a stick or a ring.</p><table><thead><tr><th>Short</th><th>Long</th><th>Sound hint</th></tr></thead><tbody><tr><td>{a}</td><td>{á}</td><td>short like “u” in “cup”, long like “a” in “father”</td></tr><tr><td>{e}</td><td>{é}</td><td>like “e” in “bed” — never like “ee”</td></tr><tr><td>{i}, {y}</td><td>{í}, {ý}</td><td>short like “i” in “bit”, long like “ee” in “see”</td></tr><tr><td>{o}</td><td>{ó}</td><td>like “o” in British “hot”</td></tr><tr><td>{u}</td><td>{ú}, {ů}</td><td>short like “oo” in “book”, long like “oo” in “food”</td></tr></tbody></table><p>{I} and {y} sound exactly the same. The letter {ě} is a special kind of {e}; it gets its own lesson later. Tomorrow's lesson is all about vowels.</p>"
+    },
+    {
+      "h": "Letters A to H",
+      "html": "<table><thead><tr><th>Letter</th><th>Sound</th><th>Examples</th></tr></thead><tbody><tr><td>{a}</td><td>short, like “u” in “cup”</td><td>{ano} yes, {Asie} Asia, {ale} but</td></tr><tr><td>{b}</td><td>as in English</td><td>{bydlet} to live, {boty} shoes, {banán} banana</td></tr><tr><td>{c}</td><td>always “ts” as in “cats”</td><td>{cukr} sugar, {cibule} onion, {celý} whole</td></tr><tr><td>{č}</td><td>“ch” as in “chip”</td><td>{Česko} Czechia, {číslo} number, {červený} red</td></tr><tr><td>{d}</td><td>as in English</td><td>{dort} cake, {den} day, {drahý} expensive</td></tr><tr><td>{ď}</td><td>soft d, a bit like “d” in British “duty”</td><td>{teď} now, {pojď} come!</td></tr><tr><td>{e}</td><td>“e” in “bed”</td><td>{Evropa} Europe, {den} day</td></tr><tr><td>{f}</td><td>as in English</td><td>{fotka} photo, {fialový} purple, {farma} farm</td></tr><tr><td>{g}</td><td>always hard, as in “go”</td><td>{gril} grill, {gorila} gorilla, {alergie} allergy</td></tr><tr><td>{h}</td><td>a voiced, breathy h, never silent</td><td>{hlava} head, {noha} leg, {hranolky} French fries</td></tr></tbody></table><p>How do {d} and {ď} differ? For {d}, the tip of your tongue quickly touches the ridge just behind your upper teeth. For {ď}, the middle of your tongue presses flat against the roof of your mouth. You will practise this in a later lesson.</p><p>Notice that {Evropa} is not “Europe”: the letters {e} and {v} are read just as they are written.</p>"
+    },
+    {
+      "h": "Letters CH to Ň",
+      "html": "<table><thead><tr><th>Letter</th><th>Sound</th><th>Examples</th></tr></thead><tbody><tr><td>{ch}</td><td>like “ch” in Scottish “loch” or German “Bach”</td><td>{ucho} ear, {chléb} bread, {chodit} to walk</td></tr><tr><td>{i}</td><td>“i” in “bit”</td><td>{Indie} India, {internet} internet, {energie} energy</td></tr><tr><td>{j}</td><td>always “y” as in “yes”, never “j” as in “jam”</td><td>{já} I, {jeden} one, {jogurt} yogurt</td></tr><tr><td>{k}</td><td>as in English, but without a puff of air</td><td>{kakao} cocoa, {kari} curry, {káva} coffee</td></tr><tr><td>{l}</td><td>a clear l, as in “leaf”</td><td>{levný} cheap, {levý} left, {limeta} lime</td></tr><tr><td>{m}</td><td>as in English</td><td>{místo} place, {mám} I have, {meloun} melon</td></tr><tr><td>{n}</td><td>as in English</td><td>{ne} no, not, {nos} nose, {noc} night</td></tr><tr><td>{ň}</td><td>soft n, like “ny” in “canyon”</td><td>{Plzeň} Pilsen, {kůň} horse</td></tr></tbody></table><p>{Plzeň} is a city in the west of the Czech Republic. It is famous for its beer, and the beer is named after the city.</p>"
+    },
+    {
+      "h": "Letters O to Ť",
+      "html": "<table><thead><tr><th>Letter</th><th>Sound</th><th>Examples</th></tr></thead><tbody><tr><td>{o}</td><td>“o” in British “hot”</td><td>{oko} eye, {oliva} olive, {ovoce} fruit</td></tr><tr><td>{p}</td><td>as in English, but without a puff of air</td><td>{Praha} Prague, {práce} work, {pas} passport</td></tr><tr><td>{q}</td><td>“kv”; only in a few foreign names</td><td>—</td></tr><tr><td>{r}</td><td>rolled or tapped with the tip of the tongue</td><td>{ryba} fish, {rychlý} fast, {ruka} hand</td></tr><tr><td>{ř}</td><td>a rolled r and “zh” at the same time</td><td>{tři} three, {pepř} pepper, {středa} Wednesday</td></tr><tr><td>{s}</td><td>always “s” as in “see”, never “z”</td><td>{sedm} seven, {syn} son, {sestra} sister</td></tr><tr><td>{š}</td><td>“sh” as in “ship”</td><td>{šest} six, {široký} wide, {lepší} better</td></tr><tr><td>{t}</td><td>as in English, but without a puff of air</td><td>{tady} here, {tam} there, {to} it, that</td></tr><tr><td>{ť}</td><td>soft t, a bit like “t” in British “tune”</td><td>{ať} let, may, {chuť} taste</td></tr></tbody></table><p>{Ř} is famous as the most difficult Czech sound, and even Czech children learn it last. Don't worry about it now; it has its own lesson later.</p>"
+    },
+    {
+      "h": "Letters U to Ž",
+      "html": "<table><thead><tr><th>Letter</th><th>Sound</th><th>Examples</th></tr></thead><tbody><tr><td>{u}</td><td>“oo” in “book”</td><td>{ruka} hand, {ulice} street, {učit se} to learn</td></tr><tr><td>{v}</td><td>as in English</td><td>{vejce} egg, {voda} water, {vidím} I see</td></tr><tr><td>{w}</td><td>like {v}; only in foreign words</td><td>{wasabi} wasabi</td></tr><tr><td>{x}</td><td>“ks”; rare, mostly in foreign words</td><td>{taxi} taxi</td></tr><tr><td>{y}</td><td>exactly like {i}</td><td>{ty} you (informal), {vy} you (formal or plural), {my} we</td></tr><tr><td>{z}</td><td>“z” as in “zoo”</td><td>{zima} winter, {zítra} tomorrow, {zebra} zebra</td></tr><tr><td>{ž}</td><td>like “s” in “pleasure”</td><td>{žirafa} giraffe, {židle} chair, {žlutý} yellow</td></tr></tbody></table><p>The Czech name of the letter W is {dvojité vé}, which means “double V”. The letter Y is called {ypsilon}.</p>"
+    },
+    {
+      "h": "Five sounds to watch",
+      "html": "<p>Most Czech letters are easy for English speakers. These five need special attention from the very first day:</p><ul><li>{c} is always “ts”: {cukr} sounds like “tsukr”. It is never “k” or “s”.</li><li>{j} is always “y” as in “yes”: {jogurt}, {já}.</li><li>{ch} is the rough sound in Scottish “loch”: {chléb}, {ucho}.</li><li>{r} is rolled or tapped with the tip of the tongue, like in Spanish or Scottish English: {ryba}, {ruka}.</li><li>{ř} is a rolled r mixed with “zh”: {tři}, {středa}.</li></ul><div class=\"tip\"><b>Also remember:</b> {g} is always hard as in “go”, {h} is never silent, and {s} is never “z”. And {e} at the end of a word is always pronounced: {cibule} has three syllables.</div>"
+    }
+  ],
+  "vocab": [
+    ["ano", "yes", ""],
+    ["ne", "no, not", ""],
+    ["cukr", "sugar", "{c} = “ts”"],
+    ["Česko", "Czechia", ""],
+    ["den", "day", ""],
+    ["teď", "now", ""],
+    ["hlava", "head", ""],
+    ["chléb", "bread", "{ch} as in “loch”"],
+    ["já", "I", "{j} = “y”"],
+    ["káva", "coffee", ""],
+    ["ryba", "fish", "rolled {r}"],
+    ["tři", "three", "{ř}"],
+    ["šest", "six", ""],
+    ["tady", "here", ""],
+    ["tam", "there", ""],
+    ["voda", "water", ""],
+    ["zítra", "tomorrow", ""],
+    ["žlutý", "yellow", ""],
+    ["háček", "hook (ˇ)", "{č}, {š}, {ž}…"],
+    ["čárka", "stick (´), long vowel", "{á}, {é}, {í}…"]
+  ],
+  "summary": "<ul><li>The Czech alphabet has 42 letters; {ch} is one letter and comes after {h}.</li><li>The hook ({háček}) changes the sound; the stick ({čárka}) and the ring ({kroužek}) make a vowel long.</li><li>Czech is read as it is written, and every letter is pronounced.</li><li>Watch out: {c} = “ts”, {j} = “y”, {ch} as in “loch”, rolled {r}, and the special {ř}.</li><li>This was an overview. The next lessons cover each group of letters in detail.</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "How many letters does the Czech alphabet have?", "options": ["26", "42", "33"], "answer": 1, "shuffle": false},
+    {"type": "choice", "q": "How is the letter {c} pronounced, for example in {cukr}?", "options": ["Like “k” in “cat”", "Like “ts” in “cats”", "Like “s” in “see”"], "answer": 1, "explain": "{c} is always “ts”."},
+    {"type": "choice", "q": "How is the letter {j} pronounced, for example in {jogurt}?", "options": ["Like “j” in “jam”", "Like “y” in “yes”", "Like “h” in “hat”"], "answer": 1},
+    {"type": "choice", "q": "Which of these is <b>one</b> letter in Czech, even though it is written with two characters?", "options": ["{ch}", "{st}", "{ou}"], "answer": 0, "explain": "{ch} is one letter and comes after {h} in the alphabet."},
+    {"type": "choice", "q": "What does the stick above a vowel, as in {á}, mean?", "options": ["The vowel is stressed", "The vowel is long", "The vowel is silent"], "answer": 1, "explain": "The {čárka} means a long vowel."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "ryba", "options": ["{ruka}", "{ryba}", "{rok}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "chléb", "options": ["{hlava}", "{káva}", "{chléb}"], "answer": 2},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "šest", "options": ["{šest}", "{sedm}", "{sestra}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "cibule", "options": ["{celý}", "{cukr}", "{cibule}"], "answer": 2},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "židle", "options": ["{zima}", "{židle}", "{zítra}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "tři", "options": ["{tři}", "{ty}", "{tady}"], "answer": 0},
+    {"type": "choice", "q": "Which word begins with the sound “zh”, like “s” in “pleasure”?", "options": ["{zima}", "{žlutý}", "{sestra}"], "answer": 1},
+    {"type": "choice", "q": "In the dictionary, where do you find words that begin with {ch}?", "options": ["Among the words with {c}", "After all the words with {h}", "At the very end"], "answer": 1, "shuffle": false},
+    {"type": "match", "q": "Match the Czech word with its meaning.", "pairs": [["voda", "water"], ["chléb", "bread"], ["ryba", "fish"], ["tři", "three"], ["žlutý", "yellow"], ["hlava", "head"]]},
+    {"type": "choice", "q": "Which letter is known as the hardest Czech sound?", "options": ["{š}", "{ř}", "{č}"], "answer": 1},
+    {"type": "type", "q": "Type the Czech word for “yes”.", "answer": ["ano"]},
+    {"type": "type", "q": "Type the Czech word for “water”.", "answer": ["voda"]},
+    {"type": "type", "q": "Type the Czech number “three”. It contains the letter {ř}.", "answer": ["tři"], "explain": "{tři}"}
+  ]
+}

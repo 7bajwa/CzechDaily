@@ -1,0 +1,126 @@
+{
+  "01": {
+    "title": "Greetings",
+    "text": "Welcome to the course of Czech language. First lesson is about greetings. In Czech we have formal and informal language and greetings are different.",
+    "videos": ["gP5pFyQlHsI"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSdU8k49sHE9tTbVC3X8BrGzeDop9bNMXD0b9W4MP748Cns7Bg/viewform"],
+    "links": []
+  },
+  "02": {
+    "title": "How to say YOU",
+    "text": "Second lesson of this course is about YOU. How to tell YOU in Czech? It would be different in formal and informal language.",
+    "videos": ["R3ysze2Xhis"],
+    "exerciseVideos": [],
+    "forms": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSe6_TiUHWGKghOJLnn1_frH56JJFXegy1OKq3D6_LZPMcIJkQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSe1tlblpjzbfIqeNHyWDHnI9u1Lw_5hyES3pD0SjmULlvzabQ/viewform"
+    ],
+    "links": []
+  },
+  "03": {
+    "title": "Czech names and titles",
+    "text": "This lesson is about Czech names and titles.",
+    "videos": ["yVXgVCYxJR8"],
+    "exerciseVideos": [],
+    "forms": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSe8QRFjeo2nSGwwfeChquy_aTMP84_WAgjjPEX6-RVT-2CroQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSe_OwVyVEUqmoS_YeB0a4jwsBRVtZLuMCkO07mfjXJRDKOBfQ/viewform"
+    ],
+    "links": []
+  },
+  "04": {
+    "title": "Personal pronouns",
+    "text": "This lesson is about personal pronouns - words like I, you, he, they.",
+    "videos": ["qnFIv3LIP7M"],
+    "exerciseVideos": [],
+    "forms": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSfjbGNtmHnZ4JmkplCHXu47eX92WyMJmg5HZSJF7UBW3ov98g/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdbsp_bvVtASaaIJK9G_dFz0-IsasYBSTShSDKsRJEeeOnqIg/viewform"
+    ],
+    "links": [{"label": "Course playlist on YouTube", "url": "https://www.youtube.com/playlist?list=PLar6A6Tp7_f6vAcc-7YePDJKwuXAALr9E"}]
+  },
+  "05": {
+    "title": "The Czech alphabet",
+    "text": "Czech alphabet uses similar letters like English, but some of them have small symbols above and those symbols change pronunciation. This lesson is mainly for information. You need not learn all letters and all words. A few next lessons will be about different groups of letters. This lesson has no exercise.",
+    "videos": ["Y12IZ2bBPx8"],
+    "exerciseVideos": [],
+    "forms": [],
+    "links": [{"label": "Czech orthography (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Czech_orthography#Alphabet"}]
+  },
+  "06": {
+    "title": "Vowels",
+    "text": "Today we will talk about Czech vowels. They are very similar like in English. But there is one difference - we use small stick or circle above the letter. It indicates long letter.",
+    "videos": ["RGDOJGE6xwg"],
+    "exerciseVideos": ["01vOREpk0wA"],
+    "forms": [],
+    "links": []
+  },
+  "07": {
+    "title": "Hard consonants",
+    "text": "This minilesson is about hard consonants.",
+    "videos": ["pg7TgBEMtIU"],
+    "exerciseVideos": ["vVT8bgJYeOo"],
+    "forms": [],
+    "links": [{"label": "Lesson video on Canva", "url": "https://www.canva.com/design/DAF_Cz1LyDo/_aiTR6xSegkzkEjbZFum5A/watch"}]
+  },
+  "08": {
+    "title": "Soft consonants",
+    "text": "This lesson is about soft consonants. All consonants with small hook above them belong to this group.",
+    "videos": ["_S-M_Ot9Yjk"],
+    "exerciseVideos": [],
+    "forms": [],
+    "links": [{"label": "Exercise on Canva", "url": "https://www.canva.com/design/DAF_HF9hfUM/M-rMsv7WECQaCOVtTmAGIQ/view"}]
+  },
+  "09": {
+    "title": "Neutral consonants",
+    "text": "Today we will talk about neutral consonants.",
+    "videos": ["JCzCmoQKsIA"],
+    "exerciseVideos": ["BxehdzQXf2M"],
+    "forms": [],
+    "links": []
+  },
+  "10": {
+    "title": "The letter E and Ě",
+    "text": "This lesson is about E, because its pronunciation is not easy. Especially E with hook.",
+    "videos": ["fuC1V3GCjtk"],
+    "exerciseVideos": ["FCcj6j2OTxc"],
+    "forms": [],
+    "links": []
+  },
+  "12": {
+    "title": "Gender (1)",
+    "text": "Today we start with new topic: gender. In Czech everything has a gender - on, ona, ono (he, she, it). How to identify correct gender? We have to look at last letter of the word.",
+    "videos": ["BaGRp8CQz4Y"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSfnS7wpoiz0Z7pyWgaOMhD5Zm09WroIOacFen0jDL9_m4u38A/viewform"],
+    "links": []
+  },
+  "13": {
+    "title": "Gender (2)",
+    "text": "Today we will go on with gender.",
+    "videos": ["V9vXAJzLOMo"],
+    "exerciseVideos": [],
+    "forms": [
+      "https://docs.google.com/forms/d/e/1FAIpQLScXZ_BCxRcfS0QrVIryvVUHjDOH-mp7W5zCumFQ_33TA5qcOg/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLScewvoFzDbePU13_Rvh8J8jHq6KPQBhN8uEOd2ZhJnNBEEDEw/viewform"
+    ],
+    "links": []
+  },
+  "15": {
+    "title": "Gender review",
+    "text": "In this lesson we will repeat everything what we have learned about gender.",
+    "videos": ["-XClLy1Mohs"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSc0PrrO5Mvbyl8XXwVniOCUCH82vrzhz1AArtoE4x3kgAxnYQ/viewform"],
+    "links": []
+  },
+  "16": {
+    "title": "20 common words",
+    "text": "In this lesson we will learn 20 common words. In the exercise you will have a new type of task: you should write words. It is not easy but I hope you will manage that.",
+    "videos": ["_MhbXJIyXoM"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSd7-Fe9T6BGYpwhr88SbLn8M_4kklYtCoRopUx-FkrqMbygCA/viewform"],
+    "links": []
+  }
+}

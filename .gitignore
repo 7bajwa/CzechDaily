@@ -1,0 +1,6 @@
+# Raw downloaded course material (videos, transcripts, form dumps) stays local.
+sources/
+emails/
+__pycache__/
+# Rendered lesson videos are large; publish them separately (YouTube / release assets).
+video/

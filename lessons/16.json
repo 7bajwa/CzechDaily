@@ -1,0 +1,77 @@
+{
+  "title": "20 common words and their gender",
+  "topic": "Everyday vocabulary",
+  "intro": "{Dobrý den!} In the last few lessons you learned rules that help you guess the gender of a noun from its ending. Unfortunately, the rules don't cover everything: many Czech nouns have other endings, and you simply have to learn their gender word by word. So today you will learn about twenty very common words that you see and use every day: things on the table, places in town and things in nature. For each one, learn the gender too.",
+  "goals": [
+    "Learn twenty everyday words: knife, fork, spoon, mug, plate, tea and more",
+    "Learn each word with its gender: {ten}, {ta} or {to}",
+    "Notice words that break the rules, such as {noc} and {dveře}",
+    "Practise writing the words in Czech, with the correct accents"
+  ],
+  "sections": [
+    {
+      "h": "On the table",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{nůž}</td><td>knife</td><td>masculine – {ten nůž}</td></tr><tr><td>{vidlička}</td><td>fork</td><td>feminine – {ta vidlička}</td></tr><tr><td>{lžíce}</td><td>spoon</td><td>feminine – {ta lžíce}</td></tr><tr><td>{lžička}</td><td>teaspoon</td><td>feminine – {ta lžička}</td></tr><tr><td>{talíř}</td><td>plate</td><td>masculine – {ten talíř}</td></tr><tr><td>{hrnek}</td><td>mug</td><td>masculine – {ten hrnek}</td></tr><tr><td>{čaj}</td><td>tea</td><td>masculine – {ten čaj}</td></tr></tbody></table><div class=\"tip\">{lžička} is a small {lžíce}. The ending <b>-ička</b> often makes things small, and words with it are feminine: {lžička}, {vidlička}, {sklenička}.</div>"
+    },
+    {
+      "h": "In town",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{park}</td><td>park</td><td>masculine – {ten park}</td></tr><tr><td>{chodník}</td><td>pavement, sidewalk</td><td>masculine – {ten chodník}</td></tr><tr><td>{přechod}</td><td>pedestrian crossing</td><td>masculine – {ten přechod}</td></tr></tbody></table><p>These three follow the rules you know: -k and -d are masculine. The full name of a zebra crossing is {přechod pro chodce}, a crossing for pedestrians, but people usually just say {přechod}.</p>"
+    },
+    {
+      "h": "Nature, home and seasons",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{oheň}</td><td>fire</td><td>masculine – {ten oheň}</td></tr><tr><td>{květina}</td><td>flower</td><td>feminine – {ta květina}</td></tr><tr><td>{řeka}</td><td>river</td><td>feminine – {ta řeka}</td></tr><tr><td>{voda}</td><td>water</td><td>feminine – {ta voda}</td></tr><tr><td>{zima}</td><td>winter</td><td>feminine – {ta zima}</td></tr><tr><td>{zahrada}</td><td>garden</td><td>feminine – {ta zahrada}</td></tr><tr><td>{noc}</td><td>night</td><td>feminine – {ta noc}</td></tr><tr><td>{moře}</td><td>sea</td><td>neuter – {to moře}</td></tr><tr><td>{srdce}</td><td>heart</td><td>neuter – {to srdce}</td></tr><tr><td>{kolo}</td><td>wheel; also bicycle</td><td>neuter – {to kolo}</td></tr><tr><td>{dveře}</td><td>door</td><td>plural only – {ty dveře}</td></tr></tbody></table><div class=\"tip\">{zima} means <b>winter</b>, but also <b>cold</b>. {Je mi zima.} means “I am cold.”</div>"
+    },
+    {
+      "h": "Words to watch",
+      "html": "<ul><li>Many masculine words end in a consonant other than k or d: {nůž}, {talíř}, {čaj}, {oheň}.</li><li>But {noc} (night) ends in a consonant and is <b>feminine</b>: {ta noc}. You know the greeting {Dobrou noc!}</li><li>Words ending in <b>-e</b> can be feminine or neuter, so you have to learn them: {lžíce} is feminine, while {moře} and {srdce} are neuter.</li><li>{dveře} (door) exists only in the <b>plural</b>, like “scissors” in English. One door or two doors are both {dveře}, and we say {ty dveře}.</li><li>{kolo} is a wheel, but in everyday Czech it also means a bicycle.</li></ul>"
+    }
+  ],
+  "vocab": [
+    ["nůž", "knife", "masculine – {ten}"],
+    ["vidlička", "fork", "feminine – {ta}"],
+    ["lžíce", "spoon", "feminine – {ta}"],
+    ["lžička", "teaspoon", "feminine – {ta}"],
+    ["talíř", "plate", "masculine – {ten}"],
+    ["hrnek", "mug", "masculine – {ten}"],
+    ["čaj", "tea", "masculine – {ten}"],
+    ["park", "park", "masculine – {ten}"],
+    ["chodník", "pavement, sidewalk", "masculine – {ten}"],
+    ["přechod", "pedestrian crossing", "masculine – {ten}"],
+    ["oheň", "fire", "masculine – {ten}"],
+    ["květina", "flower", "feminine – {ta}"],
+    ["řeka", "river", "feminine – {ta}"],
+    ["voda", "water", "feminine – {ta}"],
+    ["zima", "winter; cold", "feminine – {ta}"],
+    ["zahrada", "garden", "feminine – {ta}"],
+    ["noc", "night", "feminine – {ta}, although it ends in a consonant"],
+    ["moře", "sea", "neuter – {to}"],
+    ["srdce", "heart", "neuter – {to}"],
+    ["kolo", "wheel; bicycle", "neuter – {to}"],
+    ["dveře", "door", "plural only – {ty dveře}"]
+  ],
+  "summary": "<ul><li>Masculine: {nůž}, {talíř}, {hrnek}, {čaj}, {park}, {chodník}, {přechod}, {oheň}.</li><li>Feminine: {vidlička}, {lžíce}, {lžička}, {květina}, {řeka}, {voda}, {zima}, {zahrada}, {noc}.</li><li>Neuter: {moře}, {srdce}, {kolo}.</li><li>{dveře} is plural only: {ty dveře}.</li><li>When the ending doesn't help, learn the noun together with {ten}, {ta} or {to}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "vidlička", "options": ["{vidlička}", "{lžička}", "{lednička}"], "answer": 0},
+    {"type": "choice", "q": "What gender is {noc}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in a consonant, but it is feminine: {ta noc}, as in {Dobrou noc!}"},
+    {"type": "type", "q": "Type the Czech word for “park”.", "answer": ["park"], "explain": "{ten park}"},
+    {"type": "type", "q": "Type the Czech word for “water”.", "answer": ["voda"], "explain": "{ta voda}"},
+    {"type": "type", "q": "Type the Czech word for “tea”.", "answer": ["čaj"], "explain": "{ten čaj}"},
+    {"type": "type", "q": "Type the Czech word for “river”.", "answer": ["řeka"], "explain": "{ta řeka}"},
+    {"type": "type", "q": "Type the Czech word for “flower”.", "answer": ["květina", "kytka"], "explain": "{ta květina}"},
+    {"type": "type", "q": "Type the Czech word for “winter”.", "answer": ["zima"], "explain": "{ta zima}"},
+    {"type": "type", "q": "Type the Czech word for “garden”.", "answer": ["zahrada"], "explain": "{ta zahrada}"},
+    {"type": "type", "q": "Type the Czech word for “night”.", "answer": ["noc"], "explain": "{ta noc}"},
+    {"type": "type", "q": "Type the Czech word for “wheel”.", "answer": ["kolo"], "explain": "{to kolo}"},
+    {"type": "type", "q": "Type the Czech word for “mug”.", "answer": ["hrnek", "hrneček", "hrníček"], "explain": "{ten hrnek}"},
+    {"type": "type", "q": "Type the Czech word for “pavement” or “sidewalk”.", "answer": ["chodník"], "explain": "{ten chodník}"},
+    {"type": "type", "q": "Type the Czech word for “pedestrian crossing”.", "answer": ["přechod", "přechod pro chodce"], "explain": "{ten přechod}"},
+    {"type": "type", "q": "Type the Czech word for “sea”.", "answer": ["moře"], "explain": "{to moře}"},
+    {"type": "type", "q": "Type the Czech word for “heart”.", "answer": ["srdce"], "explain": "{to srdce}"},
+    {"type": "type", "q": "Type the Czech word for “fork”.", "answer": ["vidlička"], "explain": "{ta vidlička}"},
+    {"type": "type", "q": "Type the Czech words for “spoon” and “teaspoon”, joined by {a} (and).", "answer": ["lžíce a lžička", "lžíce, lžička", "lžíce lžička"], "explain": "{lžíce a lžička} — both feminine."},
+    {"type": "type", "q": "Type the Czech word for “plate”.", "answer": ["talíř"], "explain": "{ten talíř}"},
+    {"type": "type", "q": "Type the Czech word for “knife”.", "answer": ["nůž"], "explain": "{ten nůž}"},
+    {"type": "type", "q": "Type the Czech word for “fire”.", "answer": ["oheň"], "explain": "{ten oheň}"},
+    {"type": "type", "q": "Type the Czech word for “door”.", "answer": ["dveře"], "explain": "{ty dveře} — plural only."}
+  ]
+}

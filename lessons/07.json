@@ -1,0 +1,347 @@
+{
+  "title": "Hard consonants: h, ch, k, r, d, t, n",
+  "topic": "Letters and sounds",
+  "intro": "{Dobré ráno!} Today we start with Czech consonants. Czech grammar divides consonants into three groups: <b>hard</b>, <b>soft</b> and <b>neutral</b>. This is connected to yesterday's two letters for the “i” sound, the soft {i} and the hard {y}. Today you learn the hard consonants: {h}, {ch}, {k}, {r}, {d}, {t} and {n}. You will learn how to pronounce them and why they are usually followed by {y}.",
+  "goals": [
+    "The seven hard consonants: {h}, {ch}, {k}, {r}, {d}, {t}, {n}",
+    "The spelling rule: after a hard consonant we write {y} or {ý}, not {i} or {í}",
+    "How to pronounce the Czech {h}, {ch} and {r}",
+    "How to say “not”: {ne} joined to the verb, as in {nemám}"
+  ],
+  "sections": [
+    {
+      "h": "Hard, soft and neutral consonants",
+      "html": "<p>Czech consonants are sorted into three groups:</p><ul><li><b>hard consonants</b>, in Czech {tvrdé souhlásky}: {h}, {ch}, {k}, {r}, {d}, {t}, {n}</li><li><b>soft consonants</b>, in Czech {měkké souhlásky}: they come in the next lesson</li><li><b>neutral consonants</b>, in Czech {obojetné souhlásky}: they come a little later</li></ul><p>Czech children learn these groups at school, in exactly this order: {h}, {ch}, {k}, {r}, {d}, {t}, {n}. Say the list aloud a few times; it is worth knowing by heart.</p>"
+    },
+    {
+      "h": "The rule: hard consonant + y",
+      "html": "<p>Yesterday you learned that {i} and {y} sound the same. So how do you know which one to write? The hard consonants give the first answer: in Czech words, after {h}, {ch}, {k}, {r}, {d}, {t}, {n} we write the hard {y} or {ý}.</p><ul><li>{nohy} — legs</li><li>{ryba} — fish</li><li>{rychle} — quickly</li><li>{drahý} — expensive</li><li>{týden} — week</li><li>{tady} — here</li><li>{chyba} — mistake</li></ul><p>There are exceptions, mostly in words that came into Czech from other languages: {kari} curry, {kino} cinema, {chemie} chemistry. These are written with {i}.</p><div class=\"tip\"><b>Hard letter, hard y.</b> When you hear the “i” sound after {h}, {ch}, {k}, {r}, or after a hard-sounding {d}, {t}, {n}, in an ordinary Czech word, write {y}. When {d}, {t}, {n} sound soft, as in {ticho}, Czech writes {i}; more in the next lesson. This one rule already fixes many spelling mistakes.</div>"
+    },
+    {
+      "h": "H: a voiced h",
+      "html": "<p>The Czech {h} is similar to the English h in “hat”, but it is <b>voiced</b>: your voice is already humming while you breathe out. It sounds softer and fuller than the English h. It is never silent, even in the middle or at the end of a syllable.</p><p>Examples: {hlava} head, {hodně} a lot, {nohy} legs, {hora} mountain, {Praha} Prague.</p><p>In Czech the capital is {Praha}, not Prague, and the {h} is clearly heard: <b>PRA</b>-ha. In {hlava}, the first letter is the same in Czech and in English: h for head.</p>"
+    },
+    {
+      "h": "CH: the sound in “loch”",
+      "html": "<p>When you see {c} and {h} together, it is always the single letter {ch}. It is never “ch” as in “chip” (that is {č}) and never “k”. It is the rough, breathy sound in Scottish “loch” or German “Bach”: the back of the tongue comes close to the soft palate and air rubs through.</p><p>Examples: {chléb} bread, {rychle} quickly, {chladno} cold, {chodit} to walk, {ucho} ear.</p><p>{h} and {ch} are different sounds, and they can change the meaning: {hlad} means hunger, {chlad} means cold. {hodit} means to throw, {chodit} means to walk.</p>"
+    },
+    {
+      "h": "K and R",
+      "html": "<p>The Czech {k} is like the English k, but without the little puff of air that English speakers add at the start of a word. Hold a hand in front of your mouth: you should feel almost nothing.</p><p>Examples: {káva} coffee, {kakao} cocoa, {kari} curry, {kolo} wheel or bicycle, {koruna} crown, the Czech currency.</p><p>The Czech {r} is <b>rolled or tapped</b> with the tip of the tongue, as in Spanish or Scottish English. It is always pronounced, even before another consonant and at the end of a word, where British English often drops it.</p><p>Examples: {ryba} fish, {rum} rum, {ruka} hand, {rok} year, {Praha} Prague, {dort} cake.</p><div class=\"tip\">If you cannot roll the r yet, a single quick tap of the tongue is fine, like the “tt” in American “butter”. Just never swallow it.</div>"
+    },
+    {
+      "h": "D, T and N",
+      "html": "<p>{d}, {t} and {n} are pronounced almost as in English. The tip of the tongue touches just behind the upper teeth, and {t} has no puff of air.</p><ul><li>{d}: {den} day, {drahý} expensive, {dárek} gift, {dort} cake, {doma} at home</li><li>{t}: {táta} dad, {tady} here, {tam} there, {týden} week, {tramvaj} tram</li><li>{n}: {ne} no, not, {nemám} I don't have, {noha} leg, {den} day, {nos} nose</li></ul><p>These three are hard consonants. Each of them also has a soft partner: {ď}, {ť} and {ň}. Compare {ty} (you), with a hard {t}, and {ticho} (silence), where {t} before {i} is pronounced soft, like {ť}. That is the topic of the next lesson.</p>"
+    },
+    {
+      "h": "Bonus: how to say “not”",
+      "html": "<p>Look at {nemám}, “I don't have”. To make a verb negative, Czech puts {ne} in front of it and writes everything as <b>one word</b>:</p><ul><li>{mám} — I have; {nemám} — I don't have</li><li>{vidím} — I see; {nevidím} — I don't see</li></ul><p>Because stress is always on the first syllable, the stress moves to {ne}: <b>NE</b>-mám.</p>"
+    }
+  ],
+  "vocab": [
+    [
+      "hlava",
+      "head",
+      ""
+    ],
+    [
+      "hodně",
+      "a lot",
+      ""
+    ],
+    [
+      "noha / nohy",
+      "leg / legs",
+      "{y} after {h}"
+    ],
+    [
+      "hora",
+      "mountain, hill",
+      ""
+    ],
+    [
+      "chléb",
+      "bread",
+      ""
+    ],
+    [
+      "rychle",
+      "quickly",
+      ""
+    ],
+    [
+      "chladno",
+      "cold (weather)",
+      ""
+    ],
+    [
+      "chodit",
+      "to walk, to go",
+      ""
+    ],
+    [
+      "ucho",
+      "ear",
+      ""
+    ],
+    [
+      "koruna",
+      "crown (Czech currency)",
+      ""
+    ],
+    [
+      "ryba",
+      "fish",
+      ""
+    ],
+    [
+      "ruka",
+      "hand",
+      ""
+    ],
+    [
+      "rok",
+      "year",
+      ""
+    ],
+    [
+      "drahý",
+      "expensive",
+      ""
+    ],
+    [
+      "dárek",
+      "gift, present",
+      ""
+    ],
+    [
+      "dort",
+      "cake",
+      ""
+    ],
+    [
+      "týden",
+      "week",
+      ""
+    ],
+    [
+      "tramvaj",
+      "tram",
+      ""
+    ],
+    [
+      "ne",
+      "no, not",
+      ""
+    ],
+    [
+      "nemám",
+      "I don't have",
+      "{ne} + {mám}"
+    ]
+  ],
+  "summary": "<ul><li>The hard consonants are {h}, {ch}, {k}, {r}, {d}, {t}, {n}.</li><li>In Czech words they are followed by {y} or {ý}: {ryba}, {nohy}, {týden}. Foreign words can be exceptions: {kari}, {kino}.</li><li>{h} is a voiced h and never silent; {ch} is the sound in “loch”.</li><li>{r} is rolled or tapped and always pronounced.</li><li>{k} and {t} have no puff of air.</li><li>Negation: {ne} + verb as one word: {nemám}.</li></ul>",
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "Which group lists the Czech hard consonants?",
+      "options": [
+        "{h}, {ch}, {k}, {r}, {d}, {t}, {n}",
+        "{ž}, {š}, {č}, {ř}, {c}, {j}",
+        "{b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "In Czech words, which letter usually follows a hard consonant?",
+      "options": [
+        "{i}",
+        "{y}"
+      ],
+      "answer": 1,
+      "shuffle": false
+    },
+    {
+      "type": "choice",
+      "q": "Which spelling of “fish” is correct?",
+      "options": [
+        "{riba}",
+        "{ryba}"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{r} is a hard consonant, so we write {y}."
+    },
+    {
+      "type": "choice",
+      "q": "Which spelling of “week” is correct?",
+      "options": [
+        "{týden}",
+        "{tíden}"
+      ],
+      "answer": 0,
+      "shuffle": false
+    },
+    {
+      "type": "choice",
+      "q": "Why is {kari} written with {i}, even though {r} is hard?",
+      "options": [
+        "It is a word from another language",
+        "Because {r} is soft",
+        "It is a spelling mistake"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "How do you pronounce {ch} in {chléb}?",
+      "options": [
+        "Like “ch” in “chip”",
+        "Like “k” in “kit”",
+        "Like “ch” in Scottish “loch”"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "chlad",
+      "options": [
+        "{hlad}",
+        "{chlad}"
+      ],
+      "answer": 1,
+      "shuffle": false
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "hodit",
+      "options": [
+        "{hodit}",
+        "{chodit}"
+      ],
+      "answer": 0,
+      "shuffle": false
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "den",
+      "options": [
+        "{den}",
+        "{ten}",
+        "{ne}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "tady",
+      "options": [
+        "{tam}",
+        "{táta}",
+        "{tady}"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "koruna",
+      "options": [
+        "{kolo}",
+        "{koruna}",
+        "{káva}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "rychle",
+      "options": [
+        "{rychle}",
+        "{ruka}",
+        "{rok}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match",
+      "q": "Match the Czech word with its meaning.",
+      "pairs": [
+        [
+          "chléb",
+          "bread"
+        ],
+        [
+          "hlava",
+          "head"
+        ],
+        [
+          "dort",
+          "cake"
+        ],
+        [
+          "týden",
+          "week"
+        ],
+        [
+          "ucho",
+          "ear"
+        ],
+        [
+          "dárek",
+          "gift"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "q": "Is the {r} in {dort} pronounced?",
+      "options": [
+        "Yes, it is rolled or tapped",
+        "No, it is silent"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "Czech {r} is always pronounced."
+    },
+    {
+      "type": "type",
+      "q": "Fill in the missing letter: <b lang=\"cs\">r_ba</b> (fish).",
+      "answer": [
+        "y"
+      ],
+      "explain": "{ryba}"
+    },
+    {
+      "type": "type",
+      "q": "Fill in the missing letter: <b lang=\"cs\">noh_</b> (legs).",
+      "answer": [
+        "y"
+      ],
+      "explain": "{nohy}"
+    },
+    {
+      "type": "type",
+      "q": "Make it negative. {mám} means “I have”. How do you say “I don't have”?",
+      "answer": [
+        "nemám"
+      ],
+      "explain": "{nemám} — one word."
+    },
+    {
+      "type": "type",
+      "q": "Type the Czech word for “bread”.",
+      "answer": [
+        "chléb",
+        "chleba"
+      ],
+      "explain": "{chléb}; in everyday speech also {chleba}."
+    }
+  ]
+}

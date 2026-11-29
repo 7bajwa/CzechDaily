@@ -1,0 +1,78 @@
+{
+  "title": "Gender at home and in town",
+  "topic": "Grammar basics",
+  "intro": "{Hezký den!} Yesterday you learned that every Czech noun has a gender and that the last letter usually tells you which one. Today you will practise the same rule with useful everyday words: things you have <b>at home</b> and places you find <b>in town</b>. Learn every word together with its gender, because many other words in a Czech sentence change according to it.",
+  "goals": [
+    "Review the rule: -k masculine, -a feminine, -o and -í neuter",
+    "Learn about twenty words for things at home",
+    "Learn about twenty words for places in town",
+    "Notice useful word families such as -ník, -árna and -ství"
+  ],
+  "sections": [
+    {
+      "h": "Quick review",
+      "html": "<ul><li>A word ending in <b>-k</b> is masculine: {on}, {ten}.</li><li>A word ending in <b>-a</b> is feminine: {ona}, {ta}.</li><li>A word ending in <b>-o</b> or a long <b>-í</b> is neuter: {ono}, {to}.</li></ul><p>Why is it important? Because adjectives and other words follow the gender of the noun. For example “big” is {velký} with a masculine word, {velká} with a feminine word and {velké} with a neuter word: {velký sporák}, {velká koupelna}, {velké okno}.</p>"
+    },
+    {
+      "h": "At home",
+      "html": "<table><thead><tr><th>Masculine – {ten}</th><th>Feminine – {ta}</th><th>Neuter – {to}</th></tr></thead><tbody><tr><td>{botník} shoe cabinet</td><td>{koupelna} bathroom</td><td>{křeslo} armchair</td></tr><tr><td>{zámek} lock</td><td>{sprcha} shower</td><td>{zrcadlo} mirror</td></tr><tr><td>{sporák} cooker, stove</td><td>{lednička} fridge</td><td>{umyvadlo} washbasin</td></tr><tr><td>{hrnek} mug, cup</td><td>{voda} water</td><td>{okno} window</td></tr><tr><td>{zvonek} doorbell</td><td>{sklenička} small glass</td><td>{koření} spice</td></tr><tr><td>{věšák} coat hanger, coat rack</td><td></td><td>{topení} heating</td></tr><tr><td>{nábytek} furniture</td><td></td><td>{oblečení} clothes</td></tr><tr><td></td><td></td><td>{nádobí} dishes</td></tr></tbody></table><div class=\"tip\">{křeslo} is an <b>armchair</b>, a soft comfortable seat. An ordinary chair is {židle}, which is feminine. And {zámek} means both a <b>lock</b> and a <b>chateau</b>, a castle where nobles lived. The context tells you which one is meant.</div><p>Notice that {nábytek} (furniture), {oblečení} (clothes) and {nádobí} (dishes) are <b>singular</b> words in Czech, even though they mean a whole group of things.</p>"
+    },
+    {
+      "h": "In town",
+      "html": "<table><thead><tr><th>Masculine – {ten}</th><th>Feminine – {ta}</th><th>Neuter – {to}</th></tr></thead><tbody><tr><td>{park} park</td><td>{řeka} river</td><td>{město} town, city</td></tr><tr><td>{chodník} pavement, sidewalk</td><td>{socha} statue</td><td>{kino} cinema</td></tr><tr><td>{pomník} monument</td><td>{kavárna} café</td><td>{divadlo} theatre</td></tr><tr><td>{vlak} train</td><td>{cukrárna} cake shop</td><td>{metro} underground, metro</td></tr><tr><td></td><td>{mapa} map</td><td>{auto} car</td></tr><tr><td></td><td>{pošta} post office</td><td>{náměstí} town square</td></tr><tr><td></td><td>{banka} bank</td><td>{nádraží} railway station</td></tr><tr><td></td><td></td><td>{nábřeží} riverbank, embankment</td></tr><tr><td></td><td></td><td>{občerstvení} snack bar, refreshments</td></tr><tr><td></td><td></td><td>{pekařství} bakery</td></tr><tr><td></td><td></td><td>{kadeřnictví} hairdresser's</td></tr></tbody></table>"
+    },
+    {
+      "h": "Useful word families",
+      "html": "<ul><li><b>-ník</b> is masculine and often names a thing, a place or a person: {botník}, {chodník}, {pomník}.</li><li><b>-árna</b> is feminine and often names a place where something is made or served: {kavárna} from {káva} (coffee), {cukrárna} from {cukr} (sugar).</li><li><b>-ství</b> and <b>-ctví</b> are neuter and often name a shop or a trade: {pekařství} from {pekař} (baker), {kadeřnictví} from {kadeřník} (hairdresser).</li><li><b>-ička</b> is feminine and makes a word small or friendly: {lednička}, {sklenička}.</li></ul><div class=\"tip\">A tiny dialogue you can already use: — {Kde je pošta?} Where is the post office? — {Pošta je tady.} The post office is here.</div>"
+    }
+  ],
+  "vocab": [
+    ["botník", "shoe cabinet", "masculine – {ten}"],
+    ["zámek", "lock; castle", "masculine – {ten}"],
+    ["sporák", "cooker, stove", "masculine – {ten}"],
+    ["hrnek", "mug, cup", "masculine – {ten}"],
+    ["zvonek", "doorbell", "masculine – {ten}"],
+    ["nábytek", "furniture", "masculine – {ten}"],
+    ["koupelna", "bathroom", "feminine – {ta}"],
+    ["sprcha", "shower", "feminine – {ta}"],
+    ["lednička", "fridge", "feminine – {ta}"],
+    ["sklenička", "small glass", "feminine – {ta}"],
+    ["křeslo", "armchair", "neuter – {to}; a chair is {židle}"],
+    ["zrcadlo", "mirror", "neuter – {to}"],
+    ["umyvadlo", "washbasin", "neuter – {to}"],
+    ["okno", "window", "neuter – {to}"],
+    ["topení", "heating", "neuter – {to}"],
+    ["nádobí", "dishes", "neuter – {to}"],
+    ["chodník", "pavement, sidewalk", "masculine – {ten}"],
+    ["pomník", "monument", "masculine – {ten}"],
+    ["řeka", "river", "feminine – {ta}"],
+    ["kavárna", "café", "feminine – {ta}"],
+    ["pošta", "post office", "feminine – {ta}"],
+    ["divadlo", "theatre", "neuter – {to}"],
+    ["náměstí", "town square", "neuter – {to}"],
+    ["nádraží", "railway station", "neuter – {to}"],
+    ["pekařství", "bakery", "neuter – {to}"]
+  ],
+  "summary": "<ul><li>Home, masculine: {botník}, {sporák}, {hrnek}, {nábytek}. Feminine: {koupelna}, {lednička}. Neuter: {okno}, {zrcadlo}, {topení}.</li><li>Town, masculine: {park}, {chodník}, {vlak}. Feminine: {kavárna}, {pošta}, {banka}. Neuter: {město}, {kino}, {náměstí}, {nádraží}.</li><li>{křeslo} is an armchair; a chair is {židle}.</li><li>Shops ending in <b>-ství</b> or <b>-ctví</b> are neuter: {pekařství}, {kadeřnictví}.</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "What gender is {botník}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 0, "shuffle": false, "explain": "It ends in -k: {ten botník}."},
+    {"type": "choice", "q": "What gender is {koupelna}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in -a: {ta koupelna}."},
+    {"type": "choice", "q": "What gender is {zrcadlo}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "It ends in -o: {to zrcadlo}."},
+    {"type": "choice", "q": "What gender is {topení}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "It ends in long -í: {to topení}."},
+    {"type": "choice", "q": "What gender is {chodník}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 0, "shuffle": false, "explain": "It ends in -k: {ten chodník}."},
+    {"type": "choice", "q": "What gender is {cukrárna}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in -a: {ta cukrárna}."},
+    {"type": "choice", "q": "What gender is {divadlo}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "It ends in -o: {to divadlo}."},
+    {"type": "choice", "q": "What gender is {pekařství}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "It ends in long -í: {to pekařství}."},
+    {"type": "match", "q": "Match the things at home.", "pairs": [["lednička", "fridge"], ["sprcha", "shower"], ["umyvadlo", "washbasin"], ["zrcadlo", "mirror"], ["věšák", "coat hanger"], ["zvonek", "doorbell"]]},
+    {"type": "match", "q": "Match the places in town.", "pairs": [["pošta", "post office"], ["nádraží", "railway station"], ["náměstí", "town square"], ["kavárna", "café"], ["pomník", "monument"], ["řeka", "river"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "kadeřnictví", "options": ["{kadeřnictví}", "{pekařství}", "{občerstvení}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "sklenička", "options": ["{lednička}", "{sklenička}", "{sprcha}"], "answer": 1},
+    {"type": "choice", "q": "Which word is NOT feminine?", "options": ["{banka}", "{mapa}", "{metro}", "{socha}"], "answer": 2, "explain": "{metro} ends in -o, so it is neuter: {to metro}."},
+    {"type": "choice", "q": "Which word has a different gender from the others?", "options": ["{hrnek}", "{sporák}", "{nábytek}", "{nádobí}"], "answer": 3, "explain": "{nádobí} ends in long -í, so it is neuter. The others end in -k and are masculine."},
+    {"type": "choice", "q": "What does {křeslo} mean?", "options": ["armchair", "chair", "table"], "answer": 0, "explain": "An ordinary chair is {židle}."},
+    {"type": "type", "q": "Type the Czech word for “water”.", "answer": ["voda"], "explain": "{ta voda}"},
+    {"type": "type", "q": "Type the Czech word for “window”.", "answer": ["okno"], "explain": "{to okno}"},
+    {"type": "type", "q": "Which word goes with {náměstí}: {ten}, {ta} or {to}? Type it.", "answer": ["to"], "explain": "{to náměstí}"},
+    {"type": "type", "q": "Which word goes with {vlak}: {ten}, {ta} or {to}? Type it.", "answer": ["ten"], "explain": "{ten vlak}"}
+  ]
+}

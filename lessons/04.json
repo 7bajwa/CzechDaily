@@ -1,0 +1,77 @@
+{
+  "title": "Personal pronouns: I, you, he, she…",
+  "topic": "Who is who",
+  "intro": "{Dobrý den!} Today you will learn the Czech personal pronouns: the little words for I, you, he, she, it, we and they. They are among the most basic words of any language, and you will use them every day.",
+  "goals": [
+    "The Czech personal pronouns: {já}, {ty}, {on}, {ona}, {ono}, {to}, {my}, {vy}, {oni}",
+    "How to pronounce them correctly",
+    "Which pronoun to use for a person: {Petr} is {on}, {Jana} is {ona}",
+    "Why Czech often leaves the pronoun out"
+  ],
+  "sections": [
+    {
+      "h": "The pronouns",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Note</th></tr></thead><tbody><tr><td>{já}</td><td>I</td><td>written with a small letter</td></tr><tr><td>{ty}</td><td>you</td><td>informal, one person</td></tr><tr><td>{on}</td><td>he</td><td></td></tr><tr><td>{ona}</td><td>she</td><td></td></tr><tr><td>{ono}, {to}</td><td>it</td><td>{to} is much more common in speech</td></tr><tr><td>{my}</td><td>we</td><td></td></tr><tr><td>{vy}</td><td>you</td><td>formal, or more people</td></tr><tr><td>{oni}</td><td>they</td><td></td></tr></tbody></table><p>Unlike English “I”, the Czech {já} is written with a small letter, except at the start of a sentence.</p><div class=\"tip\">Czech has three genders: {on} for a man, {ona} for a woman, {ono} for “it”. Unlike English, things have a gender too, so an object can also be {on} or {ona}; more about this later. The ending <b>-a</b> in {ona} is typical for women, just like in women's names {Jana} and {Eva}.</div>"
+    },
+    {
+      "h": "Pronunciation",
+      "html": "<ul><li>{já} sounds like “yah”. The Czech letter <b>j</b> is always the English “y”, as in “yes”. The accent on <b>á</b> makes the vowel long.</li><li>{ty} and {vy} sound like “ti” and “vi”, with a short “i” as in “tip”.</li><li>{my} sounds like “mi”, as in “mitten”. It does <b>not</b> sound like the English word “my”!</li><li>{on}, {ona}, {ono} and {oni} have a short, clear “o”, as in “on” said with rounded lips.</li><li>{to} sounds like “toh”, short, not like English “two”.</li></ul><div class=\"tip\">Watch out for false friends: Czech {my} means “we”, and Czech {on} means “he”. They look English, but they mean something else.</div>"
+    },
+    {
+      "h": "You, it and they",
+      "html": "<p><b>Ty and vy.</b> You know them from Day 2. {Ty} is the informal “you” for one person. {Vy} is the formal “you”, and also “you” for two or more people. Two friends together are {vy}.</p><p><b>Ono and to.</b> Both mean “it”. In everyday speech you will mostly hear {to}, which also means “this” or “that”: {To je Petr.} — This is Petr. {Kdo je to?} — Who is it?</p><p><b>Oni.</b> {Oni} means “they” for people. For a group of only women, Czech writes {ony}, but it sounds exactly the same as {oni}. For now, {oni} is all you need.</p>"
+    },
+    {
+      "h": "Which pronoun for which person?",
+      "html": "<ul><li>{Petr}, {pan Novák}, {pan doktor} → {on}</li><li>{Jana}, {paní Nováková}, {paní učitelka} → {ona}</li><li>{Petr a Jana} — Petr and Jana → {oni}</li><li>{já a Petr} — me and Petr → {my}</li><li>{ty a Jana} — you and Jana → {vy}</li></ul><p>The little word {a} means “and”.</p>"
+    },
+    {
+      "h": "Pronouns are often left out",
+      "html": "<p>In English you must always say “I”, “you”, “we”. In Czech you often don't, because the ending of the verb already shows who is speaking. You saw this in Day 2: {Jak se máš?} — How are you? — has no {ty} in it. The ending <b>-š</b> tells you it is “you”.</p><p>Both of these mean “I am Petr”:</p><ul><li>{Já jsem Petr.}</li><li>{Jsem Petr.}</li></ul><p>The pronoun adds a little emphasis or contrast, for example when you introduce yourself after someone else. And when there is no verb at all, you need the pronoun: {A ty?} — And you? {A vy?} — And you?</p><div class=\"tip\">Don't worry about verb endings yet. For now, just know that a Czech sentence without {já}, {ty} or {my} is completely normal.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>At a party (informal)</b></p><p>— {Ahoj, já jsem Jana. A ty?} (Hi, I'm Jana. And you?)<br>— {Já jsem Tomáš.} (I'm Tomáš.)<br>— {A kdo je to?} (And who is that?)<br>— {To je Petr. A to je Lenka.} (That's Petr. And that's Lenka.)</p><p><b>At a meeting (formal)</b></p><p>— {Dobrý den, já jsem Pavel Novák. A vy?} (Good day, I'm Pavel Novák. And you?)<br>— {Dobrý den, já jsem Eva Svobodová.} (Good day, I'm Eva Svobodová.)<br>— {Jak se máte?} (How are you?)<br>— {Dobře, děkuji. A vy?} (Fine, thank you. And you?)<br>— {Taky dobře.} (Fine too.)</p>"
+    }
+  ],
+  "vocab": [
+    ["já", "I", ""],
+    ["ty", "you", "informal, one person"],
+    ["on", "he", ""],
+    ["ona", "she", ""],
+    ["ono", "it", ""],
+    ["to", "it, this, that", "very common"],
+    ["my", "we", "sounds like “mi”"],
+    ["vy", "you", "formal, or more people"],
+    ["oni", "they", "for a group of women also {ony}"],
+    ["a", "and", ""],
+    ["Já jsem…", "I am…", "also just {Jsem…}"],
+    ["To je…", "This is… / That is…", ""],
+    ["Kdo je to?", "Who is it?", ""],
+    ["A ty?", "And you?", "informal"],
+    ["A vy?", "And you?", "formal"],
+    ["taky", "also, too", ""]
+  ],
+  "summary": "<ul><li>{já} I, {ty} you, {on} he, {ona} she, {ono} / {to} it, {my} we, {vy} you, {oni} they.</li><li>{Ty} is informal for one person; {vy} is formal, or for more people.</li><li>{My} means “we” and sounds like “mi”. {Já} sounds like “yah”.</li><li>Czech often leaves the pronoun out: {Jsem Petr.} = {Já jsem Petr.}</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "What does {já} mean?", "options": ["I", "we", "he"], "answer": 0},
+    {"type": "choice", "q": "What does {on} mean?", "options": ["she", "he", "they"], "answer": 1},
+    {"type": "choice", "q": "How do you say “she” in Czech?", "options": ["{on}", "{oni}", "{ona}"], "answer": 2},
+    {"type": "choice", "q": "How do you say “we” in Czech?", "options": ["{my}", "{vy}", "{já}"], "answer": 0, "explain": "{My} means “we”. It sounds like “mi”."},
+    {"type": "choice", "q": "How do you say “they” in Czech?", "options": ["{ono}", "{oni}", "{on}"], "answer": 1},
+    {"type": "choice", "q": "How do you say “it” in Czech?", "options": ["{ono}, {to}", "{on}", "{ona}"], "answer": 0},
+    {"type": "match", "q": "Match the pronoun with its meaning.", "pairs": [["já", "I"], ["on", "he"], ["ona", "she"], ["my", "we"], ["oni", "they"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "my", "options": ["{my}", "{vy}", "{ty}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "ona", "options": ["{on}", "{ona}", "{oni}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "oni", "options": ["{ono}", "{oni}", "{on}"], "answer": 1},
+    {"type": "choice", "q": "{Petr} — which pronoun?", "options": ["{on}", "{ona}", "{oni}"], "answer": 0},
+    {"type": "choice", "q": "{Paní Nováková} — which pronoun?", "options": ["{on}", "{ona}", "{ono}"], "answer": 1},
+    {"type": "choice", "q": "{Petr a Jana} (Petr and Jana) — which pronoun?", "options": ["{on}", "{my}", "{oni}"], "answer": 2},
+    {"type": "choice", "q": "{Já a Petr} (me and Petr) — which pronoun?", "options": ["{my}", "{vy}", "{oni}"], "answer": 0},
+    {"type": "choice", "q": "You speak to two friends at once. Which “you” do you use?", "options": ["{ty}", "{vy}"], "answer": 1, "shuffle": false, "explain": "{Vy} is also the plural “you”."},
+    {"type": "choice", "q": "{Jak se máš?} has no pronoun. Who is being asked?", "options": ["you (informal, one person)", "he", "we"], "answer": 0, "explain": "The ending <b>-š</b> in {máš} means {ty}."},
+    {"type": "type", "q": "Type the Czech word for “I”.", "answer": ["já"]},
+    {"type": "type", "q": "Type the Czech word for “we”.", "answer": ["my"]},
+    {"type": "type", "q": "Type the Czech word for “he”.", "answer": ["on"]}
+  ]
+}

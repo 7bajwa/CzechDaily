@@ -1,0 +1,84 @@
+{
+  "title": "Soft consonants: ž, š, č, ř, c, j, ď, ť, ň",
+  "topic": "Pronunciation",
+  "intro": "{Hezký den!} Yesterday you met the hard consonants, after which Czech writes {y}. Today you meet their partners: the <b>soft consonants</b>, in Czech {měkké souhlásky}. Most of them wear a small hook on top, called {háček}. This hook is not decoration: it changes the sound completely, so you can never ignore it. Today you will learn how each soft consonant sounds and which letter {i} we write after them.",
+  "goals": [
+    "The nine soft consonants: {ž}, {š}, {č}, {ř}, {c}, {j}, {ď}, {ť}, {ň}",
+    "How to pronounce each of them, with English comparisons",
+    "The spelling rule: after a soft consonant we write soft {i} or {í}",
+    "Why {di}, {ti}, {ni} are pronounced soft, like {ďi}, {ťi}, {ňi}"
+  ],
+  "sections": [
+    {
+      "h": "What is a soft consonant?",
+      "html": "<p>Czech divides consonants into three groups: hard, soft and neutral. The soft group has nine letters:</p><p><b>{ž}, {š}, {č}, {ř}, {c}, {j}, {ď}, {ť}, {ň}</b></p><p>Seven of them carry the {háček}. Only {c} and {j} have no hook, but they belong to the soft group too.</p><p>The most important spelling rule is this: in Czech words, after a soft consonant we write the <b>soft i</b>, that is {i} or {í}, and never {y} or {ý}. Czech calls it {měkké i}. For example: {žirafa}, {čistý}, {tři}, {cizí}, {jídlo}.</p><div class=\"tip\">The only exceptions are some words that came from other languages, for example {cyklus} or {cyklista}. In normal Czech words, a soft consonant is always followed by {i} or {í}.</div><p>Why is the hook so important? Because it creates a different word. {rada} means advice, but {řada} means a row. {sít} means to sow, but {šít} means to sew.</p>"
+    },
+    {
+      "h": "{Ž}, {š} and {č}: the hook adds an “h” sound",
+      "html": "<p>These three are easy for English speakers, because English has the same sounds. It only writes them with two letters.</p><ul><li>{ž} sounds like the “s” in <b>pleasure</b> or <b>measure</b>: {žirafa} — giraffe, {židle} — chair, {žena} — woman, {život} — life.</li><li>{š} sounds like “sh” in <b>ship</b> or <b>sheet</b>: {šel} — he went, {šest} — six, {šedesát} — sixty, {šéf} — boss.</li><li>{č} sounds like “ch” in <b>church</b>: {číslo} — number, {čas} — time, {čistý} — clean, {čekat} — to wait.</li></ul><div class=\"tip\">A simple way to remember: the {háček} works like adding “h” in English. {s} becomes “sh” ({š}), {c} becomes “ch” ({č}), and {z} becomes the “zh” sound ({ž}).</div>"
+    },
+    {
+      "h": "{Ř}: the famous Czech sound",
+      "html": "<p>{ř} is the most difficult sound in Czech, and it exists in almost no other language. It is something between a rolled {r} and {ž}. The tip of your tongue vibrates quickly, like for a rolled r, and at the same time you make the buzzing sound of {ž}.</p><p>Even some Czech people cannot pronounce it, and they use a sound closer to {ž} instead. So don't worry if it takes time. Practise a little every day.</p><p>Examples: {řeka} — river, {tři} — three, {čtyři} — four, {řada} — row.</p><div class=\"tip\">Practice method: say a long rolled r, “rrrr”, and slowly push the tongue a little forward and add {ž}. After {t}, {p} or {k}, as in {tři}, the sound is voiceless and closer to r plus {š}. You know {ř} already from a famous name: the composer {Dvořák}.</div><p>A tongue twister for brave learners: {Tři sta třicet tři stříbrných křepelek přeletělo přes tři sta třicet tři stříbrných střech.} It means: three hundred and thirty-three silver quails flew over three hundred and thirty-three silver roofs.</p>"
+    },
+    {
+      "h": "{C} and {j}: no hook, still soft",
+      "html": "<p>{c} is <b>always</b> pronounced like “ts” in <b>cats</b>. Never like k, and never like s, even before a, o or u where English would say k.</p><ul><li>{cesta} — way, journey</li><li>{celý} — whole</li><li>{cena} — price</li><li>{Co to je?} — What is it?</li></ul><p>{j} is <b>always</b> pronounced like “y” in <b>yes</b>. Never like the English j in jam.</p><ul><li>{jídlo} — food</li><li>{jeden} — one</li><li>{já} — I</li><li>{jaro} — spring</li></ul><div class=\"tip\">The name {Jana} is said “Yana”, and the word {co} is said “tso”. If you hear the English j or k sound in your head, stop and correct it.</div>"
+    },
+    {
+      "h": "{Ď}, {ť} and {ň}: soft d, t and n",
+      "html": "<p>These three are soft versions of d, t and n. To make them, press the <b>middle</b> of your tongue against the roof of your mouth, not only the tip. The result is a sound with a little “y” melted into it.</p><ul><li>{ď} is similar to the “d” in British <b>duke</b> or <b>dew</b>: {teď} — now, {loď} — boat, {ďábel} — devil, {zeď} — wall.</li><li>{ť} is similar to the “t” in British <b>tune</b>: {ať} — let, may, {chuť} — taste, {labuť} — swan, {síť} — net.</li><li>{ň} is like “ny” in <b>canyon</b>, or the Spanish ñ: {daň} — tax, {kůň} — horse, {aspoň} — at least, {míň} — less.</li></ul><div class=\"tip\">Look closely at the small letters {ď} and {ť}. Their hook looks like a little stick or apostrophe. It is still a {háček}: the letters d and t are tall, and a full hook would not fit above them, so it is written next to them. The capital letters {Ď} and {Ť} show the normal hook.</div><p>One more listening hint: at the end of a word, {ď} sounds like {ť}. So {teď} sounds almost like “teť”, and {loď} like “loť”.</p>"
+    },
+    {
+      "h": "{Di}, {ti}, {ni}: soft without a hook",
+      "html": "<p>Here is a rule that surprises many learners. When {d}, {t} or {n} stand before {i} or {í}, we do <b>not</b> write the hook, but we still pronounce them soft. The letter {i} itself makes them soft.</p><ul><li>{dítě} — child, said like {ďíťe}</li><li>{tiše} — quietly, said like {ťiše}</li><li>{nic} — nothing, said like {ňic}</li><li>{ticho} — silence, {nikdo} — nobody, {divadlo} — theatre</li></ul><p>Compare with the hard {y}, which you learned yesterday: in {ty} — you, and in {dýchat} — to breathe, the t and d stay hard.</p><div class=\"tip\">So: {di}, {ti}, {ni} sound soft, {dy}, {ty}, {ny} sound hard. The same softening happens before {ě}, which you will learn on Day 10. In some international words, like {politika} or {diplom}, d, t and n stay hard.</div>"
+    },
+    {
+      "h": "Read aloud",
+      "html": "<p>Practise these short sentences slowly, then faster:</p><ul><li>{Co to je? To je židle.} — What is it? It is a chair.</li><li>{Tři, čtyři, pět, šest.} — Three, four, five, six.</li><li>{Teď nemám čas.} — I don't have time now.</li><li>{To je kůň a to je labuť.} — That is a horse and that is a swan.</li><li>{Jaká je cena?} — What is the price?</li></ul>"
+    }
+  ],
+  "vocab": [
+    ["žena", "woman", ""],
+    ["židle", "chair", ""],
+    ["šest", "six", ""],
+    ["šedesát", "sixty", ""],
+    ["šéf", "boss", ""],
+    ["číslo", "number", ""],
+    ["čas", "time", ""],
+    ["řeka", "river", ""],
+    ["tři / čtyři", "three / four", ""],
+    ["cena", "price", "{c} = ts"],
+    ["Co to je?", "What is it?", ""],
+    ["jídlo", "food", "{j} = y in yes"],
+    ["jaro", "spring", ""],
+    ["teď", "now", "sounds like “teť”"],
+    ["loď", "boat", ""],
+    ["chuť", "taste", ""],
+    ["síť", "net", ""],
+    ["kůň", "horse", ""],
+    ["aspoň", "at least", ""],
+    ["dítě", "child", "{di} sounds soft: {ďí}"]
+  ],
+  "summary": "<ul><li>Soft consonants: {ž}, {š}, {č}, {ř}, {c}, {j}, {ď}, {ť}, {ň}.</li><li>After them, Czech words use soft {i} or {í}, not {y}.</li><li>{ž} = s in pleasure, {š} = sh, {č} = ch, {c} = ts, {j} = y in yes.</li><li>{ř} is a rolled r and {ž} at the same time. Practise it daily.</li><li>{ď}, {ť}, {ň} are soft d, t, n. On small {ď} and {ť} the hook looks like an apostrophe.</li><li>{di}, {ti}, {ni} are pronounced soft without a hook: {dítě}, {tiše}, {nic}.</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "Which letter is <b>not</b> a soft consonant?", "options": ["{ž}", "{č}", "{k}", "{ň}"], "answer": 2, "explain": "{k} is a hard consonant (Day 7)."},
+    {"type": "choice", "q": "After a soft consonant, Czech words normally use…", "options": ["{i} or {í}", "{y} or {ý}"], "answer": 0, "shuffle": false, "explain": "This is the soft i, {měkké i}: {čistý}, {žirafa}, {tři}."},
+    {"type": "choice", "q": "How do you pronounce the Czech letter {c}?", "options": ["Like “ts” in cats", "Like “k” in cat", "Like “s” in sun"], "answer": 0, "explain": "{cena} sounds like “tsena”."},
+    {"type": "choice", "q": "How do you pronounce the Czech letter {j}?", "options": ["Like “j” in jam", "Like “y” in yes"], "answer": 1, "shuffle": false, "explain": "{jídlo}, {jeden}, {já}"},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "řada", "options": ["{rada}", "{řada}"], "answer": 1, "shuffle": false, "explain": "{řada} means a row, {rada} means advice."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "čtyři", "options": ["{tři}", "{čtyři}", "{čistý}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "žena", "options": ["{cena}", "{šéf}", "{žena}"], "answer": 2},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "kůň", "options": ["{kůň}", "{daň}", "{teď}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "labuť", "options": ["{chuť}", "{labuť}", "{loď}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "dítě", "options": ["{ticho}", "{nic}", "{dítě}"], "answer": 2},
+    {"type": "match", "q": "Match the Czech word with its meaning.", "pairs": [["žena", "woman"], ["řeka", "river"], ["jídlo", "food"], ["kůň", "horse"], ["síť", "net"], ["židle", "chair"]]},
+    {"type": "choice", "q": "Why does the hook on small {ť} look like an apostrophe?", "options": ["The letter is tall, so the hook is written next to it", "It means the vowel after it is long"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "How is {ti} pronounced in the word {tiše}?", "options": ["Soft, like {ťi}", "Hard, like {ty}"], "answer": 0, "shuffle": false, "explain": "Before {i} and {í}, the letters d, t and n are soft without any hook."},
+    {"type": "choice", "q": "What does {teď} mean?", "options": ["now", "boat", "wall"], "answer": 0, "explain": "{loď} is boat and {zeď} is wall."},
+    {"type": "match", "q": "Match the number words.", "pairs": [["tři", "three"], ["čtyři", "four"], ["šest", "six"], ["šedesát", "sixty"], ["jeden", "one"]]},
+    {"type": "type", "q": "Type the Czech word for “three”.", "answer": ["tři"], "explain": "{tři}, with {ř}"},
+    {"type": "type", "q": "Type the Czech word for “now” (soft d at the end).", "answer": ["teď"]},
+    {"type": "type", "q": "Type the Czech question “What is it?”", "answer": ["co to je?", "co to je"], "explain": "{Co to je?}"}
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Gender review: more endings",
+  "topic": "Grammar basics",
+  "intro": "{Dobrý den!} Today we repeat everything you have learned about gender and add a few new endings. Masculine words can also end in <b>-d</b>. Feminine words can also end in <b>-ie</b> and <b>-ost</b>. And neuter words can also end in <b>-ště</b>. At the end of the lesson you will have one clear table with all the endings in one place.",
+  "goals": [
+    "Review the three genders: {on}, {ona}, {ono}",
+    "Add the masculine ending -d: {oběd}, {obchod}",
+    "Add the feminine endings -ie and -ost: {galerie}, {radost}",
+    "Add the neuter ending -ště: {letiště}, {hřiště}"
+  ],
+  "sections": [
+    {
+      "h": "The three genders again",
+      "html": "<p>Czech has three genders. In English we would say he, she and it; in Czech we say {on}, {ona} and {ono}. With a noun we also use {ten}, {ta} and {to}, which mean “the”, “this” or “that”.</p><ul><li><b>masculine</b> ({maskulinum}): {on}, {ten}</li><li><b>feminine</b> ({femininum}): {ona}, {ta}</li><li><b>neuter</b> ({neutrum}): {ono}, {to}</li></ul>"
+    },
+    {
+      "h": "Masculine: -k and -d",
+      "html": "<p>You already know that words ending in <b>-k</b> are masculine: {vlak} train, {lék} medicine, {dárek} gift, {nábytek} furniture, {výrobek} product.</p><p>Words ending in <b>-d</b> are masculine too:</p><ul><li>{oběd} — lunch</li><li>{obchod} — shop</li><li>{záchod} — toilet</li><li>{odjezd} — departure</li><li>{odpad} — waste, rubbish</li></ul><div class=\"tip\">At the end of a Czech word, <b>d</b> sounds like <b>t</b>. Listen to {oběd} and {obchod}: both end with a t sound, but the spelling still has a d.</div>"
+    },
+    {
+      "h": "Feminine: -a, -ie and -ost",
+      "html": "<p>Words ending in <b>-a</b> are feminine: {káva} coffee, {květina} flower, {hlava} head, {bunda} jacket, {koruna} crown.</p><p>Words ending in <b>-ie</b> are feminine. Many of them are international words, so they are easy to understand: {energie} energy, {alergie} allergy, {kopie} copy, {galerie} gallery, {historie} history.</p><p>Words ending in <b>-ost</b> are feminine, even though they end in a consonant. Many of them name a quality and come from an adjective:</p><ul><li>{rychlý} fast → {rychlost} speed</li><li>{velký} big → {velikost} size</li><li>{sladký} sweet → {sladkost} sweetness, a sweet</li></ul><p>Two more useful ones: {radost} joy and {místnost} room.</p><div class=\"tip\">The -ost ending is worth remembering: {místnost} ends in a consonant like a masculine word, but it is feminine, so we say {ta místnost}.</div>"
+    },
+    {
+      "h": "Neuter: -o, -í and -ště",
+      "html": "<p>Words ending in <b>-o</b> are neuter: {mléko} milk, {jméno} name, {auto} car, {město} town, {okno} window.</p><p>Words ending in a long <b>-í</b> are neuter: {náměstí} square, {oddělení} department, {čtení} reading, {vaření} cooking, {zaměstnání} job, {vzdělání} education.</p><p>Words ending in <b>-iště</b> or <b>-ště</b> are neuter. They usually name a <b>place</b> where something happens:</p><ul><li>{hřiště} — playground, sports ground</li><li>{parkoviště} — car park, parking place</li><li>{letiště} — airport (from {letět}, to fly)</li><li>{bydliště} — place of residence, address (from {bydlet}, to live)</li><li>{sídliště} — housing estate</li></ul>"
+    },
+    {
+      "h": "Summary table",
+      "html": "<table><thead><tr><th>Gender</th><th>Pronouns</th><th>Typical endings</th><th>Examples</th></tr></thead><tbody><tr><td>masculine</td><td>{on}, {ten}</td><td>-k, -d</td><td>{vlak}, {dárek}, {oběd}, {obchod}</td></tr><tr><td>feminine</td><td>{ona}, {ta}</td><td>-a, -ie, -ost</td><td>{káva}, {galerie}, {radost}, {místnost}</td></tr><tr><td>neuter</td><td>{ono}, {to}</td><td>-o, -í, -ště</td><td>{mléko}, {náměstí}, {letiště}, {hřiště}</td></tr></tbody></table><div class=\"tip\">These endings cover a large part of Czech nouns, but not all of them. A few words break the rules, for example {táta} (dad) is masculine. In the next lesson you will meet common words whose gender you simply have to learn.</div>"
+    }
+  ],
+  "vocab": [
+    ["oběd", "lunch", "masculine – {ten}"],
+    ["obchod", "shop", "masculine – {ten}"],
+    ["záchod", "toilet", "masculine – {ten}"],
+    ["odjezd", "departure", "masculine – {ten}"],
+    ["odpad", "waste, rubbish", "masculine – {ten}"],
+    ["výrobek", "product", "masculine – {ten}"],
+    ["energie", "energy", "feminine – {ta}"],
+    ["alergie", "allergy", "feminine – {ta}"],
+    ["kopie", "copy", "feminine – {ta}"],
+    ["galerie", "gallery", "feminine – {ta}"],
+    ["historie", "history", "feminine – {ta}"],
+    ["radost", "joy", "feminine – {ta}"],
+    ["místnost", "room", "feminine – {ta}"],
+    ["rychlost", "speed", "feminine – {ta}"],
+    ["velikost", "size", "feminine – {ta}"],
+    ["sladkost", "sweetness, a sweet", "feminine – {ta}"],
+    ["hřiště", "playground, sports ground", "neuter – {to}"],
+    ["parkoviště", "car park", "neuter – {to}"],
+    ["letiště", "airport", "neuter – {to}"],
+    ["bydliště", "place of residence, address", "neuter – {to}"],
+    ["sídliště", "housing estate", "neuter – {to}"],
+    ["oddělení", "department", "neuter – {to}"],
+    ["zaměstnání", "job, employment", "neuter – {to}"],
+    ["vzdělání", "education", "neuter – {to}"]
+  ],
+  "summary": "<ul><li>Masculine {on} / {ten}: words ending in <b>-k</b> or <b>-d</b> — {vlak}, {oběd}.</li><li>Feminine {ona} / {ta}: words ending in <b>-a</b>, <b>-ie</b> or <b>-ost</b> — {káva}, {galerie}, {radost}.</li><li>Neuter {ono} / {to}: words ending in <b>-o</b>, <b>-í</b> or <b>-ště</b> — {mléko}, {náměstí}, {letiště}.</li><li>Careful: {místnost} ends in a consonant but is feminine.</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "Words ending in <b>-d</b> are usually…", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "Words ending in <b>-ost</b> are usually…", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false},
+    {"type": "choice", "q": "Words ending in <b>-ště</b> are usually…", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 2, "shuffle": false},
+    {"type": "choice", "q": "What gender is {oběd}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 0, "shuffle": false, "explain": "It ends in -d: {ten oběd}."},
+    {"type": "choice", "q": "What gender is {obchod}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 0, "shuffle": false, "explain": "It ends in -d: {ten obchod}."},
+    {"type": "choice", "q": "What gender is {energie}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in -ie: {ta energie}."},
+    {"type": "choice", "q": "What gender is {galerie}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in -ie: {ta galerie}."},
+    {"type": "choice", "q": "What gender is {radost}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in -ost: {ta radost}."},
+    {"type": "choice", "q": "What gender is {místnost}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in a consonant, but the ending is -ost, so it is feminine: {ta místnost}."},
+    {"type": "choice", "q": "What gender is {letiště}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "It ends in -ště: {to letiště}."},
+    {"type": "choice", "q": "What gender is {parkoviště}?", "options": ["masculine – {on}, {ten}", "feminine – {ona}, {ta}", "neuter – {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "It ends in -ště: {to parkoviště}."},
+    {"type": "match", "q": "Match the Czech word with its meaning.", "pairs": [["odjezd", "departure"], ["záchod", "toilet"], ["alergie", "allergy"], ["rychlost", "speed"], ["hřiště", "playground"], ["sídliště", "housing estate"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "bydliště", "options": ["{bydliště}", "{sídliště}", "{parkoviště}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "velikost", "options": ["{rychlost}", "{velikost}", "{sladkost}"], "answer": 1},
+    {"type": "choice", "q": "Which word is masculine?", "options": ["{kopie}", "{odpad}", "{historie}", "{sladkost}"], "answer": 1, "explain": "{odpad} ends in -d: {ten odpad}."},
+    {"type": "choice", "q": "Which group contains only feminine words?", "options": ["{káva}, {radost}, {galerie}", "{vlak}, {oběd}, {lék}", "{mléko}, {hřiště}, {náměstí}"], "answer": 0},
+    {"type": "type", "q": "Type the Czech word for “airport”.", "answer": ["letiště"], "explain": "{to letiště}"},
+    {"type": "type", "q": "Type the Czech word for “lunch”.", "answer": ["oběd"], "explain": "{ten oběd}"},
+    {"type": "type", "q": "Which word goes with {kopie}: {ten}, {ta} or {to}? Type it.", "answer": ["ta"], "explain": "{ta kopie}"},
+    {"type": "type", "q": "Which word goes with {hřiště}: {ten}, {ta} or {to}? Type it.", "answer": ["to"], "explain": "{to hřiště}"}
+  ]
+}

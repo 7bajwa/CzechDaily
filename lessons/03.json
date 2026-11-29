@@ -1,0 +1,354 @@
+{
+  "title": "Czech names and titles",
+  "topic": "Names, surnames, Mr and Mrs",
+  "intro": "{Dobrý den!} Today's lesson is about names. Czech names are very practical: from a first name, and even from a surname, you can usually tell whether the person is a man or a woman. You will also learn the Czech words for Mr, Mrs and Miss, and how names change when you speak directly to someone.",
+  "goals": [
+    "First name and surname: {křestní jméno} and {příjmení}",
+    "How to recognise men's and women's names",
+    "Women's surnames ending in {-ová} or {-á}: {Novák} → {Nováková}",
+    "Titles {pan}, {paní}, {slečna} and the calling forms {pane}, {paní}, {slečno}",
+    "Common Czech names and their friendly short forms"
+  ],
+  "sections": [
+    {
+      "h": "First name and surname",
+      "html": "<p>A Czech name has two parts, like in English:</p><ul><li>{křestní jméno} — first name (literally “christening name”)</li><li>{příjmení} — surname, family name</li></ul><p>The first name comes first: {Jana Nováková}, {Petr Dvořák}.</p><p><b>Pronunciation:</b> in Czech the stress is always on the <b>first syllable</b> of a word: <b>JA</b>-na, <b>MAR</b>-tin, <b>NO</b>-vák. Listen: {Jana}, {Martin}, {Novák}. The letter {ř}, as in {příjmení} or {Jiří}, is a famous Czech sound: try saying a rolled “r” and the “s” of “pleasure” at the same time. Don't worry if it is hard at first; even Czech children learn it last.</p>"
+    },
+    {
+      "h": "Men's and women's first names",
+      "html": "<p><b>Men's names</b> mostly end in a <b>consonant</b>: {Jan}, {Petr}, {Josef}, {Pavel}, {Martin}, {Tomáš}, {Jaroslav}, {Miroslav}, {Zdeněk}, {Václav}, {Michal}, {František}, {Jakub}, {Karel}, {Ondřej}. A small exception is {Jiří}, which ends in a long {í}.</p><p><b>Women's names</b> mostly end in <b>-a</b>: {Jana}, {Eva}, {Hana}, {Anna}, {Lenka}, {Kateřina}, {Věra}, {Alena}, {Petra}, {Veronika}, {Jaroslava}, {Tereza}, {Martina}, {Ivana}, {Dana}, {Helena}, {Kristýna}. A few end in <b>-e</b>: {Marie}, {Lucie}.</p><p>Many names come in pairs: {Petr} and {Petra}, {Martin} and {Martina}, {Jaroslav} and {Jaroslava}, {Jan} and {Jana}.</p><p>Among the most common Czech names are {Jiří}, {Jan} and {Petr} for men, and {Jana}, {Marie} and {Eva} for women.</p>"
+    },
+    {
+      "h": "Friendly short forms",
+      "html": "<p>Between friends and in the family, Czechs often use a short or friendly form of the name:</p><table><thead><tr><th>Full name</th><th>Friendly form</th></tr></thead><tbody><tr><td>{Jiří}</td><td>{Jirka}</td></tr><tr><td>{Jan}</td><td>{Honza}</td></tr><tr><td>{Josef}</td><td>{Pepa}</td></tr><tr><td>{Václav}</td><td>{Vašek}</td></tr><tr><td>{František}</td><td>{Franta}</td></tr><tr><td>{Kateřina}</td><td>{Katka}</td></tr></tbody></table><p>Some of them look nothing like the full name: {Honza} for {Jan} and {Pepa} for {Josef} simply have to be learned.</p><div class=\"tip\">Be careful: {Jirka}, {Honza}, {Pepa} and {Franta} end in <b>-a</b>, but they are men! The rule “-a means a woman” is only for full first names.</div>"
+    },
+    {
+      "h": "Surnames: -ová for women",
+      "html": "<p>In Czech, a man and a woman from the same family do not have exactly the same surname. A woman's surname usually ends in <b>-ová</b>, so you can tell from the surname alone whether you are talking about a man or a woman. Originally, {-ová} meant something like “belonging to” the family.</p><table><thead><tr><th>Man</th><th>Woman</th></tr></thead><tbody><tr><td>{Novák}</td><td>{Nováková}</td></tr><tr><td>{Dvořák}</td><td>{Dvořáková}</td></tr><tr><td>{Svoboda}</td><td>{Svobodová}</td></tr><tr><td>{Kučera}</td><td>{Kučerová}</td></tr><tr><td>{Král}</td><td>{Králová}</td></tr></tbody></table><p>If the man's surname ends in <b>-a</b>, the <b>-a</b> disappears: {Svoboda} becomes {Svobodová}, not “Svobodaová”. Sometimes a small {e} also falls out: {Němec} becomes {Němcová}, {Hájek} becomes {Hájková}.</p><p>Some surnames look like adjectives and end in <b>-ý</b>. For women they simply change <b>-ý</b> to <b>-á</b>:</p><ul><li>{Novotný} → {Novotná}</li><li>{Veselý} → {Veselá}</li><li>{Černý} → {Černá}</li></ul><div class=\"tip\">Czech newspapers often add {-ová} even to foreign women's names. Today a Czech woman may also choose an official surname without {-ová}, but the {-ová} form is still by far the most common.</div>"
+    },
+    {
+      "h": "Mr, Mrs and Miss",
+      "html": "<ul><li>{pan} — Mr</li><li>{paní} — Mrs, Ms; for adult women</li><li>{slečna} — Miss; for a young woman who is not married</li></ul><p>These titles go with a <b>surname</b> or with a <b>job title</b>: {pan Novák}, {paní Nováková}, {slečna Králová}, but also {pan doktor} — the doctor, {paní učitelka} — the teacher, {pan ředitel} — the director. Czech uses {pan} and {paní} with jobs much more than English does.</p><p>{Slečna} can also go with a first name, for example {slečna Eva}. Today many young women prefer to be called {paní}, so when unsure, {paní} is the safe choice.</p><p><b>Pronunciation:</b> {paní} has a long <b>í</b> at the end, like “ee” in “see”: “PA-nee”.</p>"
+    },
+    {
+      "h": "Speaking directly to someone",
+      "html": "<p>When you talk <b>directly to</b> a person, Czech uses a special calling form. You met it in Days 1 and 2. Here are the main patterns:</p><table><thead><tr><th>Talking about someone</th><th>Talking to someone</th></tr></thead><tbody><tr><td>{pan Novák}</td><td>{pane Nováku}</td></tr><tr><td>{pan Svoboda}</td><td>{pane Svobodo}</td></tr><tr><td>{pan Novotný}</td><td>{pane Novotný}</td></tr><tr><td>{pan doktor}</td><td>{pane doktore}</td></tr><tr><td>{pan učitel}</td><td>{pane učiteli}</td></tr><tr><td>{paní Nováková}</td><td>{paní Nováková}</td></tr><tr><td>{paní doktorka}</td><td>{paní doktorko}</td></tr><tr><td>{slečna Jana}</td><td>{slečno Jano}</td></tr></tbody></table><p>Simple rules for a beginner:</p><ul><li>{pan} always becomes {pane}.</li><li>{paní} never changes.</li><li>{slečna} becomes {slečno}.</li><li>Words and names ending in <b>-a</b> change it to <b>-o</b>: {Jana} → {Jano}, {Lenka} → {Lenko}, {Jirka} → {Jirko}, {Honza} → {Honzo}, {doktorka} → {doktorko}.</li><li>Women's surnames in {-ová} or {-á} and men's surnames in {-ý} don't change.</li></ul><p>Men's names that end in a consonant change too, for example {Petr} → {Petře}, {Tomáš} → {Tomáši}, {Martin} → {Martine}. You will pick these up with time.</p><div class=\"tip\">If you forget the calling form and say {pane Novák}, people will still understand you, and you will hear it in casual speech too. {Pane Nováku} is the correct and polite form.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>At an office (formal)</b></p><p>— {Dobrý den. Jak se jmenujete?} (Good day. What is your name?)<br>— {Jmenuji se Petr Dvořák.} (My name is Petr Dvořák.)<br>— {Děkuji, pane Dvořáku. A vy?} (Thank you, Mr Dvořák. And you?)<br>— {Jmenuji se Hana Dvořáková.} (My name is Hana Dvořáková.)<br>— {Děkuji, paní Dvořáková.} (Thank you, Mrs Dvořáková.)</p><p><b>At a party (informal)</b></p><p>— {Ahoj, jak se jmenuješ?} (Hi, what's your name?)<br>— {Jiří, ale říkají mi Jirka. A ty?} (Jiří, but people call me Jirka. And you?)<br>— {Kateřina, ale říkej mi Katka.} (Kateřina, but call me Katka.)<br>— {Ahoj, Katko!} (Hi, Katka!)</p><p>Notice {Jak se jmenujete?} with <b>-te</b> in the formal dialogue and {Jak se jmenuješ?} with <b>-š</b> in the informal one, just like in Day 2.</p>"
+    }
+  ],
+  "vocab": [
+    [
+      "křestní jméno",
+      "first name",
+      ""
+    ],
+    [
+      "příjmení",
+      "surname",
+      ""
+    ],
+    [
+      "pan",
+      "Mr",
+      "calling form {pane}"
+    ],
+    [
+      "paní",
+      "Mrs, Ms",
+      "doesn't change"
+    ],
+    [
+      "slečna",
+      "Miss",
+      "calling form {slečno}"
+    ],
+    [
+      "pan doktor / paní doktorka",
+      "doctor (man / woman)",
+      "{pane doktore}, {paní doktorko}"
+    ],
+    [
+      "pan učitel / paní učitelka",
+      "teacher (man / woman)",
+      "{pane učiteli}, {paní učitelko}"
+    ],
+    [
+      "pan ředitel / paní ředitelka",
+      "director (man / woman)",
+      "{pane řediteli}, {paní ředitelko}"
+    ],
+    [
+      "Novák / Nováková",
+      "a common surname (man / woman)",
+      "{pane Nováku}"
+    ],
+    [
+      "Novotný / Novotná",
+      "an adjective surname (man / woman)",
+      "{pane Novotný}"
+    ],
+    [
+      "Jak se jmenujete?",
+      "What is your name?",
+      "formal"
+    ],
+    [
+      "Jak se jmenuješ?",
+      "What is your name?",
+      "informal"
+    ],
+    [
+      "Jmenuji se…",
+      "My name is…",
+      "in speech also {jmenuju se}"
+    ],
+    [
+      "Jirka",
+      "short form of {Jiří}",
+      ""
+    ],
+    [
+      "Honza",
+      "short form of {Jan}",
+      ""
+    ],
+    [
+      "Pepa",
+      "short form of {Josef}",
+      ""
+    ],
+    [
+      "Vašek",
+      "short form of {Václav}",
+      ""
+    ],
+    [
+      "Katka",
+      "short form of {Kateřina}",
+      ""
+    ],
+    [
+      "muž",
+      "man",
+      ""
+    ],
+    [
+      "žena",
+      "woman",
+      ""
+    ]
+  ],
+  "summary": "<ul><li>{Křestní jméno} = first name, {příjmení} = surname.</li><li>Men's first names mostly end in a consonant, women's mostly in <b>-a</b>, a few in <b>-e</b>.</li><li>Women's surnames: {Novák} → {Nováková}, {Svoboda} → {Svobodová}, {Novotný} → {Novotná}.</li><li>{Pan} = Mr, {paní} = Mrs, {slečna} = Miss. They go with a surname or a job: {pan doktor}, {paní učitelka}.</li><li>Speaking directly: {pane Nováku}, {pane doktore}, {paní doktorko}, {slečno Jano}. {Paní} itself never changes.</li><li>Friendly forms: {Jirka}, {Honza}, {Pepa}, {Vašek}, {Katka}.</li></ul>",
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "{Pavel} is the name of…",
+      "options": [
+        "a man",
+        "a woman"
+      ],
+      "answer": 0,
+      "shuffle": false
+    },
+    {
+      "type": "choice",
+      "q": "{Lenka} is the name of…",
+      "options": [
+        "a man",
+        "a woman"
+      ],
+      "answer": 1,
+      "shuffle": false
+    },
+    {
+      "type": "choice",
+      "q": "{Lucie} is the name of…",
+      "options": [
+        "a man",
+        "a woman"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "A few women's names end in <b>-e</b>: {Marie}, {Lucie}."
+    },
+    {
+      "type": "choice",
+      "q": "{Jirka} is the name of…",
+      "options": [
+        "a man",
+        "a woman"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "{Jirka} is the friendly form of {Jiří}. Short forms can end in <b>-a</b> even for men."
+    },
+    {
+      "type": "choice",
+      "q": "{Paní Novotná} is…",
+      "options": [
+        "a man",
+        "a woman"
+      ],
+      "answer": 1,
+      "shuffle": false
+    },
+    {
+      "type": "choice",
+      "q": "{Pane Kučero} — are you talking to a man or a woman?",
+      "options": [
+        "a man",
+        "a woman"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "{Pane} is only for men. {Kučera} is a man's surname that ends in <b>-a</b>."
+    },
+    {
+      "type": "match",
+      "q": "Match the Czech word with its meaning.",
+      "pairs": [
+        [
+          "pan",
+          "Mr"
+        ],
+        [
+          "paní",
+          "Mrs"
+        ],
+        [
+          "slečna",
+          "Miss"
+        ],
+        [
+          "příjmení",
+          "surname"
+        ],
+        [
+          "křestní jméno",
+          "first name"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "q": "Mr Novák's wife is called…",
+      "options": [
+        "{paní Novák}",
+        "{paní Nováková}",
+        "{paní Nováka}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Mr Novotný's wife is called…",
+      "options": [
+        "{paní Novotnová}",
+        "{paní Novotná}",
+        "{paní Novotný}"
+      ],
+      "answer": 1,
+      "explain": "Surnames in <b>-ý</b> change to <b>-á</b>."
+    },
+    {
+      "type": "choice",
+      "q": "Which name is a friendly form of {Jan}?",
+      "options": [
+        "{Honza}",
+        "{Jirka}",
+        "{Pepa}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "{Pepa} is a friendly form of…",
+      "options": [
+        "{Petr}",
+        "{Pavel}",
+        "{Josef}"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "{Vašek} is a friendly form of…",
+      "options": [
+        "{Václav}",
+        "{Vladimír}",
+        "{Tomáš}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "Dvořáková",
+      "options": [
+        "{Dvořák}",
+        "{Dvořáková}"
+      ],
+      "answer": 1,
+      "shuffle": false
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "pane doktore",
+      "options": [
+        "{pan doktor}",
+        "{pane doktore}",
+        "{paní doktorko}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "You are speaking directly to Mr Dvořák. What do you say?",
+      "options": [
+        "{Dobrý den, pane Dvořáku.}",
+        "{Dobrý den, pan Dvořák.}",
+        "{Dobrý den, paní Dvořáková.}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "You are speaking directly to your female doctor. What do you say?",
+      "options": [
+        "{Dobrý den, paní doktorka.}",
+        "{Dobrý den, paní doktorko.}",
+        "{Dobrý den, pane doktore.}"
+      ],
+      "answer": 1,
+      "explain": "When you speak to someone, <b>-a</b> changes to <b>-o</b>: {doktorka} → {doktorko}."
+    },
+    {
+      "type": "type",
+      "q": "Mr Svoboda's wife is Mrs ___ ?",
+      "answer": [
+        "Svobodová"
+      ],
+      "explain": "The <b>-a</b> disappears: {Svobodová}."
+    },
+    {
+      "type": "type",
+      "q": "Mr Veselý's wife is Mrs ___ ?",
+      "answer": [
+        "Veselá"
+      ],
+      "explain": "<b>-ý</b> becomes <b>-á</b>: {Veselá}."
+    },
+    {
+      "type": "type",
+      "q": "Greet your friend Jana: <b lang=\"cs\">Ahoj, ___!</b>",
+      "answer": [
+        "Jano"
+      ],
+      "explain": "{Ahoj, Jano!}"
+    }
+  ]
+}
