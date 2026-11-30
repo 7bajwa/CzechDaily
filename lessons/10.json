@@ -5,13 +5,13 @@
   "goals": [
     "How to pronounce {e} and long {é}",
     "What the hook in {ě} does and after which letters it appears",
-    "The three groups: {bě}, {pě}, {vě} — {dě}, {tě}, {ně} — {mě}",
+    "The three groups: {bě}, {pě}, {vě} - {dě}, {tě}, {ně} - {mě}",
     "Everyday words like {děkuju}, {pět}, {devět}, {město} and {Těší mě}"
   ],
   "sections": [
     {
       "h": "{E} and long {é}",
-      "html": "<p>Czech {e} sounds like the “e” in <b>bed</b> or <b>pen</b>. It is always clear and always pronounced, also at the end of a word. It never sounds like the English “ee” in see, and it is never silent.</p><ul><li>{pes} — dog, {den} — day, {jeden} — one, {zelený} — green, {kde} — where</li></ul><p>The small stick makes the vowel long. {é} has the same sound, only held about twice as long.</p><ul><li>{léto} — summer, {mléko} — milk, {lépe} — better, {šéf} — boss, {dobré ráno} — good morning</li></ul><div class=\"tip\">Do not let a final {e} disappear the way it does in English words like “make”. In {kde} or {dobře}, the {e} at the end must be heard clearly.</div>"
+      "html": "<p>Czech {e} sounds like the “e” in <b>bed</b> or <b>pen</b>. It is always clear and always pronounced, also at the end of a word. It never sounds like the English “ee” in see, and it is never silent.</p><ul><li>{pes} - dog, {den} - day, {jeden} - one, {zelený} - green, {kde} - where</li></ul><p>The small stick makes the vowel long. {é} has the same sound, only held about twice as long.</p><ul><li>{léto} - summer, {mléko} - milk, {lépe} - better, {šéf} - boss, {dobré ráno} - good morning</li></ul><div class=\"tip\">Do not let a final {e} disappear the way it does in English words like “make”. In {kde} or {dobře}, the {e} at the end must be heard clearly.</div>"
     },
     {
       "h": "{Ě}: a hook that works on the letter before",
@@ -19,19 +19,19 @@
     },
     {
       "h": "{Bě}, {pě}, {vě}: say a little “y”",
-      "html": "<p>After {b}, {p} and {v}, read {ě} as {je}, like “ye” in <b>yes</b>.</p><p><b>{bě}</b>: {oběd} — lunch, {běhat} — to run, {běžný} — common, {obě} — both, {příběh} — story, {tobě} — to you.</p><p><b>{pě}</b>: {pět} — five, {pěkný} — nice, {opět} — again, {pěna} — foam, {pěšky} — on foot.</p><p><b>{vě}</b>: {vědět} — to know, {devět} — nine, {věda} — science, {větší} — bigger, {květák} — cauliflower, {hovězí} — beef.</p><div class=\"tip\">So {pět} sounds like “pyet”, and {devět} sounds like “devyet”. The “y” is short and light, just a glide into the {e}.</div>"
+      "html": "<p>After {b}, {p} and {v}, read {ě} as {je}, like “ye” in <b>yes</b>.</p><p><b>{bě}</b>: {oběd} - lunch, {běhat} - to run, {běžný} - common, {obě} - both, {příběh} - story, {tobě} - to you.</p><p><b>{pě}</b>: {pět} - five, {pěkný} - nice, {opět} - again, {pěna} - foam, {pěšky} - on foot.</p><p><b>{vě}</b>: {vědět} - to know, {devět} - nine, {věda} - science, {větší} - bigger, {květák} - cauliflower, {hovězí} - beef.</p><div class=\"tip\">So {pět} sounds like “pyet”, and {devět} sounds like “devyet”. The “y” is short and light, just a glide into the {e}.</div>"
     },
     {
       "h": "{Dě}, {tě}, {ně}: soft d, t and n",
-      "html": "<p>After {d}, {t} and {n}, the hook makes the consonant soft, exactly like the soft {ď}, {ť} and {ň} from Day 8. Before {e}, Czech does not write {ď} or {ť}. It writes the hook on the {e} instead.</p><p><b>{dě}</b> = {ďe}: {dělat} — to do, {pozdě} — late, {pondělí} — Monday, {děkuju} — thank you, {ve vodě} — in the water.</p><p><b>{tě}</b> = {ťe}: {tělo} — body, {chtěl} — he wanted, {těžký} — heavy, {soutěž} — competition, {Těší mě.} — Nice to meet you.</p><p><b>{ně}</b> = {ňe}: {něco} — something, {někdo} — somebody, {někdy} — sometimes, {někde} — somewhere, {hodně} — a lot.</p><div class=\"tip\">Compare hard and soft: in {ten} — that, and {ne} — no, the t and n are hard. In {těžký} and {něco}, they are soft. This is the same softening you know from {di}, {ti}, {ni}: {dítě}, {tiše}, {nic}.</div>"
+      "html": "<p>After {d}, {t} and {n}, the hook makes the consonant soft, exactly like the soft {ď}, {ť} and {ň} from Day 8. Before {e}, Czech does not write {ď} or {ť}. It writes the hook on the {e} instead.</p><p><b>{dě}</b> = {ďe}: {dělat} - to do, {pozdě} - late, {pondělí} - Monday, {děkuju} - thank you, {ve vodě} - in the water.</p><p><b>{tě}</b> = {ťe}: {tělo} - body, {chtěl} - he wanted, {těžký} - heavy, {soutěž} - competition, {Těší mě.} - Nice to meet you.</p><p><b>{ně}</b> = {ňe}: {něco} - something, {někdo} - somebody, {někdy} - sometimes, {někde} - somewhere, {hodně} - a lot.</p><div class=\"tip\">Compare hard and soft: in {ten} - that, and {ne} - no, the t and n are hard. In {těžký} and {něco}, they are soft. This is the same softening you know from {di}, {ti}, {ni}: {dítě}, {tiše}, {nic}.</div>"
     },
     {
       "h": "{Mě} = {mňe}",
-      "html": "<p>The last group has only one letter. After {m}, {ě} sounds like {ňe}, so {mě} is pronounced {mňe}.</p><ul><li>{město} — town, city</li><li>{měl} — he had</li><li>{teploměr} — thermometer</li><li>{umění} — art</li></ul><p>Czech also has the spelling {mně}, with a real {n}. It sounds exactly the same as {mě}. Both {mě} and {mně} mean “me”, in different grammatical cases. By listening you cannot tell which one is written. You will learn when to write which one later in the course. For now, just remember they sound identical.</p><div class=\"tip\">You already use {mě} in a very common phrase: {Těší mě.} — Nice to meet you. It contains two of today's sounds: {tě} and {mě}.</div>"
+      "html": "<p>The last group has only one letter. After {m}, {ě} sounds like {ňe}, so {mě} is pronounced {mňe}.</p><ul><li>{město} - town, city</li><li>{měl} - he had</li><li>{teploměr} - thermometer</li><li>{umění} - art</li></ul><p>Czech also has the spelling {mně}, with a real {n}. It sounds exactly the same as {mě}. Both {mě} and {mně} mean “me”, in different grammatical cases. By listening you cannot tell which one is written. You will learn when to write which one later in the course. For now, just remember they sound identical.</p><div class=\"tip\">You already use {mě} in a very common phrase: {Těší mě.} - Nice to meet you. It contains two of today's sounds: {tě} and {mě}.</div>"
     },
     {
       "h": "Read aloud",
-      "html": "<ul><li>{Dobrý den, těší mě.} — Hello, nice to meet you.</li><li>{Děkuju, to je pěkné.} — Thank you, that is nice.</li><li>{V pondělí jdu pěšky do města.} — On Monday I am walking to town.</li><li>{Někdo tam něco dělá.} — Somebody is doing something there.</li><li>{Je pět, devět, nebo deset?} — Is it five, nine, or ten?</li></ul>"
+      "html": "<ul><li>{Dobrý den, těší mě.} - Hello, nice to meet you.</li><li>{Děkuju, to je pěkné.} - Thank you, that is nice.</li><li>{V pondělí jdu pěšky do města.} - On Monday I am walking to town.</li><li>{Někdo tam něco dělá.} - Somebody is doing something there.</li><li>{Je pět, devět, nebo deset?} - Is it five, nine, or ten?</li></ul>"
     }
   ],
   "vocab": [

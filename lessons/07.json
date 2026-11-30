@@ -15,7 +15,7 @@
     },
     {
       "h": "The rule: hard consonant + y",
-      "html": "<p>Yesterday you learned that {i} and {y} sound the same. So how do you know which one to write? The hard consonants give the first answer: in Czech words, after {h}, {ch}, {k}, {r}, {d}, {t}, {n} we write the hard {y} or {ý}.</p><ul><li>{nohy} — legs</li><li>{ryba} — fish</li><li>{rychle} — quickly</li><li>{drahý} — expensive</li><li>{týden} — week</li><li>{tady} — here</li><li>{chyba} — mistake</li></ul><p>There are exceptions, mostly in words that came into Czech from other languages: {kari} curry, {kino} cinema, {chemie} chemistry. These are written with {i}.</p><div class=\"tip\"><b>Hard letter, hard y.</b> When you hear the “i” sound after {h}, {ch}, {k}, {r}, or after a hard-sounding {d}, {t}, {n}, in an ordinary Czech word, write {y}. When {d}, {t}, {n} sound soft, as in {ticho}, Czech writes {i}; more in the next lesson. This one rule already fixes many spelling mistakes.</div>"
+      "html": "<p>Yesterday you learned that {i} and {y} sound the same. So how do you know which one to write? The hard consonants give the first answer: in Czech words, after {h}, {ch}, {k}, {r}, {d}, {t}, {n} we write the hard {y} or {ý}.</p><ul><li>{nohy} - legs</li><li>{ryba} - fish</li><li>{rychle} - quickly</li><li>{drahý} - expensive</li><li>{týden} - week</li><li>{tady} - here</li><li>{chyba} - mistake</li></ul><p>There are exceptions, mostly in words that came into Czech from other languages: {kari} curry, {kino} cinema, {chemie} chemistry. These are written with {i}.</p><div class=\"tip\"><b>Hard letter, hard y.</b> When you hear the “i” sound after {h}, {ch}, {k}, {r}, or after a hard-sounding {d}, {t}, {n}, in an ordinary Czech word, write {y}. When {d}, {t}, {n} sound soft, as in {ticho}, Czech writes {i}; more in the next lesson. This one rule already fixes many spelling mistakes.</div>"
     },
     {
       "h": "H: a voiced h",
@@ -35,7 +35,7 @@
     },
     {
       "h": "Bonus: how to say “not”",
-      "html": "<p>Look at {nemám}, “I don't have”. To make a verb negative, Czech puts {ne} in front of it and writes everything as <b>one word</b>:</p><ul><li>{mám} — I have; {nemám} — I don't have</li><li>{vidím} — I see; {nevidím} — I don't see</li></ul><p>Because stress is always on the first syllable, the stress moves to {ne}: <b>NE</b>-mám.</p>"
+      "html": "<p>Look at {nemám}, “I don't have”. To make a verb negative, Czech puts {ne} in front of it and writes everything as <b>one word</b>:</p><ul><li>{mám} - I have; {nemám} - I don't have</li><li>{vidím} - I see; {nevidím} - I don't see</li></ul><p>Because stress is always on the first syllable, the stress moves to {ne}: <b>NE</b>-mám.</p>"
     }
   ],
   "vocab": [
@@ -332,7 +332,7 @@
       "answer": [
         "nemám"
       ],
-      "explain": "{nemám} — one word."
+      "explain": "{nemám} - one word."
     },
     {
       "type": "type",

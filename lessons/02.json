@@ -15,7 +15,7 @@
     },
     {
       "h": "When to switch from vy to ty",
-      "html": "<p>When Czech adults meet for the first time, they always use {vy}. Only after they know each other better, and only when they <b>agree</b> on it, do they start using {ty}. Usually the older person, the woman, or the boss offers it with the question {Můžeme si tykat?} — “Can we say ty to each other?”</p><p>There are two useful verbs for this:</p><ul><li>{tykat} — to say {ty} to someone, to speak informally</li><li>{vykat} — to say {vy} to someone, to speak formally</li></ul><p>Adults say {ty} to children, but children say {vy} to adults they don't know, and to their teachers.</p><div class=\"tip\"><b>Golden rule:</b> if you are not sure, use {vy}. Nobody will be offended by too much respect.</div>"
+      "html": "<p>When Czech adults meet for the first time, they always use {vy}. Only after they know each other better, and only when they <b>agree</b> on it, do they start using {ty}. Usually the older person, the woman, or the boss offers it with the question {Můžeme si tykat?} - “Can we say ty to each other?”</p><p>There are two useful verbs for this:</p><ul><li>{tykat} - to say {ty} to someone, to speak informally</li><li>{vykat} - to say {vy} to someone, to speak formally</li></ul><p>Adults say {ty} to children, but children say {vy} to adults they don't know, and to their teachers.</p><div class=\"tip\"><b>Golden rule:</b> if you are not sure, use {vy}. Nobody will be offended by too much respect.</div>"
     },
     {
       "h": "The verb ending tells you: -š or -te",
@@ -23,15 +23,15 @@
     },
     {
       "h": "Short questions in both styles",
-      "html": "<ul><li>{Jak se máš?} / {Jak se máte?} — How are you?</li><li>{Kam jdeš?} / {Kam jdete?} — Where are you going?</li><li>{Potřebuješ něco?} / {Potřebujete něco?} — Do you need anything?</li><li>{Kdy přijdeš?} / {Kdy přijdete?} — When will you come?</li></ul><p>In each pair, the first question is informal and the second is formal.</p><p>You will also hear two other forms of “you”: {tě} for {ty} and {vás} for {vy}. A man says {Rád tě vidím} to a friend and {Rád vás vidím} to someone he speaks to formally. Both mean “Nice to see you.” A woman says {ráda} instead of {rád}.</p>"
+      "html": "<ul><li>{Jak se máš?} / {Jak se máte?} - How are you?</li><li>{Kam jdeš?} / {Kam jdete?} - Where are you going?</li><li>{Potřebuješ něco?} / {Potřebujete něco?} - Do you need anything?</li><li>{Kdy přijdeš?} / {Kdy přijdete?} - When will you come?</li></ul><p>In each pair, the first question is informal and the second is formal.</p><p>You will also hear two other forms of “you”: {tě} for {ty} and {vás} for {vy}. A man says {Rád tě vidím} to a friend and {Rád vás vidím} to someone he speaks to formally. Both mean “Nice to see you.” A woman says {ráda} instead of {rád}.</p>"
     },
     {
       "h": "Greetings and names in each style",
-      "html": "<table><thead><tr><th></th><th>Informal (ty)</th><th>Formal (vy)</th></tr></thead><tbody><tr><td>Hello</td><td>{Ahoj}, {Čau}</td><td>{Dobrý den}, {Dobrý večer}</td></tr><tr><td>Goodbye</td><td>{Ahoj}, {Čau}</td><td>{Na shledanou}</td></tr><tr><td>Name</td><td>first name: {Jirko}, {Lenko}, {Honzo}</td><td>title or surname: {pane doktore}, {paní Nováková}</td></tr></tbody></table><p>{Dobrý den} means “good day” and works all day long. {Na shledanou} means “goodbye”, literally “until we see each other again”.</p><p>In formal Czech you say {pane} — Mr — to a man and {paní} — Mrs — to a woman, followed by a surname or a job title:</p><ul><li>{pane doktore} — doctor (to a man)</li><li>{paní doktorko} — doctor (to a woman)</li><li>{pane učiteli} — teacher (to a man)</li><li>{paní učitelko} — teacher (to a woman)</li><li>{pane řediteli} — director, headmaster</li><li>{pane Nováku}, {paní Nováková} — Mr Novák, Mrs Nováková</li></ul><p>In informal Czech you simply use the first name, often a friendly short form: {Ahoj, Jirko!}</p><div class=\"tip\">Names and titles change their ending when you speak directly to someone: {pan doktor} becomes {pane doktore}, {Jana} becomes {Jano}. Day 3 explains this calling form in detail.</div>"
+      "html": "<table><thead><tr><th></th><th>Informal (ty)</th><th>Formal (vy)</th></tr></thead><tbody><tr><td>Hello</td><td>{Ahoj}, {Čau}</td><td>{Dobrý den}, {Dobrý večer}</td></tr><tr><td>Goodbye</td><td>{Ahoj}, {Čau}</td><td>{Na shledanou}</td></tr><tr><td>Name</td><td>first name: {Jirko}, {Lenko}, {Honzo}</td><td>title or surname: {pane doktore}, {paní Nováková}</td></tr></tbody></table><p>{Dobrý den} means “good day” and works all day long. {Na shledanou} means “goodbye”, literally “until we see each other again”.</p><p>In formal Czech you say {pane} - Mr - to a man and {paní} - Mrs - to a woman, followed by a surname or a job title:</p><ul><li>{pane doktore} - doctor (to a man)</li><li>{paní doktorko} - doctor (to a woman)</li><li>{pane učiteli} - teacher (to a man)</li><li>{paní učitelko} - teacher (to a woman)</li><li>{pane řediteli} - director, headmaster</li><li>{pane Nováku}, {paní Nováková} - Mr Novák, Mrs Nováková</li></ul><p>In informal Czech you simply use the first name, often a friendly short form: {Ahoj, Jirko!}</p><div class=\"tip\">Names and titles change their ending when you speak directly to someone: {pan doktor} becomes {pane doktore}, {Jana} becomes {Jano}. Day 3 explains this calling form in detail.</div>"
     },
     {
       "h": "Two mini-dialogues",
-      "html": "<p><b>At the office (formal)</b></p><p>— {Dobrý den, pane řediteli.} (Good day, director.)<br>— {Dobrý den, paní Nováková. Kam jdete?} (Good day, Mrs Nováková. Where are you going?)<br>— {Jdu domů. Potřebujete něco?} (I'm going home. Do you need anything?)<br>— {Ne, děkuji. Na shledanou.} (No, thank you. Goodbye.)<br>— {Na shledanou.}</p><p><b>Two friends (informal)</b></p><p>— {Ahoj, Honzo! Kam jdeš?} (Hi, Honza! Where are you going?)<br>— {Čau, Lenko! Jdu domů. A ty?} (Hi, Lenka! I'm going home. And you?)<br>— {Taky. Potřebuješ něco?} (Me too. Do you need anything?)<br>— {Ne, díky. Ahoj!} (No, thanks. Bye!)</p><p>Listen to the endings: {jdete} and {potřebujete} in the first dialogue, {jdeš} and {potřebuješ} in the second.</p>"
+      "html": "<p><b>At the office (formal)</b></p><p>- {Dobrý den, pane řediteli.} (Good day, director.)<br>- {Dobrý den, paní Nováková. Kam jdete?} (Good day, Mrs Nováková. Where are you going?)<br>- {Jdu domů. Potřebujete něco?} (I'm going home. Do you need anything?)<br>- {Ne, děkuji. Na shledanou.} (No, thank you. Goodbye.)<br>- {Na shledanou.}</p><p><b>Two friends (informal)</b></p><p>- {Ahoj, Honzo! Kam jdeš?} (Hi, Honza! Where are you going?)<br>- {Čau, Lenko! Jdu domů. A ty?} (Hi, Lenka! I'm going home. And you?)<br>- {Taky. Potřebuješ něco?} (Me too. Do you need anything?)<br>- {Ne, díky. Ahoj!} (No, thanks. Bye!)</p><p>Listen to the endings: {jdete} and {potřebujete} in the first dialogue, {jdeš} and {potřebuješ} in the second.</p>"
     }
   ],
   "vocab": [
@@ -147,7 +147,7 @@
     },
     {
       "type": "choice",
-      "q": "{Ahoj, Franto.} — is this {ty} or {vy}?",
+      "q": "{Ahoj, Franto.} - is this {ty} or {vy}?",
       "options": [
         "{ty}",
         "{vy}"
@@ -158,7 +158,7 @@
     },
     {
       "type": "choice",
-      "q": "{Dobrý den, pane řediteli.} — is this {ty} or {vy}?",
+      "q": "{Dobrý den, pane řediteli.} - is this {ty} or {vy}?",
       "options": [
         "{ty}",
         "{vy}"
@@ -169,7 +169,7 @@
     },
     {
       "type": "choice",
-      "q": "{Kdy přijdeš, Jano?} — is this {ty} or {vy}?",
+      "q": "{Kdy přijdeš, Jano?} - is this {ty} or {vy}?",
       "options": [
         "{ty}",
         "{vy}"
@@ -180,7 +180,7 @@
     },
     {
       "type": "choice",
-      "q": "{Musíte} — does this verb go with {ty} or {vy}?",
+      "q": "{Musíte} - does this verb go with {ty} or {vy}?",
       "options": [
         "{ty}",
         "{vy}"
@@ -191,7 +191,7 @@
     },
     {
       "type": "choice",
-      "q": "{Píšeš} — does this verb go with {ty} or {vy}?",
+      "q": "{Píšeš} - does this verb go with {ty} or {vy}?",
       "options": [
         "{ty}",
         "{vy}"

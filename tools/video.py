@@ -23,7 +23,7 @@ def decode(path):
 
 
 def tone(notes, length):
-    """Sine notes [(freq, start_s)] with exponential decay — same sounds as player.js sfx()."""
+    """Sine notes [(freq, start_s)] with exponential decay - same sounds as player.js sfx()."""
     out = np.zeros(int(SR * (max(s for _, s in notes) + length)), np.float32)
     t = np.arange(int(SR * length)) / SR
     for f, s in notes:
@@ -36,7 +36,7 @@ CHIME, TICK = tone([(880, 0), (1320, .12)], .5), tone([(1000, 0)], .06)
 
 
 def music_bed(n):
-    """Quiet, upbeat pluck arpeggio over C–G–Am–F (120 bpm), looped for the whole lesson."""
+    """Quiet, upbeat pluck arpeggio over C - G - Am - F (120 bpm), looped for the whole lesson."""
     beat = .25  # eighth notes at 120 bpm
     chords = [[261.6, 329.6, 392.0, 523.3], [196.0, 246.9, 293.7, 392.0], [220.0, 261.6, 329.6, 440.0], [174.6, 220.0, 261.6, 349.2]]
     bar = []

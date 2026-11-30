@@ -12,7 +12,7 @@
   "sections": [
     {
       "h": "First name and surname",
-      "html": "<p>A Czech name has two parts, like in English:</p><ul><li>{křestní jméno} — first name (literally “christening name”)</li><li>{příjmení} — surname, family name</li></ul><p>The first name comes first: {Jana Nováková}, {Petr Dvořák}.</p><p><b>Pronunciation:</b> in Czech the stress is always on the <b>first syllable</b> of a word: <b>JA</b>-na, <b>MAR</b>-tin, <b>NO</b>-vák. Listen: {Jana}, {Martin}, {Novák}. The letter {ř}, as in {příjmení} or {Jiří}, is a famous Czech sound: try saying a rolled “r” and the “s” of “pleasure” at the same time. Don't worry if it is hard at first; even Czech children learn it last.</p>"
+      "html": "<p>A Czech name has two parts, like in English:</p><ul><li>{křestní jméno} - first name (literally “christening name”)</li><li>{příjmení} - surname, family name</li></ul><p>The first name comes first: {Jana Nováková}, {Petr Dvořák}.</p><p><b>Pronunciation:</b> in Czech the stress is always on the <b>first syllable</b> of a word: <b>JA</b>-na, <b>MAR</b>-tin, <b>NO</b>-vák. Listen: {Jana}, {Martin}, {Novák}. The letter {ř}, as in {příjmení} or {Jiří}, is a famous Czech sound: try saying a rolled “r” and the “s” of “pleasure” at the same time. Don't worry if it is hard at first; even Czech children learn it last.</p>"
     },
     {
       "h": "Men's and women's first names",
@@ -28,7 +28,7 @@
     },
     {
       "h": "Mr, Mrs and Miss",
-      "html": "<ul><li>{pan} — Mr</li><li>{paní} — Mrs, Ms; for adult women</li><li>{slečna} — Miss; for a young woman who is not married</li></ul><p>These titles go with a <b>surname</b> or with a <b>job title</b>: {pan Novák}, {paní Nováková}, {slečna Králová}, but also {pan doktor} — the doctor, {paní učitelka} — the teacher, {pan ředitel} — the director. Czech uses {pan} and {paní} with jobs much more than English does.</p><p>{Slečna} can also go with a first name, for example {slečna Eva}. Today many young women prefer to be called {paní}, so when unsure, {paní} is the safe choice.</p><p><b>Pronunciation:</b> {paní} has a long <b>í</b> at the end, like “ee” in “see”: “PA-nee”.</p>"
+      "html": "<ul><li>{pan} - Mr</li><li>{paní} - Mrs, Ms; for adult women</li><li>{slečna} - Miss; for a young woman who is not married</li></ul><p>These titles go with a <b>surname</b> or with a <b>job title</b>: {pan Novák}, {paní Nováková}, {slečna Králová}, but also {pan doktor} - the doctor, {paní učitelka} - the teacher, {pan ředitel} - the director. Czech uses {pan} and {paní} with jobs much more than English does.</p><p>{Slečna} can also go with a first name, for example {slečna Eva}. Today many young women prefer to be called {paní}, so when unsure, {paní} is the safe choice.</p><p><b>Pronunciation:</b> {paní} has a long <b>í</b> at the end, like “ee” in “see”: “PA-nee”.</p>"
     },
     {
       "h": "Speaking directly to someone",
@@ -36,7 +36,7 @@
     },
     {
       "h": "Two mini-dialogues",
-      "html": "<p><b>At an office (formal)</b></p><p>— {Dobrý den. Jak se jmenujete?} (Good day. What is your name?)<br>— {Jmenuji se Petr Dvořák.} (My name is Petr Dvořák.)<br>— {Děkuji, pane Dvořáku. A vy?} (Thank you, Mr Dvořák. And you?)<br>— {Jmenuji se Hana Dvořáková.} (My name is Hana Dvořáková.)<br>— {Děkuji, paní Dvořáková.} (Thank you, Mrs Dvořáková.)</p><p><b>At a party (informal)</b></p><p>— {Ahoj, jak se jmenuješ?} (Hi, what's your name?)<br>— {Jiří, ale říkají mi Jirka. A ty?} (Jiří, but people call me Jirka. And you?)<br>— {Kateřina, ale říkej mi Katka.} (Kateřina, but call me Katka.)<br>— {Ahoj, Katko!} (Hi, Katka!)</p><p>Notice {Jak se jmenujete?} with <b>-te</b> in the formal dialogue and {Jak se jmenuješ?} with <b>-š</b> in the informal one, just like in Day 2.</p>"
+      "html": "<p><b>At an office (formal)</b></p><p>- {Dobrý den. Jak se jmenujete?} (Good day. What is your name?)<br>- {Jmenuji se Petr Dvořák.} (My name is Petr Dvořák.)<br>- {Děkuji, pane Dvořáku. A vy?} (Thank you, Mr Dvořák. And you?)<br>- {Jmenuji se Hana Dvořáková.} (My name is Hana Dvořáková.)<br>- {Děkuji, paní Dvořáková.} (Thank you, Mrs Dvořáková.)</p><p><b>At a party (informal)</b></p><p>- {Ahoj, jak se jmenuješ?} (Hi, what's your name?)<br>- {Jiří, ale říkají mi Jirka. A ty?} (Jiří, but people call me Jirka. And you?)<br>- {Kateřina, ale říkej mi Katka.} (Kateřina, but call me Katka.)<br>- {Ahoj, Katko!} (Hi, Katka!)</p><p>Notice {Jak se jmenujete?} with <b>-te</b> in the formal dialogue and {Jak se jmenuješ?} with <b>-š</b> in the informal one, just like in Day 2.</p>"
     }
   ],
   "vocab": [
@@ -197,7 +197,7 @@
     },
     {
       "type": "choice",
-      "q": "{Pane Kučero} — are you talking to a man or a woman?",
+      "q": "{Pane Kučero} - are you talking to a man or a woman?",
       "options": [
         "a man",
         "a woman"

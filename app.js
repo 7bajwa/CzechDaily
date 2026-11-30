@@ -1,4 +1,4 @@
-/* CzechDaily — 60 daily Czech lessons. Plain JS, no build step. */
+/* CzechDaily - 60 daily Czech lessons. Plain JS, no build step. */
 const TOTAL_DAYS = 60;
 const KEY = "czechdaily.v1";
 const $ = (s, el = document) => el.querySelector(s);
@@ -52,23 +52,40 @@ function utter(text, cz) {
 }
 /* Premade voices: tools/tts.py renders every sentence of a lesson to audio/clips/*.mp3 and maps
    "cs|text" / "en|text" -> file in audio/<day>.json. Missing clips fall back to the browser voice. */
-let CLIPS = {}, playToken = 0;
+let CLIPS = {}, playToken = 0, curDone = null, curCz = false, curClip = false, held = false, holdWaiters = [];
 const audioEl = new Audio();
 const clipKey = (cz, t) => (cz ? "cs|" : "en|") + t.replace(/\s+/g, " ").trim();
 const speakable = t => /[\p{L}\d]/u.test(t);
 async function loadClips(days) { CLIPS = Object.assign({}, ...await Promise.all([].concat(days || []).map(d => getJSON(`audio/${d}.json`).catch(() => ({}))))); }
-function stopAll() { playToken++; audioEl.pause(); speechSynthesis.cancel(); }
+function stopAll() {
+  playToken++; held = false; audioEl.pause(); speechSynthesis.cancel();
+  const r = curDone; curDone = null; r && r();
+  holdWaiters.splice(0).forEach(w => w(false));
+}
+/* hold() pauses mid-sentence; release() continues from the same spot. */
+function hold() { held = true; audioEl.pause(); speechSynthesis.pause(); }
+function release() {
+  if (!held) return;
+  held = false;
+  if (curDone && curClip) audioEl.play().catch(() => {});
+  speechSynthesis.resume();
+  holdWaiters.splice(0).forEach(w => w(true));
+}
+/* resolves true when not held (now or after release), false if playback was stopped meanwhile */
+const unheld = () => held ? new Promise(r => holdWaiters.push(r)) : Promise.resolve(true);
+const applyRate = () => { audioEl.playbackRate = (curCz ? store.settings.rate / 0.85 : 1) * vr(); }; // clips are recorded at the default 0.85 learner speed
 function playOne(text, isCz) {
   return new Promise(res => {
     const f = CLIPS[clipKey(isCz, text)];
+    const fin = () => { if (curDone === res) curDone = null; res(); };
+    curDone = res; curCz = isCz; curClip = !!f;
     if (f) {
       audioEl.src = "audio/clips/" + f;
-      audioEl.playbackRate = (isCz ? store.settings.rate / 0.85 : 1) * vr(); // clips are recorded at the default 0.85 learner speed
-      audioEl.volume = vol();
-      audioEl.onended = audioEl.onerror = audioEl.onpause = () => res();
-      audioEl.play().catch(() => res());
+      applyRate(); audioEl.volume = vol();
+      audioEl.onended = audioEl.onerror = fin;
+      audioEl.play().catch(() => { if (!held) fin(); });
     } else {
-      const u = utter(text, isCz); u.onend = u.onerror = () => res();
+      const u = utter(text, isCz); u.onend = u.onerror = fin;
       speechSynthesis.speak(u);
     }
   });
@@ -78,7 +95,7 @@ async function playSeq(chunks, onChunk = () => {}, gap = 250) {
   stopAll();
   const tok = playToken;
   for (const c of chunks) {
-    if (tok !== playToken) return false;
+    if (!(await unheld()) || tok !== playToken) return false;
     onChunk(c);
     await playOne(c.text, c.cz);
     if (tok !== playToken) return false;
@@ -118,7 +135,7 @@ async function readAloud(root, btn) {
   reset();
 }
 
-/* Everything a lesson page or its video can say — used by tools/tts.py to pre-render clips. */
+/* Everything a lesson page or its video can say - used by tools/tts.py to pre-render clips. */
 window.collectSpeech = async d => {
   const L = await lesson(d), keys = new Set();
   while (!$(`#lessonText[data-day="${d}"]`)) await new Promise(r => setTimeout(r, 50)); // route() may still show the previous day
@@ -157,27 +174,73 @@ function renderOverall() {
 const nextUndone = () => { for (let i = 1; i <= TOTAL_DAYS; i++) { const d = pad(i); if (hasDay(d) && !isDone(d)) return d; } return null; };
 const nextAfter = d => { for (let i = +d + 1; i <= TOTAL_DAYS; i++) if (hasDay(pad(i))) return pad(i); return null; };
 
+/* Landing page: title, one button to the current lesson, one to all weeks. */
 async function home() {
   await Promise.all(LESSONS.map(lesson));
-  const nd = nextUndone();
-  return `<h1>Czech in 60 days</h1>
-    <p>12 weeks, 5 lessons a week. Watch the day's video lesson, do its exercise to earn a star — every 20&nbsp;% of the score lights one arm, a perfect score gives the full star — then move on to the next day.</p>
-    ${nd ? `<p><a class="btn primary big" href="#/day/${nd}">▶ Continue · Day ${+nd}: ${esc(titleOf(nd))}</a></p>` : ""}
+  const nd = nextUndone(), started = Object.keys(store.progress).length > 0;
+  const days = Object.keys(store.progress).filter(d => /^\d\d$/.test(d));
+  const go = !store.settings.introSeen ? "#/intro" : nd ? `#/day/${nd}` : "#/weeks";
+  return `<section class="hero">
+    <div class="flag" aria-hidden="true"></div>
+    <h1>Learn Czech in 60 days <button class="help" id="helpBtn" aria-label="How it works" aria-expanded="false">?</button></h1>
+    <div class="card helptext" id="helpText" hidden>
+      <p>12 weeks, 5 lessons a week. Watch the day's video lesson, then do its exercise to earn a star: every 20&nbsp;% of the score lights one arm, a perfect score gives the full star. Then move on to the next day.</p>
+      <p><a href="#/intro">Show the full introduction →</a></p>
+    </div>
+    ${started ? `<p class="muted">${days.filter(isDone).length} / ${TOTAL_DAYS} days done · ${days.reduce((s, d) => s + starsOf(d), 0)} star arms</p>` : ""}
+    <div class="hero-btns">
+      <a class="btn primary big" href="${go}">▶ ${started && nd ? `Continue · Day ${+nd}: ${esc(titleOf(nd))}` : "Start learning"}</a>
+      <a class="btn blue big" href="#/weeks">All weeks</a>
+    </div>
+  </section>`;
+}
+
+async function weeksPage() {
+  await Promise.all(LESSONS.map(lesson));
+  return `<div class="crumb"><a class="btn blue" href="#/">← Home</a></div><h1>All weeks</h1>
     <div class="grid">${Array.from({ length: NWEEKS }, (_, k) => {
       const w = k + 1, days = weekDays(w), any = days.some(hasDay);
-      return `<a class="card ${any ? "" : "empty"}" href="#/week/${w}"><div class="kicker">Week ${w} · days ${+days[0]}–${+days[days.length - 1]}</div>
+      return `<a class="card ${any ? "" : "empty"}" href="#/week/${w}"><div class="kicker">Week ${w} · days ${+days[0]}-${+days[days.length - 1]}</div>
         <div><b>${esc(weekTitle(w))}</b></div>
         <div class="stars">${days.map(d => starSVG(hasDay(d) ? starsOf(d) : 0, 22)).join("")}</div>
         <div class="muted small">${days.filter(isDone).length} / ${days.length} done${store.week[w] ? ` · practice best ${Math.round(store.week[w].best * 100)} %` : ""}</div></a>`;
     }).join("")}</div>`;
 }
 
+/* First-run introduction: a few cards with Back / Next, ending on the current lesson. */
+const INTRO = [
+  ["{Vítejte!} Welcome", "CzechDaily teaches you Czech in 60 short daily lessons: 12 weeks with 5 lessons each. One lesson takes about 15-20 minutes."],
+  ["Watch the lesson", "Every day starts with a video lesson that fills your screen. Use ⏱ to change the speed (0.5× to 2×) and 🔊 for the volume. Tap the video to pause it and tap again to continue."],
+  ["Read and listen", "Scroll or swipe down below the video for the full lesson text. The video pauses while you read and continues when you come back up. Tap any blue Czech word, like {dobrý den}, to hear it, or press <b>Read lesson aloud</b>."],
+  ["Practise", "When the video ends, press <b>Exercise</b>. The questions come one at a time: pick an answer, listen and choose, type the answer or match pairs. For a harder round, try again and type every answer yourself."],
+  ["Earn your star", "Each exercise earns a star with five arms. Every 20&nbsp;% of your score lights one arm, and a perfect score gives the full star. Then go on to the next day, or repeat any day whenever you like."],
+  ["Weeks", "Lessons are grouped into weeks. Each week has a practice round that mixes questions from all its lessons. You find every week under <b>All weeks</b> on the home page. The original course emails can be switched on in Settings ⚙."],
+];
+function mountIntro() {
+  let k = 0;
+  const nd = nextUndone() || "01";
+  const draw = () => {
+    const [h, t] = INTRO[k], last = k === INTRO.length - 1;
+    $("#main").innerHTML = `<section class="intro card">
+      <div class="dots">${INTRO.map((_, j) => `<i class="${j === k ? "on" : ""}"></i>`).join("")}</div>
+      ${k === 4 ? starSVG(5, 90) : ""}<h1>${cz(h)}</h1><p>${cz(t)}</p>
+      <div class="intro-btns"><button id="iBack" ${k ? "" : "hidden"}>← Back</button><span class="spacer"></span>
+        ${last ? "" : `<a href="#/day/${nd}" id="iSkip" class="muted small">Skip</a>`}
+        <button class="primary" id="iNext">${last ? `Start Day ${+nd} →` : "Next →"}</button></div></section>`;
+    $("#iBack").onclick = () => { k--; draw(); };
+    $("#iNext").onclick = () => { if (last) { store.settings.introSeen = true; save(); location.hash = `#/day/${nd}`; } else { k++; draw(); } };
+    const sk = $("#iSkip"); if (sk) sk.onclick = () => { store.settings.introSeen = true; save(); };
+    $("#iNext").focus();
+  };
+  draw();
+}
+
 async function weekPage(w) {
   const days = weekDays(w);
   await Promise.all(days.map(lesson));
   const withEx = days.filter(d => lessonCache[d] && (lessonCache[d].exercises || []).length), wp = store.week[w];
-  return `<div class="crumb"><a href="#/">← All weeks</a></div>
-    <div class="kicker">Week ${w} · days ${+days[0]}–${+days[days.length - 1]}</div><h1>${esc(weekTitle(w))}</h1>
+  return `<div class="crumb"><a class="btn blue big" href="#/weeks">← All weeks</a></div>
+    <div class="kicker">Week ${w} · days ${+days[0]}-${+days[days.length - 1]}</div><h1>${esc(weekTitle(w))}</h1>
     <div class="grid">${days.map(d => {
       const has = hasDay(d), p = prog(d);
       return `<a class="card ${has ? "" : "empty"}" href="#/day/${d}"><div class="kicker">Day ${+d}</div>
@@ -192,7 +255,7 @@ async function weekPage(w) {
 
 function crumbDay(d, view) {
   const tabs = store.settings.old && d in OLD ? `<span class="tabs"><a href="#/day/${d}" class="${view === "new" ? "on" : ""}">Lesson</a><a href="#/day/${d}/old" class="${view === "old" ? "on" : ""}">Old version</a></span>` : "";
-  return `<div class="crumb no-read"><a href="#/week/${weekOf(d)}">← Week ${weekOf(d)}</a><b>Day ${+d}</b><span class="t">${esc(titleOf(d))}</span>${hasDay(d) ? starSVG(starsOf(d), 22) : ""}${tabs}</div>`;
+  return `<div class="crumb no-read"><a class="btn blue" href="#/week/${weekOf(d)}">← Week ${weekOf(d)}</a><b>Day ${+d}</b><span class="t">${esc(titleOf(d))}</span>${hasDay(d) ? starSVG(starsOf(d), 22) : ""}${tabs}</div>`;
 }
 function pager(d) {
   const i = +d, prev = i > 1 ? `<a href="#/day/${pad(i - 1)}">← Day ${i - 1}</a>` : "<span></span>";
@@ -228,7 +291,7 @@ function dayPage(d, L) {
     <div class="stage paused" id="stage"><div class="scene" id="scene"></div><div class="pbar"><i id="pfill"></i></div>
       <button class="bigplay" id="bigplay" aria-label="Play">▶</button><div class="endcard" id="endcard" hidden></div></div>
     <div class="pctl"><button id="pPrev" aria-label="Previous">⏮</button><button id="pPlay" class="primary">▶ Play</button><button id="pNext" aria-label="Next">⏭</button>
-      <label title="Playback speed">⏱ <select id="pSpeed">${[0.75, 1, 1.25, 1.5].map(r => `<option value="${r}" ${r === vr() ? "selected" : ""}>${r}×</option>`).join("")}</select></label>
+      <label title="Playback speed">⏱ <select id="pSpeed">${[0.5, 0.75, 1, 1.25, 1.5, 2].map(r => `<option value="${r}" ${r === vr() ? "selected" : ""}>${r}×</option>`).join("")}</select></label>
       <label title="Volume">🔊 <input type="range" id="pVol" min="0" max="1" step="0.05" value="${vol()}"></label>
       <label title="Answer the video quizzes automatically"><input type="checkbox" id="pAuto"> Hands-free</label>
       <span class="spacer"></span>
@@ -269,7 +332,7 @@ async function mountDay(d) {
     const ec = $("#endcard"); ec.innerHTML = endCard(d); ec.hidden = false;
     ec.querySelector('[data-act="again"]').onclick = e => { e.stopPropagation(); P.restart(); };
   });
-  $("#pSpeed").onchange = e => { store.settings.vrate = +e.target.value; save(); };
+  $("#pSpeed").onchange = e => { store.settings.vrate = +e.target.value; save(); applyRate(); };
   $("#pVol").oninput = e => { store.settings.vol = +e.target.value; audioEl.volume = vol(); save(); };
   $("#toRead").onclick = () => $("#read").scrollIntoView();
   $("#toVideo").onclick = () => $("#watch").scrollIntoView();
@@ -330,7 +393,7 @@ function mountQuiz(items, onFinish, actions) {
     const frac = items.length ? pts() / items.length : 1, best = onFinish(frac);
     renderOverall();
     box.innerHTML = `<div class="result">${starSVG(Math.round(frac * 5), 120)}
-      <h2>${frac === 1 ? cz("{Výborně!} Perfect — full star.") : frac >= .6 ? cz("{Dobře!} Good job.") : "Keep practising to light more arms of the star."}</h2>
+      <h2>${frac === 1 ? cz("{Výborně!} Perfect - full star.") : frac >= .6 ? cz("{Dobře!} Good job.") : "Keep practising to light more arms of the star."}</h2>
       <p><b>${Math.round(pts() * 10) / 10} / ${items.length}</b> points · ${Math.round(frac * 100)} % · best ${Math.round(best * 100)} %</p>
       <div class="toolbar center">${actions(frac)}</div></div>`;
   };
@@ -366,7 +429,7 @@ function renderEx(el, e, done) {
       const v = norm(inp.value), answers = [].concat(e.answer), main = answers[0];
       let pts = 0, msg;
       if (answers.some(a => norm(a) === v)) { pts = 1; msg = "Správně! " + (answers.length > 1 && norm(main) !== v ? `(Also: <b>${esc(main)}</b>) ` : ""); }
-      else if (answers.some(a => strip(norm(a)) === strip(v))) { pts = .5; msg = `Almost — check the accents: <b>${esc(main)}</b> (half point). `; }
+      else if (answers.some(a => strip(norm(a)) === strip(v))) { pts = .5; msg = `Almost - check the accents: <b>${esc(main)}</b> (half point). `; }
       else msg = `Correct answer: <b>${esc(main)}</b><br>`;
       inp.disabled = true; el.querySelectorAll(".check, .keys button").forEach(b => b.disabled = true);
       fb(pts > 0, msg + (e.explain || "")); done(pts);
@@ -404,7 +467,7 @@ function dayQuiz(d, L, isTyped) {
   }, () => {
     const nx = nextAfter(d);
     return `<a class="btn" href="#/day/${d}/ex${isTyped ? "/type" : ""}">↻ Attempt again</a>
-      <a class="btn" href="#/day/${d}/ex${isTyped ? "" : "/type"}">${isTyped ? "☰ Attempt with options" : "✍ Attempt again — type the answers"}</a>
+      <a class="btn" href="#/day/${d}/ex${isTyped ? "" : "/type"}">${isTyped ? "☰ Attempt with options" : "✍ Attempt again - type the answers"}</a>
       <a class="btn" href="#/day/${d}">▶ Watch the lesson again</a>
       ${nx ? `<a class="btn primary" href="#/day/${nx}">Next day: Day ${+nx} →</a>` : `<a class="btn primary" href="#/week/${weekOf(d)}">Back to week ${weekOf(d)}</a>`}`;
   });
@@ -439,7 +502,7 @@ async function route() {
   await loadClips(isDay ? a : null);
   if (isDay) {
     const d = a, L = await lesson(d);
-    document.title = `Day ${+d}${titleOf(d) ? " · " + titleOf(d) : ""} — CzechDaily`;
+    document.title = `Day ${+d}${titleOf(d) ? " · " + titleOf(d) : ""} - CzechDaily`;
     if (view === "old" && store.settings.old && d in OLD) main.innerHTML = oldPage(d);
     else if (!L) main.innerHTML = missingPage(d);
     else if (view === "ex") dayQuiz(d, L, mode === "type");
@@ -450,11 +513,16 @@ async function route() {
       await mountDay(d);
     }
   } else if (page === "week" && +a >= 1 && +a <= NWEEKS) {
-    document.title = `Week ${+a} — CzechDaily`;
+    document.title = `Week ${+a} - CzechDaily`;
     if (view === "ex") await weekQuiz(+a, mode === "type");
     else main.innerHTML = await weekPage(+a);
+  } else if (page === "weeks") {
+    main.innerHTML = await weeksPage(); document.title = "All weeks - CzechDaily";
+  } else if (page === "intro") {
+    mountIntro(); document.title = "Welcome - CzechDaily";
   } else {
-    main.innerHTML = await home(); document.title = "CzechDaily — Czech in 60 days";
+    main.innerHTML = await home(); document.title = "CzechDaily - Learn Czech in 60 days";
+    $("#helpBtn").onclick = e => { const t = $("#helpText"); t.hidden = !t.hidden; e.currentTarget.setAttribute("aria-expanded", !t.hidden); };
   }
   renderOverall();
   if (!isDay || view) window.scrollTo(0, 0);
