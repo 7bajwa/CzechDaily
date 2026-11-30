@@ -2,8 +2,11 @@
 
 Learn Czech in 60 short daily lessons. A static web app — no build step, no server code.
 
-- **New lessons** — rewritten and expanded lessons with clickable, spoken Czech words, a "Read lesson aloud" mode (English parts in an English voice, Czech parts in a Czech voice), vocabulary tables and interactive exercises (multiple choice, listening, typing with accent keys, matching pairs).
-- **Scoring** — every lesson earns a five-armed star: each 20 % of the exercise score lights one arm, a perfect score gives the full star. The top bar shows all 60 days with their stars and which ones are finished.
+- **12 weeks × 5 days** — the home page lists the weeks (titles in `data/weeks.json`), each week lists its five days. Missing days stay empty until their email arrives.
+- **Day page** — the narrated video lesson fills the screen (16:9 on wide screens, 9:16 on phones, any size in between), with playback speed and volume. When the video ends it offers *Watch again* and *Exercise* (or your star and *Attempt exercise again* / *Next day* once you have tried). Scroll or swipe down for the full lesson text — the video pauses while you read and resumes when you scroll back up. The text has clickable, spoken Czech words and a "Read lesson aloud" mode.
+- **Exercise** — one question at a time: pick one, listen and choose, type the answer (accent keys on screen), match pairs. *Attempt again — type the answers* turns every pick-one question with a Czech answer into a typing question (first letters shown as a hint; listening questions become dictation).
+- **Scoring** — every exercise earns a five-armed star: each 20 % of the score lights one arm, a perfect score gives the full star.
+- **Week practice** — up to 20 mixed questions from all lessons of a week, with its own best score.
 - **Old version** — the original daily emails with the embedded videos and links to the original exercises. Hidden by default; turn it on in **Settings ⚙ → Show old version pages**.
 
 Progress is stored in the browser (`localStorage`). Use Settings → Export / Import to move it between devices.
@@ -41,7 +44,7 @@ Then open http://localhost:8765.
 
 ## Video lessons
 
-Every lesson has a **🎬 Watch video lesson** button (`#/watch/NN`). The player builds a narrated lesson from the lesson JSON — title, goals, explanations, a listen-and-repeat vocabulary drill and a timed quiz — and plays it live with the pre-recorded voices. It fits landscape screens as 16:9 and phones as 9:16, and the quiz is interactive: tap an answer and it reveals right/wrong (tick *Auto-answer quizzes* for hands-free viewing).
+The video on every day page (`#/day/NN`) is built a narrated lesson from the lesson JSON — title, goals, explanations, a listen-and-repeat vocabulary drill and a timed quiz — and plays it live with the pre-recorded voices. It fits landscape screens as 16:9 and phones as 9:16, and the quiz is interactive: tap an answer and it reveals right/wrong (tick *Auto-answer quizzes* for hands-free viewing).
 
 To export the same lessons as MP4 files (landscape 1920×1080 and portrait 1080×1920):
 

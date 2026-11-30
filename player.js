@@ -59,7 +59,7 @@ async function videoSteps(d) {
 
   add({ kind: "end", html: L.summary || "", n },
     [sp(pick(["Great job today!", "Výborně! That's it for today.", "Well done!"], n)), ...(L.summary ? [sp("Quick recap."), ...chunksOf(L.summary)] : []),
-      sp("Now open the lesson page and do the exercises to earn your star. See you tomorrow!"), sp("Na shledanou!", true)], 1.5);
+      sp("Now try the exercise to earn your star. See you tomorrow!"), sp("Na shledanou!", true)], 1.5);
   return steps.map(s => Object.assign(s, { speech: s.speech.filter(c => c.sfx || speakable(c.text)) }));
 }
 
@@ -96,23 +96,16 @@ function sfx(kind) {
     for (const [f, t] of notes) {
       const o = actx.createOscillator(), g = actx.createGain(), t0 = actx.currentTime + t, len = kind === "chime" ? .5 : .06;
       o.frequency.value = f; o.type = "sine";
-      g.gain.setValueAtTime(.18, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + len);
+      g.gain.setValueAtTime(.18 * vol() + .0001, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + len);
       o.connect(g).connect(actx.destination); o.start(t0); o.stop(t0 + len);
     }
   } catch {}
 }
 
-function playerPage(d) {
-  return `<div class="player no-read">
-    <div class="stage" id="stage"><div class="scene" id="scene"></div><div class="pbar"><i id="pfill"></i></div></div>
-    <div class="pctl"><button id="pPrev" aria-label="Previous">⏮</button><button id="pPlay" class="primary">▶ Play</button><button id="pNext" aria-label="Next">⏭</button>
-      <label><input type="checkbox" id="pAuto"> Auto-answer quizzes</label><span class="spacer"></span><a href="#/day/${d}">← Back to lesson</a></div>
-    <p class="muted small" id="pDl"></p></div>`;
-}
-
-async function mountPlayer(d) {
-  const steps = await videoSteps(d), stage = $("#stage"), scene = $("#scene");
-  let i = 0, playing = false, chosen = null, answerWait = null;
+/* Live player on the day page. onEnd() runs when the lesson plays to its end. Returns play/pause controls. */
+async function mountPlayer(d, onEnd) {
+  const steps = await videoSteps(d), stage = $("#stage"), scene = $("#scene"), endcard = $("#endcard");
+  let i = 0, playing = false, chosen = null, answerWait = null, finished = false;
   const show = k => {
     const s = steps[k];
     if (s.scene.kind !== "quiz" || s.scene.phase === "ask") chosen = null;
@@ -134,14 +127,19 @@ async function mountPlayer(d) {
       if (c.cz) [...scene.querySelectorAll(".cz")].filter(e => e.dataset.say === c.text).forEach(e => e.classList.add("speaking"));
     }) : true;
   };
-  const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const btn = $("#pPlay"), setBtn = () => btn.textContent = playing ? "⏸ Pause" : i >= steps.length - 1 ? "↻ Replay" : "▶ Play";
+  const sleep = ms => new Promise(r => setTimeout(r, ms / vr()));
+  const btn = $("#pPlay"), setBtn = () => {
+    btn.textContent = playing ? "⏸ Pause" : finished ? "↻ Replay" : "▶ Play";
+    stage.classList.toggle("paused", !playing && endcard.hidden);
+  };
   async function run() {
     const me = Symbol(); run.cur = me;
-    playing = true; setBtn();
+    playing = true; endcard.hidden = true; setBtn();
+    let ended = false;
     while (playing && run.cur === me && i < steps.length) {
       const s = steps[i]; show(i);
-      if (!(await speak(s)) || !playing || run.cur !== me) return;
+      if (!(await speak(s))) { if (run.cur === me) { playing = false; setBtn(); } return; } // interrupted by other audio
+      if (!playing || run.cur !== me) return;
       if (s.scene.phase === "ask" && !$("#pAuto").checked) {
         if (chosen == null) { await new Promise(r => answerWait = r); answerWait = null; } // may already be answered mid-question
         if (!playing || run.cur !== me) return;
@@ -149,21 +147,26 @@ async function mountPlayer(d) {
         continue;
       }
       await sleep(s.pause * 1000);
-      if (i === steps.length - 1) break;
+      if (!playing || run.cur !== me) return;
+      if (i === steps.length - 1) { ended = true; break; }
       i++;
     }
     playing = false; setBtn();
+    if (ended) { finished = true; onEnd && onEnd(); setBtn(); }
   }
   const pause = () => { playing = false; stopAll(); answerWait && answerWait(); setBtn(); };
-  const jump = k => { const was = playing; pause(); i = Math.max(0, Math.min(steps.length - 1, k)); show(i); if (was) run(); };
-  btn.onclick = () => { if (playing) pause(); else { if (i >= steps.length - 1) i = 0; sfx(""); run(); } };
+  const play = () => { if (playing) return; if (finished) { i = 0; finished = false; } sfx(""); run(); };
+  const jump = k => { const was = playing; pause(); endcard.hidden = true; finished = false; i = Math.max(0, Math.min(steps.length - 1, k)); show(i); setBtn(); if (was) run(); };
+  btn.onclick = () => playing ? pause() : play();
+  $("#bigplay").onclick = e => { e.stopPropagation(); play(); };
   $("#pPrev").onclick = () => jump(i - 1);
   $("#pNext").onclick = () => jump(i + 1);
-  stage.onclick = e => { if (!e.target.closest("button, .cz")) btn.onclick(); };
+  stage.onclick = e => { if (!e.target.closest("button, a, .cz, .endcard")) btn.onclick(); };
   show(0);
   getJSON("video/index.json").then(v => {
     if (v.includes(d)) $("#pDl").innerHTML = `Download as video: <a href="video/${d}-landscape.mp4" download>landscape 16:9</a> · <a href="video/${d}-portrait.mp4" download>portrait 9:16</a>`;
   }).catch(() => {});
+  return { play, pause, restart: () => { i = 0; finished = false; play(); }, get playing() { return playing; } };
 }
 
 /* Renderer hook for tools/video.py: init returns timing data, show draws one step. */

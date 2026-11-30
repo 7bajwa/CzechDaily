@@ -10,12 +10,14 @@ let OLD = {}, LESSONS = [];
 const lessonCache = {};
 
 function load() {
-  try { return Object.assign({ progress: {}, settings: { old: false, rate: 0.85, voice: "" } }, JSON.parse(localStorage.getItem(KEY))); }
-  catch { return { progress: {}, settings: { old: false, rate: 0.85, voice: "" } }; }
+  try { return Object.assign({ progress: {}, settings: { old: false, rate: 0.85, voice: "" }, week: {} }, JSON.parse(localStorage.getItem(KEY))); }
+  catch { return { progress: {}, settings: { old: false, rate: 0.85, voice: "" }, week: {} }; }
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {} }
 const prog = d => store.progress[d] || {};
 const starsOf = d => Math.round((prog(d).best || 0) * 5);
+const vr = () => store.settings.vrate || 1;  // video/voice playback speed
+const vol = () => store.settings.vol ?? 1;
 
 /* ---------- star with 5 arms, each arm lights up per 20 % ---------- */
 function starSVG(n, size = 24) {
@@ -39,12 +41,13 @@ function loadVoices() {
 function utter(text, cz) {
   const u = new SpeechSynthesisUtterance(text);
   if (cz) {
-    u.lang = "cs-CZ"; u.rate = store.settings.rate;
+    u.lang = "cs-CZ"; u.rate = store.settings.rate * vr();
     u.voice = voices.find(v => v.name === store.settings.voice) || voices.find(v => v.lang.toLowerCase().startsWith("cs")) || null;
   } else {
-    u.lang = "en-US";
+    u.lang = "en-US"; u.rate = vr();
     u.voice = voices.find(v => v.lang === "en-US" && v.localService) || voices.find(v => v.lang.startsWith("en")) || null;
   }
+  u.volume = vol();
   return u;
 }
 /* Premade voices: tools/tts.py renders every sentence of a lesson to audio/clips/*.mp3 and maps
@@ -53,14 +56,15 @@ let CLIPS = {}, playToken = 0;
 const audioEl = new Audio();
 const clipKey = (cz, t) => (cz ? "cs|" : "en|") + t.replace(/\s+/g, " ").trim();
 const speakable = t => /[\p{L}\d]/u.test(t);
-async function loadClips(d) { CLIPS = d ? await getJSON(`audio/${d}.json`).catch(() => ({})) : {}; }
+async function loadClips(days) { CLIPS = Object.assign({}, ...await Promise.all([].concat(days || []).map(d => getJSON(`audio/${d}.json`).catch(() => ({}))))); }
 function stopAll() { playToken++; audioEl.pause(); speechSynthesis.cancel(); }
 function playOne(text, isCz) {
   return new Promise(res => {
     const f = CLIPS[clipKey(isCz, text)];
     if (f) {
       audioEl.src = "audio/clips/" + f;
-      audioEl.playbackRate = isCz ? store.settings.rate / 0.85 : 1; // clips are recorded at the default 0.85 learner speed
+      audioEl.playbackRate = (isCz ? store.settings.rate / 0.85 : 1) * vr(); // clips are recorded at the default 0.85 learner speed
+      audioEl.volume = vol();
       audioEl.onended = audioEl.onerror = audioEl.onpause = () => res();
       audioEl.play().catch(() => res());
     } else {
@@ -78,7 +82,7 @@ async function playSeq(chunks, onChunk = () => {}, gap = 250) {
     onChunk(c);
     await playOne(c.text, c.cz);
     if (tok !== playToken) return false;
-    await new Promise(r => setTimeout(r, gap));
+    await new Promise(r => setTimeout(r, gap / vr()));
   }
   return tok === playToken;
 }
@@ -117,6 +121,7 @@ async function readAloud(root, btn) {
 /* Everything a lesson page or its video can say — used by tools/tts.py to pre-render clips. */
 window.collectSpeech = async d => {
   const L = await lesson(d), keys = new Set();
+  while (!$(`#lessonText[data-day="${d}"]`)) await new Promise(r => setTimeout(r, 50)); // route() may still show the previous day
   speechChunks($("#lessonText")).forEach(c => keys.add(clipKey(c.cz, c.text)));
   (JSON.stringify(L).match(/\{([^{}"]+)\}/g) || []).forEach(m => keys.add(clipKey(true, m.slice(1, -1))));
   (L.exercises || []).forEach(e => e.say && keys.add(clipKey(true, e.say)));
@@ -128,6 +133,7 @@ window.collectSpeech = async d => {
 const cz = s => String(s).replace(/\{([^{}]+)\}/g, (_, t) => `<span class="cz" lang="cs" data-say="${esc(t)}">${t}</span>`);
 
 /* ---------- data ---------- */
+let WEEKS = {};
 async function getJSON(url) { const r = await fetch(url, { cache: "no-cache" }); if (!r.ok) throw new Error(url); return r.json(); }
 async function lesson(d) {
   if (!(d in lessonCache)) lessonCache[d] = LESSONS.includes(d) ? await getJSON(`lessons/${d}.json`).catch(() => null) : null;
@@ -136,51 +142,57 @@ async function lesson(d) {
 const hasDay = d => LESSONS.includes(d) || d in OLD;
 const titleOf = d => (lessonCache[d] && lessonCache[d].title) || (OLD[d] && OLD[d].title) || "";
 
-/* ---------- layout ---------- */
-const DAYS_PER_WEEK = 5;
-const weeks = () => Array.from({ length: Math.ceil(TOTAL_DAYS / DAYS_PER_WEEK) }, (_, w) =>
-  Array.from({ length: DAYS_PER_WEEK }, (_, k) => w * DAYS_PER_WEEK + k + 1).filter(i => i <= TOTAL_DAYS));
-const weekDone = days => days.filter(i => prog(pad(i)).done).length;
+/* ---------- weeks: 12 × 5 days ---------- */
+const DAYS_PER_WEEK = 5, NWEEKS = Math.ceil(TOTAL_DAYS / DAYS_PER_WEEK);
+const weekDays = w => Array.from({ length: DAYS_PER_WEEK }, (_, k) => pad((w - 1) * DAYS_PER_WEEK + k + 1)).filter(d => +d <= TOTAL_DAYS);
+const weekOf = d => Math.ceil(+d / DAYS_PER_WEEK);
+const weekTitle = w => WEEKS[w] || (weekDays(w).some(hasDay) ? weekDays(w).filter(hasDay).map(titleOf).join(" · ") : "Coming soon");
+const isDone = d => !!prog(d).done;
 
-function renderNav(cur) {
-  $("#days").innerHTML = weeks().map((days, w) => `<div class="week${days.some(i => pad(i) === cur) ? " cur" : ""}">
-    <span class="wk" title="Week ${w + 1}: ${weekDone(days)}/${days.length} done">W${w + 1}</span>${days.map(i => {
-      const d = pad(i), has = hasDay(d), p = prog(d);
-      const cls = [has ? "" : "empty", d === cur ? "current" : "", p.done ? "done" : ""].join(" ");
-      return `<a class="${cls}" href="#/day/${d}" title="Day ${i}${titleOf(d) ? ": " + esc(titleOf(d)) : has ? "" : " (not yet)"}">${i}${starSVG(has ? starsOf(d) : 0)}</a>`;
-    }).join("")}</div>`).join("");
-  const cw = $("#days .week.cur");
-  if (cw) $("#days").scrollLeft = cw.offsetLeft - 8; // keep the current week visible in the mobile scroller
-  const done =Object.values(store.progress).filter(p => p.done).length;
-  const stars = Object.keys(store.progress).reduce((s, d) => s + starsOf(d), 0);
-  $("#overall").textContent = `${done} / ${TOTAL_DAYS} lessons done · ${stars} ★ arms`;
+function renderOverall() {
+  const days = Object.keys(store.progress).filter(d => /^\d\d$/.test(d));
+  const stars = days.reduce((s, d) => s + starsOf(d), 0);
+  $("#overall").textContent = `${days.filter(isDone).length} / ${TOTAL_DAYS} days done · ${stars} ★ arms`;
 }
-
-function nextDay() {
-  for (let i = 1; i <= TOTAL_DAYS; i++) { const d = pad(i); if (hasDay(d) && !prog(d).done) return d; }
-  return null;
-}
+const nextUndone = () => { for (let i = 1; i <= TOTAL_DAYS; i++) { const d = pad(i); if (hasDay(d) && !isDone(d)) return d; } return null; };
+const nextAfter = d => { for (let i = +d + 1; i <= TOTAL_DAYS; i++) if (hasDay(pad(i))) return pad(i); return null; };
 
 async function home() {
-  const nd = nextDay();
   await Promise.all(LESSONS.map(lesson));
-  const cards = weeks().map((days, w) => `<h2>Week ${w + 1} <span class="muted small">· days ${days[0]}–${days[days.length - 1]} · ${weekDone(days)}/${days.length} done</span></h2>
-    <div class="grid">${days.map(i => {
-      const d = pad(i), has = hasDay(d);
-      return `<a class="card ${has ? "" : "empty"}" href="#/day/${d}"><div class="kicker">Day ${i}</div>
-        <div><b>${has ? esc(titleOf(d)) : "Not available yet"}</b></div>
-        <div class="score">${starSVG(has ? starsOf(d) : 0, 28)} <span class="muted small">${prog(d).done ? "finished" : ""}</span></div></a>`;
-    }).join("")}</div>`).join("");
+  const nd = nextUndone();
   return `<h1>Czech in 60 days</h1>
-    <p>One short lesson a day: read it (or press <b>Read lesson aloud</b>), tap any <span class="cz" data-say="česky">Czech word</span> to hear it, then do the exercises.
-    Each exercise set gives you a star with five arms — every 20&nbsp;% adds one arm, a full star means a perfect score.</p>
-    ${nd ? `<p><a class="btn primary" href="#/day/${nd}">Continue with day ${+nd} →</a></p>` : ""}
-    ${cards}`;
+    <p>12 weeks, 5 lessons a week. Watch the day's video lesson, do its exercise to earn a star — every 20&nbsp;% of the score lights one arm, a perfect score gives the full star — then move on to the next day.</p>
+    ${nd ? `<p><a class="btn primary big" href="#/day/${nd}">▶ Continue · Day ${+nd}: ${esc(titleOf(nd))}</a></p>` : ""}
+    <div class="grid">${Array.from({ length: NWEEKS }, (_, k) => {
+      const w = k + 1, days = weekDays(w), any = days.some(hasDay);
+      return `<a class="card ${any ? "" : "empty"}" href="#/week/${w}"><div class="kicker">Week ${w} · days ${+days[0]}–${+days[days.length - 1]}</div>
+        <div><b>${esc(weekTitle(w))}</b></div>
+        <div class="stars">${days.map(d => starSVG(hasDay(d) ? starsOf(d) : 0, 22)).join("")}</div>
+        <div class="muted small">${days.filter(isDone).length} / ${days.length} done${store.week[w] ? ` · practice best ${Math.round(store.week[w].best * 100)} %` : ""}</div></a>`;
+    }).join("")}</div>`;
 }
 
-function tabs(d, view) {
-  if (!store.settings.old || !(d in OLD)) return "";
-  return `<div class="tabs no-read"><a href="#/day/${d}" class="${view === "new" ? "on" : ""}">New lesson</a><a href="#/day/${d}/old" class="${view === "old" ? "on" : ""}">Old version</a></div>`;
+async function weekPage(w) {
+  const days = weekDays(w);
+  await Promise.all(days.map(lesson));
+  const withEx = days.filter(d => lessonCache[d] && (lessonCache[d].exercises || []).length), wp = store.week[w];
+  return `<div class="crumb"><a href="#/">← All weeks</a></div>
+    <div class="kicker">Week ${w} · days ${+days[0]}–${+days[days.length - 1]}</div><h1>${esc(weekTitle(w))}</h1>
+    <div class="grid">${days.map(d => {
+      const has = hasDay(d), p = prog(d);
+      return `<a class="card ${has ? "" : "empty"}" href="#/day/${d}"><div class="kicker">Day ${+d}</div>
+        <div><b>${has ? esc(titleOf(d)) : "Not available yet"}</b></div>
+        <div class="score">${starSVG(has ? starsOf(d) : 0, 32)} <span class="muted small">${p.done ? "finished" : p.watched ? "video watched" : ""}</span></div></a>`;
+    }).join("")}</div>
+    ${withEx.length ? `<div class="card"><h2 style="margin-top:0">Week ${w} practice</h2>
+      <p>A mix of questions from all lessons of this week${withEx.length < days.length ? ` (days ${withEx.map(Number).join(", ")})` : ""}.</p>
+      <div class="score">${starSVG(wp ? Math.round(wp.best * 5) : 0, 48)}<span class="muted small">${wp ? `Best ${Math.round(wp.best * 100)} %` : "Not attempted yet"}</span></div>
+      <div class="toolbar"><a class="btn primary" href="#/week/${w}/ex">${wp ? "↻ Practice again" : "✎ Start practice"}</a><a class="btn" href="#/week/${w}/ex/type">✍ Type the answers</a></div></div>` : ""}`;
+}
+
+function crumbDay(d, view) {
+  const tabs = store.settings.old && d in OLD ? `<span class="tabs"><a href="#/day/${d}" class="${view === "new" ? "on" : ""}">Lesson</a><a href="#/day/${d}/old" class="${view === "old" ? "on" : ""}">Old version</a></span>` : "";
+  return `<div class="crumb no-read"><a href="#/week/${weekOf(d)}">← Week ${weekOf(d)}</a><b>Day ${+d}</b><span class="t">${esc(titleOf(d))}</span>${hasDay(d) ? starSVG(starsOf(d), 22) : ""}${tabs}</div>`;
 }
 function pager(d) {
   const i = +d, prev = i > 1 ? `<a href="#/day/${pad(i - 1)}">← Day ${i - 1}</a>` : "<span></span>";
@@ -191,7 +203,7 @@ function pager(d) {
 function oldPage(d) {
   const o = OLD[d];
   const vid = id => `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}" title="Lesson video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>`;
-  return `<div class="kicker">Day ${+d} · old version</div><h1>${esc(o.title)}</h1>${tabs(d, "old")}
+  return `${crumbDay(d, "old")}<div class="kicker">Day ${+d} · old version</div><h1>${esc(o.title)}</h1>
     <div class="card"><p>${esc(o.text)}</p></div>
     ${o.videos.length ? `<h2>Video</h2>${o.videos.map(vid).join("")}` : ""}
     ${o.exerciseVideos.length ? `<h2>Pronunciation exercise video</h2>${o.exerciseVideos.map(vid).join("")}` : ""}
@@ -201,61 +213,137 @@ function oldPage(d) {
     ${pager(d)}`;
 }
 
-async function newPage(d) {
-  const L = await lesson(d);
-  if (!L) return `<div class="kicker">Day ${+d}</div><h1>${hasDay(d) ? esc(titleOf(d)) : "Not available yet"}</h1>${tabs(d, "new")}
+function missingPage(d) {
+  return `${crumbDay(d, "new")}<h1>${hasDay(d) ? esc(titleOf(d)) : `Day ${+d} is not available yet`}</h1>
     <div class="card"><p>${hasDay(d) ? "The improved lesson for this day is being prepared." : "This lesson has not arrived yet."}
     ${d in OLD ? (store.settings.old ? ` Open the <a href="#/day/${d}/old">old version</a> meanwhile.` : " You can enable old pages in Settings ⚙ meanwhile.") : ""}</p></div>${pager(d)}`;
+}
+
+/* Day page: the video lesson fills the screen; scroll (swipe) down for the full text. */
+function dayPage(d, L) {
   const vocab = L.vocab && L.vocab.length ? `<h2>Vocabulary</h2><table><thead><tr><th>Czech</th><th>English</th><th>Note</th></tr></thead><tbody>
     ${L.vocab.map(v => `<tr><td>${cz(`{${v[0]}}`)}</td><td>${esc(v[1])}</td><td class="muted">${cz(v[2] || "")}</td></tr>`).join("")}</tbody></table>` : "";
-  return `<div class="kicker">Day ${+d}${L.topic ? " · " + esc(L.topic) : ""}</div><h1>${esc(L.title)}</h1>${tabs(d, "new")}
-    <div class="toolbar no-read"><a class="btn primary" href="#/watch/${d}">🎬 Watch video lesson</a><button id="readBtn">▶ Read lesson aloud</button><button onclick="document.getElementById('exercises').scrollIntoView()">Jump to exercises ↓</button></div>
-    <article id="lessonText">
+  const exSeen = prog(d).watched || prog(d).best != null;
+  return `<section class="watch no-read" id="watch">${crumbDay(d, "new")}
+    <div class="stage paused" id="stage"><div class="scene" id="scene"></div><div class="pbar"><i id="pfill"></i></div>
+      <button class="bigplay" id="bigplay" aria-label="Play">▶</button><div class="endcard" id="endcard" hidden></div></div>
+    <div class="pctl"><button id="pPrev" aria-label="Previous">⏮</button><button id="pPlay" class="primary">▶ Play</button><button id="pNext" aria-label="Next">⏭</button>
+      <label title="Playback speed">⏱ <select id="pSpeed">${[0.75, 1, 1.25, 1.5].map(r => `<option value="${r}" ${r === vr() ? "selected" : ""}>${r}×</option>`).join("")}</select></label>
+      <label title="Volume">🔊 <input type="range" id="pVol" min="0" max="1" step="0.05" value="${vol()}"></label>
+      <label title="Answer the video quizzes automatically"><input type="checkbox" id="pAuto"> Hands-free</label>
+      <span class="spacer"></span>
+      <a class="btn primary" id="pEx" href="#/day/${d}/ex" ${exSeen ? "" : "hidden"}>✎ Exercise</a>
+      <button id="toRead">📖 Read ↓</button></div>
+  </section>
+  <section class="read" id="read">
+    <div class="kicker">Day ${+d}${L.topic ? " · " + esc(L.topic) : ""}</div><h1>${esc(L.title)}</h1>
+    <div class="toolbar no-read"><button id="readBtn">▶ Read lesson aloud</button></div>
+    <article id="lessonText" data-day="${d}">
       ${L.intro ? `<p>${cz(L.intro)}</p>` : ""}
       ${L.goals ? `<div class="card"><b>Today you will learn</b><ul class="goals">${L.goals.map(g => `<li>${cz(g)}</li>`).join("")}</ul></div>` : ""}
       ${(L.sections || []).map(s => `<h2>${cz(s.h)}</h2>${cz(s.html)}`).join("")}
       ${vocab}
       ${L.summary ? `<h2>Summary</h2><div class="card">${cz(L.summary)}</div>` : ""}
     </article>
-    <h2 id="exercises">Exercises</h2>
-    <div class="card no-read" id="exBox"></div>
-    ${pager(d)}`;
+    <div class="card no-read center"><p><b>Ready?</b> Test yourself and earn your star.</p><a class="btn primary big" href="#/day/${d}/ex">✎ Start the exercise</a></div>
+    <p class="muted small no-read" id="pDl"></p>
+    ${pager(d)}
+  </section>
+  <button class="tovideo" id="toVideo" hidden>▲ Video</button>`;
 }
 
-/* ---------- exercises ---------- */
-const norm = s => s.toLowerCase().trim().replace(/[.!?,;:]+$/g, "").replace(/\s+/g, " ");
+function endCard(d) {
+  const p = prog(d), nx = nextAfter(d), tried = p.best != null;
+  return `<div class="big">${cz("{Výborně!}")}</div><div>Day ${+d} video finished</div>
+    ${tried ? `<div class="score">${starSVG(starsOf(d), 56)}<span>Best ${Math.round(p.best * 100)} %</span></div>` : ""}
+    <div class="row-btns"><button data-act="again">↻ Watch again</button>
+      <a class="btn ${tried ? "" : "primary"}" href="#/day/${d}/ex">${tried ? "✎ Attempt exercise again" : "✎ Exercise"}</a>
+      ${tried && nx ? `<a class="btn primary" href="#/day/${nx}">Next day →</a>` : ""}</div>`;
+}
+
+let cleanups = [];
+async function mountDay(d) {
+  const P = await mountPlayer(d, () => {
+    store.progress[d] = Object.assign(prog(d), { watched: true }); save();
+    $("#pEx").hidden = false;
+    const ec = $("#endcard"); ec.innerHTML = endCard(d); ec.hidden = false;
+    ec.querySelector('[data-act="again"]').onclick = e => { e.stopPropagation(); P.restart(); };
+  });
+  $("#pSpeed").onchange = e => { store.settings.vrate = +e.target.value; save(); };
+  $("#pVol").oninput = e => { store.settings.vol = +e.target.value; audioEl.volume = vol(); save(); };
+  $("#toRead").onclick = () => $("#read").scrollIntoView();
+  $("#toVideo").onclick = () => $("#watch").scrollIntoView();
+  // reading mode: scrolling the video out of view pauses it, scrolling back resumes
+  let byScroll = false;
+  $("#readBtn").onclick = e => { byScroll = false; readAloud($("#lessonText"), e.target); };
+  const io = new IntersectionObserver(([en]) => {
+    const r = en.intersectionRatio;
+    if (r < .4 && P.playing) { P.pause(); byScroll = true; }
+    else if (r > .7 && byScroll) { byScroll = false; P.play(); }
+    $("#toVideo").hidden = r > .3;
+  }, { threshold: [0, .3, .4, .7, 1] });
+  io.observe($("#stage"));
+  cleanups.push(() => io.disconnect());
+  if (navigator.userActivation && navigator.userActivation.hasBeenActive && !document.body.classList.contains("render")) P.play();
+}
+
+/* ---------- exercises: one question at a time ---------- */
+const norm = s => s.normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const strip = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "");
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const ACCENTS = "á é ě í ó ú ů ý č ď ň ř š ť ž".split(" ");
+/* first letter of every word, the rest as blanks: "Dobrý den" -> "D____ d__" */
+const mask = a => a.split(" ").map(w => [...w].map((c, k) => /\p{L}/u.test(c) && (k || [...w].length === 1) ? "_" : c).join("")).join("  ");
 
-function mountExercises(d, L) {
-  const box = $("#exBox"), ex = L.exercises || [];
-  if (!ex.length) { box.innerHTML = "<p>No exercises for this lesson.</p>"; markRead(d); return; }
-  const results = new Array(ex.length).fill(null);
-  box.innerHTML = `<div class="score" id="scoreLine"></div>` + ex.map((e, i) => `<div class="ex" data-i="${i}"></div>`).join("") +
-    `<div class="toolbar"><button id="retry">↻ Start again</button></div>`;
-  const update = () => {
-    const answered = results.filter(r => r !== null).length, pts = results.reduce((s, r) => s + (r || 0), 0), frac = pts / ex.length;
-    const p = store.progress[d] = Object.assign(prog(d), { total: ex.length });
-    if (answered === ex.length) { p.done = true; p.best = Math.max(p.best || 0, frac); p.last = frac; save(); renderNav(d); }
-    $("#scoreLine").innerHTML = `${starSVG(answered === ex.length ? Math.round(frac * 5) : Math.floor(frac * 5), 48)}
-      <div><b>${Math.round(pts * 10) / 10} / ${ex.length}</b> points · ${answered}/${ex.length} answered
-      ${p.best != null ? `<div class="muted small">Best: ${Math.round(p.best * 100)} %</div>` : ""}
-      ${answered === ex.length ? `<div>${frac === 1 ? "Výborně! Perfect — full star." : frac >= .6 ? "Dobře! Good job." : "Try again to earn more arms of the star."}</div>` : ""}</div>`;
-  };
-  ex.forEach((e, i) => renderEx(box.querySelector(`[data-i="${i}"]`), e, i, v => { if (results[i] === null) { results[i] = v; update(); } }));
-  $("#retry").onclick = () => mountExercises(d, L);
-  update();
+/* Typing mode: a choice/listen question whose right option is Czech becomes a "type it" question. */
+function typed(e) {
+  if (e.type !== "choice" && e.type !== "listen") return e;
+  const a = (e.options[e.answer].trim().match(/^\{([^{}]+)\}$/) || [])[1];
+  if (!a) return e;
+  return e.type === "listen" ? { type: "type", q: "Listen and type what you hear.", say: e.say, answer: [a], explain: e.explain }
+    : { type: "type", q: e.q, hint: mask(a), answer: [a], explain: e.explain };
 }
 
-function renderEx(el, e, i, done) {
-  const n = `<span class="muted">${i + 1}.</span> `;
+function quizPage(title, crumb) {
+  return `${crumb}<h1>${title}</h1><div class="card no-read quiz" id="quiz"></div>`;
+}
+/* Runs the questions one by one, then shows the result. onFinish(frac) stores the score; actions(frac) -> buttons html. */
+function mountQuiz(items, onFinish, actions) {
+  const box = $("#quiz"), res = [];
+  const pts = () => res.reduce((s, r) => s + (r || 0), 0);
+  let i = 0;
+  const step = () => {
+    if (i >= items.length) return finish();
+    const e = items[i];
+    box.innerHTML = `<div class="qhead"><span class="muted">Question ${i + 1} / ${items.length}</span><div class="qbar"><i style="width:${100 * i / items.length}%"></i></div>
+      ${starSVG(Math.floor(pts() / items.length * 5), 32)}</div><div class="ex" id="exQ"></div>
+      <div class="toolbar end"><button class="primary" id="qNext" hidden>Next →</button></div>`;
+    renderEx($("#exQ"), e, v => {
+      res[i] = v;
+      const b = $("#qNext"); b.hidden = false; b.textContent = i === items.length - 1 ? "See result" : "Next →"; b.focus();
+    });
+    $("#qNext").onclick = () => { stopAll(); i++; step(); };
+    if (e.say) setTimeout(() => say(e.say), 300);
+    const inp = $("#exQ input"); inp && inp.focus();
+  };
+  const finish = () => {
+    const frac = items.length ? pts() / items.length : 1, best = onFinish(frac);
+    renderOverall();
+    box.innerHTML = `<div class="result">${starSVG(Math.round(frac * 5), 120)}
+      <h2>${frac === 1 ? cz("{Výborně!} Perfect — full star.") : frac >= .6 ? cz("{Dobře!} Good job.") : "Keep practising to light more arms of the star."}</h2>
+      <p><b>${Math.round(pts() * 10) / 10} / ${items.length}</b> points · ${Math.round(frac * 100)} % · best ${Math.round(best * 100)} %</p>
+      <div class="toolbar center">${actions(frac)}</div></div>`;
+  };
+  step();
+}
+
+function renderEx(el, e, done) {
   const fb = (ok, msg) => { const f = el.querySelector(".fb"); f.className = "fb " + (ok ? "ok" : "no"); f.innerHTML = cz(msg); };
+  const play = e.say ? `<button class="play">🔊 Play</button>` : "";
   if (e.type === "choice" || e.type === "listen") {
     const opts = e.shuffle === false ? e.options.map((o, k) => [o, k]) : shuffle(e.options.map((o, k) => [o, k]));
-    el.innerHTML = `<div class="q">${n}${cz(e.q)} ${e.type === "listen" ? `<button class="play">🔊 Play</button>` : ""}</div>
+    el.innerHTML = `<div class="q">${cz(e.q)} ${play}</div>
       <div class="opts">${opts.map(([o, k]) => `<button data-k="${k}">${cz(o)}</button>`).join("")}</div><div class="fb"></div>`;
-    if (e.type === "listen") el.querySelector(".play").onclick = () => say(e.say);
     el.querySelectorAll(".opts button").forEach(b => b.onclick = ev => {
       ev.stopPropagation();
       const k = +b.dataset.k, ok = k === e.answer;
@@ -265,28 +353,29 @@ function renderEx(el, e, i, done) {
       done(ok ? 1 : 0);
     });
   } else if (e.type === "type") {
-    el.innerHTML = `<div class="q">${n}${cz(e.q)}</div><input type="text" lang="cs" autocomplete="off" spellcheck="false" aria-label="Your answer">
-      <button class="check">Check</button><div class="keys">${ACCENTS.map(a => `<button tabindex="-1">${a}</button>`).join("")}</div><div class="fb"></div>`;
+    el.innerHTML = `<div class="q">${cz(e.q)} ${play}</div>${e.hint ? `<div class="hint" lang="cs">${esc(e.hint)}</div>` : ""}
+      <div class="typerow"><input type="text" lang="cs" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your answer"><button class="check primary">Check</button></div>
+      <div class="keys">${ACCENTS.map(a => `<button tabindex="-1">${a}</button>`).join("")}</div><div class="fb"></div>`;
     const inp = el.querySelector("input");
     el.querySelectorAll(".keys button").forEach(b => b.onclick = () => {
       const s = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, s) + b.textContent + inp.value.slice(inp.selectionEnd ?? s);
       inp.focus(); inp.setSelectionRange(s + 1, s + 1);
     });
     const check = () => {
-      if (!inp.value.trim()) return;
+      if (!inp.value.trim() || inp.disabled) return;
       const v = norm(inp.value), answers = [].concat(e.answer), main = answers[0];
       let pts = 0, msg;
-      if (answers.some(a => norm(a) === v)) { pts = 1; msg = "Správně! " + (answers.length > 1 && norm(main) !== v ? `(Also: <b>${main}</b>) ` : ""); }
-      else if (answers.some(a => strip(norm(a)) === strip(v))) { pts = .5; msg = `Almost — check the accents: <b>${main}</b> (half point). `; }
-      else msg = `Correct answer: <b>${main}</b><br>`;
-      inp.disabled = true; el.querySelector(".check").disabled = true;
+      if (answers.some(a => norm(a) === v)) { pts = 1; msg = "Správně! " + (answers.length > 1 && norm(main) !== v ? `(Also: <b>${esc(main)}</b>) ` : ""); }
+      else if (answers.some(a => strip(norm(a)) === strip(v))) { pts = .5; msg = `Almost — check the accents: <b>${esc(main)}</b> (half point). `; }
+      else msg = `Correct answer: <b>${esc(main)}</b><br>`;
+      inp.disabled = true; el.querySelectorAll(".check, .keys button").forEach(b => b.disabled = true);
       fb(pts > 0, msg + (e.explain || "")); done(pts);
     };
     el.querySelector(".check").onclick = check;
-    inp.onkeydown = ev => { if (ev.key === "Enter") check(); };
+    inp.onkeydown = ev => { if (ev.key === "Enter") { ev.preventDefault(); check(); } };
   } else if (e.type === "match") {
     const left = e.pairs.map((p, k) => [p[0], k]), right = shuffle(e.pairs.map((p, k) => [p[1], k]));
-    el.innerHTML = `<div class="q">${n}${cz(e.q || "Match the pairs.")}</div><div class="match">
+    el.innerHTML = `<div class="q">${cz(e.q || "Match the pairs.")}</div><div class="match">
       <div style="display:grid;gap:.5rem">${left.map(([t, k]) => `<button data-side="l" data-k="${k}">${cz(`{${t}}`)}</button>`).join("")}</div>
       <div style="display:grid;gap:.5rem">${right.map(([t, k]) => `<button data-side="r" data-k="${k}">${esc(t)}</button>`).join("")}</div></div><div class="fb"></div>`;
     let sel = null, miss = 0, left_ = e.pairs.length;
@@ -302,36 +391,82 @@ function renderEx(el, e, i, done) {
       sel = null;
     });
   }
+  if (e.say) el.querySelector(".play").onclick = () => say(e.say);
 }
 
-function markRead(d) { store.progress[d] = Object.assign(prog(d), { done: true, best: prog(d).best ?? 1 }); save(); renderNav(d); }
+function dayQuiz(d, L, isTyped) {
+  const items = (L.exercises || []).map(e => isTyped ? typed(e) : e);
+  $("#main").innerHTML = quizPage(`${isTyped ? "✍ " : ""}Exercise · ${esc(L.title)}`, crumbDay(d, "new"));
+  mountQuiz(items, frac => {
+    const p = store.progress[d] = Object.assign(prog(d), { total: items.length, done: true, last: frac });
+    p.best = Math.max(p.best || 0, frac); save();
+    return p.best;
+  }, () => {
+    const nx = nextAfter(d);
+    return `<a class="btn" href="#/day/${d}/ex${isTyped ? "/type" : ""}">↻ Attempt again</a>
+      <a class="btn" href="#/day/${d}/ex${isTyped ? "" : "/type"}">${isTyped ? "☰ Attempt with options" : "✍ Attempt again — type the answers"}</a>
+      <a class="btn" href="#/day/${d}">▶ Watch the lesson again</a>
+      ${nx ? `<a class="btn primary" href="#/day/${nx}">Next day: Day ${+nx} →</a>` : `<a class="btn primary" href="#/week/${weekOf(d)}">Back to week ${weekOf(d)}</a>`}`;
+  });
+}
+
+async function weekQuiz(w, isTyped) {
+  const days = weekDays(w).filter(d => LESSONS.includes(d));
+  const Ls = await Promise.all(days.map(lesson));
+  await loadClips(days);
+  // up to 20 questions, spread over the week's lessons
+  const pool = Ls.map(L => shuffle((L && L.exercises) || []));
+  const items = [];
+  for (let k = 0; items.length < 20 && pool.some(p => p.length); k++) { const p = pool[k % pool.length]; p.length && items.push(p.pop()); }
+  $("#main").innerHTML = quizPage(`${isTyped ? "✍ " : ""}Week ${w} practice`, `<div class="crumb"><a href="#/week/${w}">← Week ${w}</a><span class="t">${esc(weekTitle(w))}</span></div>`);
+  mountQuiz(shuffle(items).map(e => isTyped ? typed(e) : e), frac => {
+    const p = store.week[w] = Object.assign(store.week[w] || {}, { last: frac });
+    p.best = Math.max(p.best || 0, frac); save();
+    return p.best;
+  }, () => `<a class="btn" href="#/week/${w}/ex${isTyped ? "/type" : ""}">↻ Practice again</a>
+    <a class="btn" href="#/week/${w}/ex${isTyped ? "" : "/type"}">${isTyped ? "☰ With options" : "✍ Type the answers"}</a>
+    <a class="btn primary" href="#/week/${w}">Back to week ${w}</a>`);
+}
 
 /* ---------- router ---------- */
 async function route() {
   stopAll();
-  const [, page, d, view] = location.hash.split("/");
-  const main = $("#main");
-  await loadClips(/^\d\d$/.test(d) ? d : null);
-  if (page === "watch" && /^\d\d$/.test(d) && await lesson(d)) {
-    main.innerHTML = playerPage(d);
-    renderNav(d);
-    document.title = `Video · Day ${+d} · ${titleOf(d)} — CzechDaily`;
-    await mountPlayer(d);
-  } else if (page === "day" && /^\d\d$/.test(d)) {
-    const isOld = view === "old" && store.settings.old && d in OLD;
-    main.innerHTML = isOld ? oldPage(d) : await newPage(d);
-    renderNav(d);
+  cleanups.forEach(f => f()); cleanups = [];
+  const [, page, a, view, mode] = location.hash.split("/");
+  const main = $("#main"), isDay = page === "day" && /^\d\d$/.test(a);
+  if (page === "watch" && /^\d\d$/.test(a)) return location.replace(`#/day/${a}`);
+  main.className = ""; document.documentElement.classList.remove("snap");
+  await loadClips(isDay ? a : null);
+  if (isDay) {
+    const d = a, L = await lesson(d);
     document.title = `Day ${+d}${titleOf(d) ? " · " + titleOf(d) : ""} — CzechDaily`;
-    const L = !isOld && await lesson(d);
-    if (L) { mountExercises(d, L); $("#readBtn").onclick = e => readAloud($("#lessonText"), e.target); }
+    if (view === "old" && store.settings.old && d in OLD) main.innerHTML = oldPage(d);
+    else if (!L) main.innerHTML = missingPage(d);
+    else if (view === "ex") dayQuiz(d, L, mode === "type");
+    else {
+      main.className = "wide"; document.documentElement.classList.add("snap");
+      main.innerHTML = dayPage(d, L);
+      window.scrollTo(0, 0);
+      await mountDay(d);
+    }
+  } else if (page === "week" && +a >= 1 && +a <= NWEEKS) {
+    document.title = `Week ${+a} — CzechDaily`;
+    if (view === "ex") await weekQuiz(+a, mode === "type");
+    else main.innerHTML = await weekPage(+a);
   } else {
-    main.innerHTML = await home(); renderNav(null); document.title = "CzechDaily — Czech in 60 days";
+    main.innerHTML = await home(); document.title = "CzechDaily — Czech in 60 days";
   }
-  window.scrollTo(0, 0);
+  renderOverall();
+  if (!isDay || view) window.scrollTo(0, 0);
   main.focus({ preventScroll: true });
 }
 
-document.addEventListener("click", e => { const c = e.target.closest(".cz"); if (c && !c.closest("button")) say(c.dataset.say); });
+document.addEventListener("click", e => {
+  const c = e.target.closest(".cz"); if (c && !c.closest("button")) say(c.dataset.say);
+  const a = e.target.closest('a[href^="#"]');
+  if (a && a.getAttribute("href") === location.hash) { e.preventDefault(); route(); } // "attempt again" links to the current page
+});
+addEventListener("resize", () => document.documentElement.style.setProperty("--toph", $(".top").offsetHeight + "px"));
 
 /* ---------- settings ---------- */
 function settingsUI() {
@@ -340,7 +475,7 @@ function settingsUI() {
   $("#optOld").onchange = e => { s.old = e.target.checked; save(); route(); };
   $("#optRate").oninput = e => { s.rate = +e.target.value; $("#rateOut").textContent = s.rate + "×"; save(); };
   $("#optVoice").onchange = e => { s.voice = e.target.value; save(); say("Dobrý den, jak se máte?"); };
-  $("#resetBtn").onclick = () => { if (confirm("Delete all progress and stars? This cannot be undone.")) { store.progress = {}; save(); route(); } };
+  $("#resetBtn").onclick = () => { if (confirm("Delete all progress and stars? This cannot be undone.")) { store.progress = {}; store.week = {}; save(); route(); } };
   $("#exportBtn").onclick = () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(store, null, 1)], { type: "application/json" }));
@@ -357,8 +492,9 @@ function settingsUI() {
   if ("speechSynthesis" in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
   else window.speechSynthesis = { speak() {}, cancel() {}, getVoices: () => [], speaking: false };
   if (new URLSearchParams(location.search).has("render")) document.body.classList.add("render");
+  document.documentElement.style.setProperty("--toph", $(".top").offsetHeight + "px");
   settingsUI();
-  [OLD, LESSONS] = await Promise.all([getJSON("data/old.json").catch(() => ({})), getJSON("lessons/index.json").catch(() => [])]);
+  [OLD, LESSONS, WEEKS] = await Promise.all([getJSON("data/old.json").catch(() => ({})), getJSON("lessons/index.json").catch(() => []), getJSON("data/weeks.json").catch(() => ({}))]);
   addEventListener("hashchange", route);
   route();
 })();
