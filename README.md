@@ -44,7 +44,7 @@ Then open http://localhost:8765.
 
 ## Video lessons
 
-The video on every day page (`#/day/NN`) is built a narrated lesson from the lesson JSON — title, goals, explanations, a listen-and-repeat vocabulary drill and a timed quiz — and plays it live with the pre-recorded voices. It fits landscape screens as 16:9 and phones as 9:16, and the quiz is interactive: tap an answer and it reveals right/wrong (tick *Auto-answer quizzes* for hands-free viewing).
+The video on every day page (`#/day/NN`) is a narrated lesson built from the lesson JSON — title, goals, explanations, a listen-and-repeat vocabulary drill and a timed quiz — and plays it live with the pre-recorded voices. It fills the screen at any size, and the quiz is interactive: tap an answer and it reveals right/wrong (tick *Hands-free* to let it answer itself).
 
 To export the same lessons as MP4 files (landscape 1920×1080 and portrait 1080×1920):
 
