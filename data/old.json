@@ -12,10 +12,7 @@
     "text": "Second lesson of this course is about YOU. How to tell YOU in Czech? It would be different in formal and informal language.",
     "videos": ["R3ysze2Xhis"],
     "exerciseVideos": [],
-    "forms": [
-      "https://docs.google.com/forms/d/e/1FAIpQLSe6_TiUHWGKghOJLnn1_frH56JJFXegy1OKq3D6_LZPMcIJkQ/viewform",
-      "https://docs.google.com/forms/d/e/1FAIpQLSe1tlblpjzbfIqeNHyWDHnI9u1Lw_5hyES3pD0SjmULlvzabQ/viewform"
-    ],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSe6_TiUHWGKghOJLnn1_frH56JJFXegy1OKq3D6_LZPMcIJkQ/viewform", "https://docs.google.com/forms/d/e/1FAIpQLSe1tlblpjzbfIqeNHyWDHnI9u1Lw_5hyES3pD0SjmULlvzabQ/viewform"],
     "links": []
   },
   "03": {
@@ -23,10 +20,7 @@
     "text": "This lesson is about Czech names and titles.",
     "videos": ["yVXgVCYxJR8"],
     "exerciseVideos": [],
-    "forms": [
-      "https://docs.google.com/forms/d/e/1FAIpQLSe8QRFjeo2nSGwwfeChquy_aTMP84_WAgjjPEX6-RVT-2CroQ/viewform",
-      "https://docs.google.com/forms/d/e/1FAIpQLSe_OwVyVEUqmoS_YeB0a4jwsBRVtZLuMCkO07mfjXJRDKOBfQ/viewform"
-    ],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSe8QRFjeo2nSGwwfeChquy_aTMP84_WAgjjPEX6-RVT-2CroQ/viewform", "https://docs.google.com/forms/d/e/1FAIpQLSe_OwVyVEUqmoS_YeB0a4jwsBRVtZLuMCkO07mfjXJRDKOBfQ/viewform"],
     "links": []
   },
   "04": {
@@ -34,10 +28,7 @@
     "text": "This lesson is about personal pronouns - words like I, you, he, they.",
     "videos": ["qnFIv3LIP7M"],
     "exerciseVideos": [],
-    "forms": [
-      "https://docs.google.com/forms/d/e/1FAIpQLSfjbGNtmHnZ4JmkplCHXu47eX92WyMJmg5HZSJF7UBW3ov98g/viewform",
-      "https://docs.google.com/forms/d/e/1FAIpQLSdbsp_bvVtASaaIJK9G_dFz0-IsasYBSTShSDKsRJEeeOnqIg/viewform"
-    ],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSfjbGNtmHnZ4JmkplCHXu47eX92WyMJmg5HZSJF7UBW3ov98g/viewform", "https://docs.google.com/forms/d/e/1FAIpQLSdbsp_bvVtASaaIJK9G_dFz0-IsasYBSTShSDKsRJEeeOnqIg/viewform"],
     "links": [{"label": "Course playlist on YouTube", "url": "https://www.youtube.com/playlist?list=PLar6A6Tp7_f6vAcc-7YePDJKwuXAALr9E"}]
   },
   "05": {
@@ -101,10 +92,7 @@
     "text": "Today we will go on with gender.",
     "videos": ["V9vXAJzLOMo"],
     "exerciseVideos": [],
-    "forms": [
-      "https://docs.google.com/forms/d/e/1FAIpQLScXZ_BCxRcfS0QrVIryvVUHjDOH-mp7W5zCumFQ_33TA5qcOg/viewform",
-      "https://docs.google.com/forms/d/e/1FAIpQLScewvoFzDbePU13_Rvh8J8jHq6KPQBhN8uEOd2ZhJnNBEEDEw/viewform"
-    ],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLScXZ_BCxRcfS0QrVIryvVUHjDOH-mp7W5zCumFQ_33TA5qcOg/viewform", "https://docs.google.com/forms/d/e/1FAIpQLScewvoFzDbePU13_Rvh8J8jHq6KPQBhN8uEOd2ZhJnNBEEDEw/viewform"],
     "links": []
   },
   "15": {
@@ -121,6 +109,78 @@
     "videos": ["_MhbXJIyXoM"],
     "exerciseVideos": [],
     "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSd7-Fe9T6BGYpwhr88SbLn8M_4kklYtCoRopUx-FkrqMbygCA/viewform"],
+    "links": []
+  },
+  "19": {
+    "title": "Short sentences with to be",
+    "text": "Today we will repeat what we have learned yesterday - the word BÝT (to be).",
+    "videos": ["mzGOyKOIYUA"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLScKqVPxSbjrynG5FWzPF7Zd4lHFe6eL8l-eabKw7levEI-UUA/viewform"],
+    "links": []
+  },
+  "21": {
+    "title": "Things around us",
+    "text": "In this lesson we will learn some more words and also their gender.",
+    "videos": ["AqoQrjreiSE"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSfNwa5Oev-P3cFRT50xuiReCufX76oJlDm8ldHmhn2iaQ1XqA/viewform"],
+    "links": []
+  },
+  "22": {
+    "title": "Colours",
+    "text": "This lesson will be easy, we will learn colours.",
+    "videos": ["xZ4Tlpj3los"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSf04oIglGo42lICCYZahceNJqMr_czSckv8VMZJzPZg5W9fkA/viewform"],
+    "links": [{"label": "Colours video on TikTok", "url": "https://www.tiktok.com/@ucitsecesky/video/7062779658642754822?lang=cs-CZ"}]
+  },
+  "23": {
+    "title": "Colours in three genders",
+    "text": "In this lesson we will put together adjectives (colours) and nouns. The most important thing is to know the gender of the noun and correct form of adjective.",
+    "videos": ["7CZYogxJ2mg"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSd92w9K0425AT-Cp1ILhbJEjveq5CSJSsfurQwq-j31kyTbUg/viewform"],
+    "links": []
+  },
+  "24": {
+    "title": "Clothing",
+    "text": "Today you will learn a few words about clothing. Do not forget that gender is also important. This time I have prepared for you new type of exercises, I hope you will like them.",
+    "videos": ["uRwio_8ecBU"],
+    "exerciseVideos": [],
+    "forms": [],
+    "links": [{"label": "Exercise 1: Oblečení (LearningApps)", "url": "https://learningapps.org/display?v=p3h2hdadc24"}, {"label": "Exercise 2: Oblečení - gender (LearningApps)", "url": "https://learningapps.org/display?v=pg4n720yc24"}]
+  },
+  "25": {
+    "title": "Můj, moje, tvůj, tvoje",
+    "text": "This lesson we will learn, how to tell that something is my or your (in informal Czech or in plural).",
+    "videos": ["jeUkz8TxwlA"],
+    "exerciseVideos": [],
+    "forms": [],
+    "links": [{"label": "Exercise 1: Můj, moje (LearningApps)", "url": "https://learningapps.org/display?v=pcijinuqn24"}, {"label": "Exercise 2: Tvůj, tvoje (LearningApps)", "url": "https://learningapps.org/display?v=pxy4pnbqk24"}]
+  },
+  "26": {
+    "title": "Náš, naše, váš, vaše",
+    "text": "This lesson we will learn, how to tell that something is our or your in formal language or plural.",
+    "videos": ["20lFdArRHRM"],
+    "exerciseVideos": [],
+    "forms": [],
+    "links": [{"label": "Exercise 1: Náš, naše (LearningApps)", "url": "https://learningapps.org/display?v=p28xqsad224"}, {"label": "Exercise 2: Váš, vaše (LearningApps)", "url": "https://learningapps.org/display?v=p2sottet324"}]
+  },
+  "27": {
+    "title": "Adjectives: size, quality, price, age",
+    "text": "Today we will learn some more adjectives. And again it is important to use correct form according to gender.",
+    "videos": ["g9jg3zbXaC8"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSerASJvppbRNAfTXHZEJWc5FtBkzsY6SSo5Nw74BuvsHQv7MQ/viewform"],
+    "links": [{"label": "Exercise: velký, hezký, drahý, dlouhý (LearningApps)", "url": "https://learningapps.org/display?v=parq1d6on24"}]
+  },
+  "28": {
+    "title": "Short sentences with to be: gender",
+    "text": "This lesson we will repeat and you will choose correct forms of words according to a gender.",
+    "videos": ["-Y9QqtFR-4o"],
+    "exerciseVideos": [],
+    "forms": ["https://docs.google.com/forms/d/e/1FAIpQLSdD6q7HfhvP5JpxyFGS3G3yzH8Md3ZR1jXLO8yJum76oK-hvw/viewform"],
     "links": []
   }
 }

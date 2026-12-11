@@ -1,0 +1,89 @@
+{
+  "title": "Short sentences with být (to be)",
+  "topic": "The verb být",
+  "intro": "{Dobrý den!} Today you will learn the most important verb in Czech: {být}, which means “to be”. It is the most frequent verb in the language, and you can hardly say anything without it: “I am at home”, “she is a teacher”, “it is good”. You will learn all its forms in the present tense, how to say “I am not”, and how to ask simple yes or no questions such as {Jsi doma?}, which means “Are you at home?”",
+  "goals": [
+    "The present tense of {být}: {jsem}, {jsi}, {je}, {jsme}, {jste}, {jsou}",
+    "Why the right verb form matters when the pronoun is left out",
+    "How to say “I am not”: {nejsem}, {není} and the other negative forms",
+    "Short sentences and yes or no questions: {Jsem student.}, {Petr je doma.}, {Jsi doma?}"
+  ],
+  "sections": [
+    {
+      "h": "The verb být: six forms",
+      "html": "<p>The dictionary form of the verb is {být}, to be. In the present tense it has six forms. Here they are with the pronouns you learned in Day 4:</p><table><thead><tr><th>Czech</th><th>English</th><th>Note</th></tr></thead><tbody><tr><td>{já jsem}</td><td>I am</td><td></td></tr><tr><td>{ty jsi}</td><td>you are</td><td>informal, one person</td></tr><tr><td>{on je}</td><td>he is</td><td></td></tr><tr><td>{ona je}</td><td>she is</td><td></td></tr><tr><td>{ono je}, {to je}</td><td>it is</td><td>{to je} is very common: “this is”, “that is”</td></tr><tr><td>{my jsme}</td><td>we are</td><td></td></tr><tr><td>{vy jste}</td><td>you are</td><td>formal, or more people</td></tr><tr><td>{oni jsou}</td><td>they are</td><td></td></tr></tbody></table><p>Notice that {on}, {ona}, {ono} and {to} all share one form: {je}.</p><div class=\"tip\"><b>Remember the rule from Day 2.</b> Say {ty jsi} to a friend, a child or a family member. Say {vy jste} to an adult you don't know well, and to any group of two or more people.</div>"
+    },
+    {
+      "h": "Pronunciation: the silent j",
+      "html": "<ul><li>In normal speech the <b>j</b> at the start of {jsem}, {jsi}, {jsme}, {jste} and {jsou} is not pronounced. {jsem} sounds like “sem”, {jsi} like “si”, {jsme} like “sme” and {jste} like “ste”. You still always write the j.</li><li>{jsou} sounds like “so” in English “soul”: the Czech <b>ou</b> is one gliding sound.</li><li>{je} sounds like “yeh”. Here the j is pronounced, like the English “y” in “yes”.</li></ul><div class=\"tip\">Learners often mix up {jsem} (I am) and {jsme} (we are). Only the last two letters change places, but Czechs hear the difference clearly. Practise them as a pair: {já jsem}, {my jsme}.</div>"
+    },
+    {
+      "h": "Why the verb form matters",
+      "html": "<p>As you learned in Day 4, Czech people usually leave out the pronoun. Then the verb is the only word that tells you who is meant. Compare:</p><ul><li>{Jsem doma.} - I am at home.</li><li>{Jsi doma.} - You are at home. (informal)</li><li>{Je doma.} - He, she or it is at home.</li><li>{Jsme doma.} - We are at home.</li><li>{Jste doma.} - You are at home. (formal, or more people)</li><li>{Jsou doma.} - They are at home.</li></ul><p>So if you say {jsem} instead of {jsme}, you are talking about yourself instead of about “us”. That is why it is important to choose the correct form. With {je}, the situation tells you whether it means he, she or it.</p>"
+    },
+    {
+      "h": "Short sentences",
+      "html": "<p>With {být} you can already build many useful sentences. When you name the person or the thing, keep the name and put the verb after it:</p><ul><li>{Petr je doma.} - Petr is at home.</li><li>{Jana je v práci.} - Jana is at work.</li><li>{To je auto.} - This is a car.</li><li>{To je jablko.} - This is an apple.</li><li>{To je dobré.} - That is good.</li><li>{To je fajn.} - That's great. (informal)</li></ul><p>And here are sentences about people and places:</p><ul><li>{Jsem student.} - I am a student. (a man)</li><li>{Jsem studentka.} - I am a student. (a woman)</li><li>{Jsme studenti.} - We are students.</li><li>{On je lékař.} - He is a doctor.</li><li>{Ona je učitelka.} - She is a teacher.</li><li>{Jsme ve škole.} - We are at school.</li><li>{Jsou v Praze.} - They are in Prague.</li><li>{Jsou tady.} - They are here.</li></ul><div class=\"tip\">Czech has no words for “a” or “the”. {Jsem student.} simply means “I am a student”. Many jobs have a male and a female form: {student} and {studentka}, {učitel} and {učitelka}. Describing words change too: a man says {Jsem šťastný.} (I am happy), a woman says {Jsem šťastná.} You will learn this properly in a later lesson.</div>"
+    },
+    {
+      "h": "Saying “not”",
+      "html": "<p>To make the verb negative, add <b>ne-</b> to the front and write it as one word. Only the form for he, she and it is different: it is {není}.</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{nejsem}</td><td>I am not</td></tr><tr><td>{nejsi}</td><td>you are not (informal)</td></tr><tr><td>{není}</td><td>he, she, it is not</td></tr><tr><td>{nejsme}</td><td>we are not</td></tr><tr><td>{nejste}</td><td>you are not (formal, or more people)</td></tr><tr><td>{nejsou}</td><td>they are not</td></tr></tbody></table><p>In the negative forms the j is pronounced: {nejsem} sounds like “ney-sem”.</p><ul><li>{Nejsem doma.} - I am not at home.</li><li>{Petr není doma.} - Petr is not at home.</li><li>{To není auto.} - This is not a car.</li><li>{Nejsme v práci.} - We are not at work.</li></ul><div class=\"tip\">The word {ne} on its own means “no”, and {ano} means “yes”. In casual speech you will often hear {jo} instead of {ano}.</div>"
+    },
+    {
+      "h": "Yes or no questions",
+      "html": "<p><b>Questions without a pronoun.</b> The words stay the same; only your voice changes. In a question, your voice goes up at the end:</p><ul><li>{Jsi doma.} - You are at home.</li><li>{Jsi doma?} - Are you at home?</li><li>{Jste student?} - Are you a student? (formal)</li></ul><p><b>Questions with a name or with {to}.</b> Here you usually put the verb first:</p><ul><li>{Petr je doma.} becomes {Je Petr doma?} - Is Petr at home?</li><li>{To je auto.} becomes {Je to auto?} - Is it a car?</li></ul><p><b>Short answers.</b> As in English, you repeat the verb:</p><ul><li>{Jsi doma?} - {Ano, jsem.} or {Ne, nejsem.}</li><li>{Je Petr doma?} - {Ano, je.} or {Ne, není.}</li><li>{Jste učitelka?} - {Ano, jsem.} or {Ne, nejsem.}</li></ul><div class=\"tip\">In everyday speech you can also keep the normal word order and just raise your voice: {Petr je doma?} This sounds a little surprised, like “Petr is at home?”</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>A phone call between friends (informal)</b></p><p>- {Ahoj, Petře! Jsi doma?} (Hi, Petr! Are you at home?)<br>- {Ne, nejsem doma. Jsem v práci.} (No, I'm not at home. I'm at work.)<br>- {A Jana? Je doma?} (And Jana? Is she at home?)<br>- {Ano, Jana je doma.} (Yes, Jana is at home.)<br>- {To je fajn. Ahoj!} (That's great. Bye!)</p><p><b>At a meeting (formal)</b></p><p>- {Dobrý den. Jste pan Novák?} (Good day. Are you Mr Novák?)<br>- {Ano, jsem. A vy jste paní Svobodová?} (Yes, I am. And are you Mrs Svobodová?)<br>- {Ne, nejsem. Jsem paní Dvořáková. Jsem učitelka.} (No, I'm not. I'm Mrs Dvořáková. I'm a teacher.)<br>- {Dobrý den, paní Dvořáková.} (Good day, Mrs Dvořáková.)</p>"
+    }
+  ],
+  "vocab": [
+    ["být", "to be", "dictionary form"],
+    ["jsem", "I am", "sounds like “sem”"],
+    ["jsi", "you are", "informal, one person"],
+    ["je", "he, she, it is", "{to je} - this is"],
+    ["jsme", "we are", "don't mix with {jsem}"],
+    ["jste", "you are", "formal, or more people"],
+    ["jsou", "they are", ""],
+    ["nejsem", "I am not", "j is pronounced: “ney-sem”"],
+    ["není", "he, she, it is not", "not “neje”"],
+    ["ano", "yes", "casual {jo}"],
+    ["ne", "no", ""],
+    ["doma", "at home", ""],
+    ["v práci", "at work", ""],
+    ["ve škole", "at school", ""],
+    ["v Praze", "in Prague", ""],
+    ["tady", "here", ""],
+    ["student / studentka", "student", "a man / a woman"],
+    ["učitel / učitelka", "teacher", "a man / a woman"],
+    ["lékař", "doctor", ""],
+    ["kamarád / kamarádka", "friend", "a man / a woman"],
+    ["To je dobré.", "That is good.", ""],
+    ["To je fajn.", "That's great.", "informal"]
+  ],
+  "summary": "<ul><li>{já jsem}, {ty jsi}, {on / ona / ono / to je}, {my jsme}, {vy jste}, {oni jsou}.</li><li>The pronoun is usually left out, so the verb form shows who is meant: {Jsem doma.} is not the same as {Jsme doma.}</li><li>In speech the j is silent: {jsem} sounds like “sem”.</li><li>Negative: {nejsem}, {nejsi}, {není}, {nejsme}, {nejste}, {nejsou}. Note {není}.</li><li>Questions: raise your voice ({Jsi doma?}) or put the verb first ({Je Petr doma?}, {Je to auto?}).</li><li>Short answers repeat the verb: {Ano, jsem.} {Ne, není.}</li></ul>",
+  "exercises": [
+    {"type": "match", "q": "Match the forms of {být} with their meaning.", "pairs": [["jsem", "I am"], ["jsi", "you are (informal)"], ["je", "he, she, it is"], ["jsme", "we are"], ["jste", "you are (formal)"], ["jsou", "they are"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Jsme doma.", "options": ["{Jsem doma.}", "{Jsme doma.}", "{Jste doma.}"], "answer": 1},
+    {"type": "choice", "q": "Fill in the verb: <b lang=\"cs\">___ doma.</b> (I am at home.)", "options": ["{jsem}", "{jsi}", "{jsme}", "{jsou}"], "answer": 0},
+    {"type": "choice", "q": "Fill in the verb: <b lang=\"cs\">___ studenti.</b> (We are students.)", "options": ["{jste}", "{jsme}", "{jsem}", "{jsou}"], "answer": 1, "explain": "{my jsme} - we are. {jsem} would mean “I am”."},
+    {"type": "choice", "q": "Fill in the verb, speaking formally: <b lang=\"cs\">___ dobrý řidič.</b> (You are a good driver.)", "options": ["{jsi}", "{jste}", "{je}", "{jsme}"], "answer": 1, "explain": "Formal “you” is {vy jste}."},
+    {"type": "choice", "q": "Fill in the verb, speaking informally: <b lang=\"cs\">___ můj kamarád.</b> (You are my friend.)", "options": ["{jste}", "{jsou}", "{jsi}", "{jsem}"], "answer": 2, "explain": "Informal “you” is {ty jsi}."},
+    {"type": "choice", "q": "Fill in the verb: <b lang=\"cs\">Ona ___ učitelka.</b> (She is a teacher.)", "options": ["{jsi}", "{je}", "{jsou}", "{jste}"], "answer": 1},
+    {"type": "choice", "q": "Fill in the verb: <b lang=\"cs\">To ___ jablko.</b> (It is an apple.)", "options": ["{jsem}", "{jsou}", "{je}", "{jsi}"], "answer": 2},
+    {"type": "choice", "q": "Fill in the verb: <b lang=\"cs\">___ v Praze.</b> (They are in Prague.)", "options": ["{jsou}", "{jste}", "{je}", "{jsme}"], "answer": 0},
+    {"type": "choice", "q": "What does {Je v práci.} mean?", "options": ["I am at work.", "He or she is at work.", "We are at work."], "answer": 1, "explain": "{je} is the form for he, she and it."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Nejsem v práci.", "options": ["{Jsem v práci.}", "{Nejsme v práci.}", "{Nejsem v práci.}"], "answer": 2},
+    {"type": "choice", "q": "Translate: Petr is not at home.", "options": ["{Petr nejsi doma.}", "{Petr není doma.}", "{Petr nejsou doma.}"], "answer": 1, "explain": "The negative of {je} is {není}."},
+    {"type": "choice", "q": "Translate the informal question: Are you at home?", "options": ["{Jsi doma?}", "{Jste doma?}", "{Jsem doma?}"], "answer": 0},
+    {"type": "choice", "q": "Turn {To je auto.} into a question: Is it a car?", "options": ["{To auto je?}", "{Je to auto?}", "{Je auto to?}"], "answer": 1, "explain": "Put the verb first: {Je to auto?}"},
+    {"type": "choice", "q": "Someone asks you {Jste učitel?} Answer “No, I am not.”", "options": ["{Ne, nejste.}", "{Ne, není.}", "{Ne, nejsem.}"], "answer": 2, "explain": "You answer about yourself, so you use {nejsem}."},
+    {"type": "type", "q": "Translate, as a man: I am a student.", "answer": ["Jsem student.", "Já jsem student."], "explain": "{Jsem student.} A woman says {Jsem studentka.}"},
+    {"type": "type", "q": "Translate: We are at home.", "answer": ["Jsme doma.", "My jsme doma."]},
+    {"type": "type", "q": "Translate: They are here.", "answer": ["Jsou tady.", "Oni jsou tady."]},
+    {"type": "type", "q": "Translate: She is not at work.", "answer": ["Není v práci.", "Ona není v práci."]},
+    {"type": "type", "q": "Translate the formal question: Are you at school?", "answer": ["Jste ve škole?", "Vy jste ve škole?"]},
+    {"type": "type", "q": "Translate: That is good.", "answer": ["To je dobré.", "To je dobře."]}
+  ]
+}

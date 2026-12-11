@@ -1,0 +1,86 @@
+{
+  "title": "Short sentences with BÝT: my new phone, our new book",
+  "topic": "Putting it together",
+  "intro": "{Dobrý den!} In this lesson we repeat what you have learned in the last few days and put it together into short sentences. You will combine the verb {být}, “to be”, with the possessives {můj}, {tvůj}, {náš}, {váš} and with adjectives like {nový}. The secret of every sentence is the same: find the noun, know its gender, and choose the matching forms.",
+  "goals": [
+    "Review the verb {být}: {jsem}, {jsi}, {je}, {jsme}, {jste}, {jsou}",
+    "Build sentences like {To je můj nový mobil.}",
+    "Choose the right possessive and adjective for each gender",
+    "Say that something is new, old or big: {Ten dům je nový.}"
+  ],
+  "sections": [
+    {
+      "h": "Quick review: the verb BÝT",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{já jsem}</td><td>I am</td></tr><tr><td>{ty jsi}</td><td>you are (informal)</td></tr><tr><td>{on je}, {ona je}, {ono je}</td><td>he is, she is, it is</td></tr><tr><td>{my jsme}</td><td>we are</td></tr><tr><td>{vy jste}</td><td>you are (formal or plural)</td></tr><tr><td>{oni jsou}</td><td>they are</td></tr></tbody></table><p>Today we use mostly one form: {je}. The phrase {To je} means “This is”, “That is” or “It is”. It is pronounced like “toh yeh”.</p><div class=\"tip\">In everyday speech the first <b>j</b> of {jsem}, {jsi}, {jsme}, {jste} and {jsou} is almost silent: {jsem} sounds like “sem”.</div>"
+    },
+    {
+      "h": "Three model sentences",
+      "html": "<ul><li>{To je můj nový mobil.} - It is my new mobile phone.</li><li>{To je naše nová kniha.} - It is our new book.</li><li>{To je vaše nové auto.} - It is your new car.</li></ul><p>In each sentence the noun decides everything:</p><ul><li>{mobil} is masculine, so we say {můj} and {nový}.</li><li>{kniha} is feminine, so we say {naše} and {nová}.</li><li>{auto} is neuter, so we say {vaše} and {nové}.</li></ul><p>The word order is the same as in English: first the possessive, then the adjective, then the noun.</p>"
+    },
+    {
+      "h": "Who owns it?",
+      "html": "<p>To say who owns something, use the possessives from the last two lessons. The masculine forms are different; feminine and neuter share one form.</p><table><thead><tr><th>English</th><th>Masculine</th><th>Feminine and neuter</th></tr></thead><tbody><tr><td>my</td><td>{můj}</td><td>{moje}</td></tr><tr><td>your (informal)</td><td>{tvůj}</td><td>{tvoje}</td></tr><tr><td>our</td><td>{náš}</td><td>{naše}</td></tr><tr><td>your (formal or plural)</td><td>{váš}</td><td>{vaše}</td></tr></tbody></table>"
+    },
+    {
+      "h": "What is it like?",
+      "html": "<p>When you add an adjective such as {nový}, new, it must also match the gender of the noun. Unlike the possessives, adjectives have three different forms:</p><ul><li>{nový dům} - a new house (masculine)</li><li>{nová ulice} - a new street (feminine)</li><li>{nové křeslo} - a new armchair (neuter)</li></ul><p>Colours and the adjectives from the last lesson work in exactly the same way: {starý svetr}, {červená bota}, {drahé auto}.</p><div class=\"tip\"><b>Three quick steps</b> for every sentence: 1. Find the noun. 2. Decide its gender: {ten}, {ta} or {to}. 3. Choose the possessive and the adjective to match. For example {rajče}, tomato, is neuter, so: {To je moje červené rajče.}</div><p>{křeslo} contains the Czech sound <b>ř</b>. It is like a quick rolled “r” and “zh” said together. Take your time with it; Czech children learn it last too.</p>"
+    },
+    {
+      "h": "Turn it around",
+      "html": "<p>You can also put the adjective at the end, after {je}. The adjective still matches the noun:</p><ul><li>{Ten dům je nový.} - The house is new.</li><li>{Ta ulice je nová.} - The street is new.</li><li>{To křeslo je nové.} - The armchair is new.</li><li>{Můj mobil je nový.} - My mobile phone is new.</li><li>{Naše kniha je nová.} - Our book is new.</li></ul><p>Here {ten}, {ta} and {to} mean “the” or “that”, and they follow the gender too.</p>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>Two friends (informal)</b></p><p>- {Ahoj! To je tvůj nový mobil?}<br>- {Ano, to je můj nový mobil.}<br>- {Je hezký. Je drahý?}<br>- {Ne, je levný.}</p><p><b>Neighbours (formal)</b></p><p>- {Dobrý den, pane Nováku. To je vaše nové auto?}<br>- {Dobrý den. Ano, to je naše nové auto.}<br>- {Je krásné!}<br>- {Děkuji.}</p>"
+    }
+  ],
+  "vocab": [
+    ["to je", "this is, that is, it is", ""],
+    ["být", "to be", "{jsem}, {jsi}, {je}, {jsme}, {jste}, {jsou}"],
+    ["nový / nová / nové", "new", "masculine / feminine / neuter"],
+    ["starý / stará / staré", "old", ""],
+    ["mobil", "mobile phone", "masculine - {ten}"],
+    ["kniha", "book", "feminine - {ta}"],
+    ["auto", "car", "neuter - {to}"],
+    ["dům", "house", "masculine - {ten}"],
+    ["byt", "flat, apartment", "masculine - {ten}"],
+    ["strom", "tree", "masculine - {ten}"],
+    ["ulice", "street", "feminine - {ta}"],
+    ["bota", "shoe", "feminine - {ta}"],
+    ["ponožka", "sock", "feminine - {ta}"],
+    ["květina", "flower", "feminine - {ta}"],
+    ["křeslo", "armchair", "neuter - {to}"],
+    ["rajče", "tomato", "neuter - {to}"],
+    ["město", "town, city", "neuter - {to}"],
+    ["oblečení", "clothing, clothes", "neuter - {to}"],
+    ["modrý", "blue", ""],
+    ["černý", "black", ""],
+    ["zelený", "green", ""],
+    ["červený", "red", ""],
+    ["žlutý", "yellow", ""],
+    ["bílý", "white", ""]
+  ],
+  "summary": "<ul><li>{To je} means “This is” or “It is”.</li><li>Model sentences: {To je můj nový mobil.} {To je naše nová kniha.} {To je vaše nové auto.}</li><li>Possessives: masculine {můj}, {tvůj}, {náš}, {váš}; feminine and neuter {moje}, {tvoje}, {naše}, {vaše}.</li><li>Adjectives: {nový dům}, {nová ulice}, {nové křeslo}.</li><li>After {je} the adjective still matches: {Ten dům je nový.}</li><li>Always start with the noun and its gender.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "To je naše nová kniha.", "options": ["{To je naše nová kniha.}", "{To je vaše nové auto.}", "{To je můj nový mobil.}"], "answer": 0},
+    {"type": "choice", "q": "Translate: It is my new mobile phone.", "options": ["{To je můj nový mobil.}", "{To je moje nová mobil.}", "{To je můj nové mobil.}"], "answer": 0},
+    {"type": "choice", "q": "Translate, formally: It is your new car.", "options": ["{To je vaše nové auto.}", "{To je váš nový auto.}", "{To je vaše nová auto.}"], "answer": 0},
+    {"type": "type", "q": "Complete with “my”: <b lang=\"cs\">To je ___ starý svetr.</b>", "answer": ["můj"], "explain": "{svetr} is masculine: {To je můj starý svetr.}"},
+    {"type": "type", "q": "Complete with “blue” ({modrý}): <b lang=\"cs\">To je můj ___ kabát.</b>", "answer": ["modrý"], "explain": "{kabát} is masculine: {To je můj modrý kabát.}"},
+    {"type": "choice", "q": "Complete with informal “your”: <b lang=\"cs\">To je ___ velký batoh.</b>", "options": ["{tvůj}", "{tvoje}"], "answer": 0, "shuffle": false, "explain": "{batoh} is masculine: {To je tvůj velký batoh.}"},
+    {"type": "choice", "q": "Complete with “our”: <b lang=\"cs\">To je ___ krásný dům.</b>", "options": ["{náš}", "{naše}"], "answer": 0, "shuffle": false, "explain": "{dům} is masculine: {To je náš krásný dům.}"},
+    {"type": "choice", "q": "Complete with “black” ({černý}): <b lang=\"cs\">To je náš ___ mobil.</b>", "options": ["{černý}", "{černá}", "{černé}"], "answer": 0, "shuffle": false, "explain": "{To je náš černý mobil.}"},
+    {"type": "choice", "q": "Complete with “my”: <b lang=\"cs\">To je ___ černá káva.</b>", "options": ["{můj}", "{moje}"], "answer": 1, "shuffle": false, "explain": "{káva} is feminine: {To je moje černá káva.}"},
+    {"type": "type", "q": "Complete with “old”: <b lang=\"cs\">To je moje ___ bunda.</b>", "answer": ["stará"], "explain": "{bunda} is feminine: {To je moje stará bunda.}"},
+    {"type": "choice", "q": "Complete with “red” ({červený}): <b lang=\"cs\">To je tvoje ___ bota.</b>", "options": ["{červený}", "{červená}", "{červené}"], "answer": 1, "shuffle": false, "explain": "{bota} is feminine: {To je tvoje červená bota.}"},
+    {"type": "type", "q": "Complete with “new”: <b lang=\"cs\">To je naše ___ koupelna.</b>", "answer": ["nová"], "explain": "{koupelna} is feminine: {To je naše nová koupelna.}"},
+    {"type": "choice", "q": "Complete with formal “your”: <b lang=\"cs\">To je ___ zelená taška.</b>", "options": ["{váš}", "{vaše}"], "answer": 1, "shuffle": false, "explain": "{taška} is feminine: {To je vaše zelená taška.}"},
+    {"type": "choice", "q": "Complete with “blue” ({modrý}): <b lang=\"cs\">To je vaše ___ čepice.</b>", "options": ["{modrý}", "{modrá}", "{modré}"], "answer": 1, "shuffle": false, "explain": "{čepice} ends in -e but is feminine: {To je vaše modrá čepice.}"},
+    {"type": "choice", "q": "Complete with “my”: <b lang=\"cs\">To je ___ dlouhé jméno.</b>", "options": ["{můj}", "{moje}"], "answer": 1, "shuffle": false, "explain": "{jméno} is neuter: {To je moje dlouhé jméno.}"},
+    {"type": "choice", "q": "Complete with “red” ({červený}): <b lang=\"cs\">To je moje ___ rajče.</b>", "options": ["{červený}", "{červená}", "{červené}"], "answer": 2, "shuffle": false, "explain": "{rajče} is neuter: {To je moje červené rajče.}"},
+    {"type": "type", "q": "Complete with “expensive”: <b lang=\"cs\">To je tvoje ___ auto.</b>", "answer": ["drahé"], "explain": "{auto} is neuter: {To je tvoje drahé auto.}"},
+    {"type": "type", "q": "Complete with “new”: <b lang=\"cs\">To je vaše ___ oblečení.</b>", "answer": ["nové"], "explain": "{oblečení} ends in long -í, so it is neuter: {To je vaše nové oblečení.}"},
+    {"type": "choice", "q": "Translate: The house is new.", "options": ["{Ten dům je nový.}", "{Ten dům je nová.}", "{To dům je nové.}"], "answer": 0, "explain": "{dům} is masculine, so {ten} and {nový}."},
+    {"type": "type", "q": "Translate into Czech: It is our new book.", "answer": ["To je naše nová kniha", "Je to naše nová kniha"], "explain": "{To je naše nová kniha.}"}
+  ]
+}

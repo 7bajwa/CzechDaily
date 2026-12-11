@@ -1,0 +1,83 @@
+{
+  "title": "Clothing",
+  "topic": "Everyday vocabulary",
+  "intro": "{Dobrý den!} Today you will learn words for clothing, in Czech {oblečení}. You probably wear some of these things every day. As always, pay attention to the gender of each word. You need it as soon as you add a colour or another adjective: is it {modrý}, {modrá} or {modré}? So learn every word together with {ten}, {ta} or {to}.",
+  "goals": [
+    "Learn thirteen words for clothes and things you carry",
+    "Learn each word with its gender: {ten}, {ta} or {to}",
+    "Know the difference between {sako} and {bunda}",
+    "Combine clothes with colours: {modré tričko}, {červená bunda}, {hnědý kabát}"
+  ],
+  "sections": [
+    {
+      "h": "Neuter: to",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{oblečení}</td><td>clothing, clothes</td><td>neuter - {to oblečení}</td></tr><tr><td>{sako}</td><td>jacket (formal, part of a suit)</td><td>neuter - {to sako}</td></tr><tr><td>{tričko}</td><td>T-shirt</td><td>neuter - {to tričko}</td></tr></tbody></table><p>These follow the rules you already know: words ending in <b>-o</b> are neuter, and so are most words ending in <b>-í</b>.</p><p>{oblečení} is one word for all your clothes together, like “clothing” in English.</p><p><b>Pronunciation:</b> {tričko} sounds like “TRITCH-ko”. The letter <b>č</b> is like “ch” in “church”.</p>"
+    },
+    {
+      "h": "Masculine: ten",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{batoh}</td><td>backpack, rucksack</td><td>masculine - {ten batoh}</td></tr><tr><td>{kabát}</td><td>coat (long, for women or men)</td><td>masculine - {ten kabát}</td></tr><tr><td>{svetr}</td><td>pullover, sweater (knitted)</td><td>masculine - {ten svetr}</td></tr></tbody></table><p>All three end in a consonant, which is typical for masculine nouns.</p><p>A {batoh} is used very often in Czechia: adults take one on a trip, and children carry a school backpack every day. A {svetr} is knitted from soft, warm material.</p><p><b>Pronunciation:</b> in {svetr} the <b>r</b> works almost like a vowel, so it sounds like “SVE-tr”. In {batoh} the final <b>h</b> sounds like the “ch” in Scottish “loch”.</p>"
+    },
+    {
+      "h": "Feminine nouns ending in -a",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{bota}</td><td>shoe</td><td>feminine - {ta bota}</td></tr><tr><td>{bunda}</td><td>jacket (casual, for everyday or sport)</td><td>feminine - {ta bunda}</td></tr><tr><td>{ponožka}</td><td>sock</td><td>feminine - {ta ponožka}</td></tr><tr><td>{taška}</td><td>bag</td><td>feminine - {ta taška}</td></tr></tbody></table><p>Shoes and socks usually come in pairs, so you will hear the plural forms more often than the singular: {boty}, shoes, and {ponožky}, socks. You don't need to learn plural endings yet. Just know these two words, because you will use them every day.</p><p><b>Pronunciation:</b> {ponožka} sounds like “PO-nosh-ka”, and {taška} like “TASH-ka”. The letter <b>š</b> is like “sh” in “shoe”, and <b>ž</b> is like the “s” in “pleasure”, but before <b>k</b> it sounds like <b>š</b>.</p>"
+    },
+    {
+      "h": "Feminine nouns ending in -e",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{čepice}</td><td>hat, cap (often a warm winter hat)</td><td>feminine - {ta čepice}</td></tr><tr><td>{košile}</td><td>shirt (with a collar and buttons)</td><td>feminine - {ta košile}</td></tr><tr><td>{sukně}</td><td>skirt</td><td>feminine - {ta sukně}</td></tr></tbody></table><div class=\"tip\">These three end in <b>-e</b> or <b>-ě</b>, and they are all feminine. Remember that some other nouns ending in <b>-e</b> are neuter, like {srdce}, so learn {ta čepice}, {ta košile}, {ta sukně} as complete pairs.</div><p><b>Pronunciation:</b> {čepice} sounds like “CHE-pi-tse”, because <b>c</b> is always like “ts” in “cats”. {košile} sounds like “KO-shi-le”. In {sukně}, the <b>ě</b> after <b>n</b> softens it: “SOOK-nye”.</p>"
+    },
+    {
+      "h": "Two jackets: sako or bunda?",
+      "html": "<p>English has one word, “jacket”, but Czech has two different ones.</p><ul><li>{sako} is a formal jacket. Men wear it with a shirt and tie for official occasions, for example a wedding, a concert or an important meeting. It is often part of a suit.</li><li>{bunda} is a casual jacket for free time and everyday use. It is warm, often with a hood or a zip, and it is connected with sport and the outdoors.</li></ul><div class=\"tip\">Going to a wedding? Wear a {sako}. Going for a walk in the mountains? Take a {bunda}. Notice also the gender: {to sako}, but {ta bunda}.</div>"
+    },
+    {
+      "h": "Clothes in colour",
+      "html": "<p>Now use the colours from the last lesson. Find the gender of the clothing word, then pick the ending <b>-ý</b>, <b>-á</b> or <b>-é</b>.</p><ul><li><b>Masculine, -ý:</b> {hnědý kabát}, {zelený svetr}, {černý batoh}.</li><li><b>Feminine, -á:</b> {červená bunda}, {bílá košile}, {žlutá čepice}, {modrá sukně}, {šedá taška}.</li><li><b>Neuter, -é:</b> {modré tričko}, {černé sako}.</li></ul><p>It works the same way after {je}: {Ta košile je bílá.} {To tričko je modré.} {Ten svetr je zelený.}</p>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>What is it?</b></p><p>- {Co je to?}<br>- {To je svetr.}<br>- {A to?}<br>- {To je bunda. Ta bunda je modrá.}</p><p><b>Getting ready for a wedding</b></p><p>- {Je to sako černé?}<br>- {Ne, to sako je šedé.}<br>- {A ta košile?}<br>- {Ta košile je bílá.}</p>"
+    }
+  ],
+  "vocab": [
+    ["oblečení", "clothing, clothes", "neuter - {to}"],
+    ["sako", "jacket (formal)", "neuter - {to}"],
+    ["tričko", "T-shirt", "neuter - {to}"],
+    ["batoh", "backpack", "masculine - {ten}"],
+    ["kabát", "coat", "masculine - {ten}"],
+    ["svetr", "pullover, sweater", "masculine - {ten}"],
+    ["bota", "shoe", "feminine - {ta}; usually plural {boty}"],
+    ["bunda", "jacket (casual)", "feminine - {ta}"],
+    ["ponožka", "sock", "feminine - {ta}; usually plural {ponožky}"],
+    ["taška", "bag", "feminine - {ta}"],
+    ["čepice", "cap, hat", "feminine - {ta}"],
+    ["košile", "shirt", "feminine - {ta}"],
+    ["sukně", "skirt", "feminine - {ta}"],
+    ["boty", "shoes", "plural of {bota}"],
+    ["ponožky", "socks", "plural of {ponožka}"],
+    ["modré tričko", "a blue T-shirt", ""],
+    ["červená bunda", "a red jacket", ""],
+    ["hnědý kabát", "a brown coat", ""]
+  ],
+  "summary": "<ul><li>Neuter {to}: {oblečení}, {sako}, {tričko}.</li><li>Masculine {ten}: {batoh}, {kabát}, {svetr}.</li><li>Feminine {ta} ending in -a: {bota}, {bunda}, {ponožka}, {taška}.</li><li>Feminine {ta} ending in -e: {čepice}, {košile}, {sukně}.</li><li>Shoes and socks are usually plural: {boty}, {ponožky}.</li><li>{sako} is a formal jacket, {bunda} a casual one.</li><li>The colour follows the gender: {hnědý kabát}, {červená bunda}, {modré tričko}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "bunda", "options": ["{bunda}", "{bota}", "{batoh}"], "answer": 0},
+    {"type": "choice", "q": "What gender is {oblečení}?", "options": ["masculine - {ten}", "feminine - {ta}", "neuter - {to}"], "answer": 2, "shuffle": false, "explain": "Words ending in long -í are often neuter: {to oblečení}."},
+    {"type": "choice", "q": "What gender is {svetr}?", "options": ["masculine - {ten}", "feminine - {ta}", "neuter - {to}"], "answer": 0, "shuffle": false, "explain": "{ten svetr}"},
+    {"type": "choice", "q": "What gender is {košile}?", "options": ["masculine - {ten}", "feminine - {ta}", "neuter - {to}"], "answer": 1, "shuffle": false, "explain": "{ta košile}, like {ta čepice} and {ta sukně}."},
+    {"type": "choice", "q": "What gender is {sako}?", "options": ["masculine - {ten}", "feminine - {ta}", "neuter - {to}"], "answer": 2, "shuffle": false, "explain": "{to sako}"},
+    {"type": "choice", "q": "You are going to a wedding. What is the Czech word for the formal jacket you wear?", "options": ["{sako}", "{bunda}"], "answer": 0, "explain": "{bunda} is a casual jacket for free time and sport."},
+    {"type": "match", "q": "Match the Czech word with its meaning.", "pairs": [["tričko", "T-shirt"], ["kabát", "coat"], ["svetr", "pullover"], ["sukně", "skirt"], ["čepice", "hat, cap"], ["batoh", "backpack"]]},
+    {"type": "match", "q": "Match the Czech word with its meaning.", "pairs": [["bota", "shoe"], ["ponožka", "sock"], ["taška", "bag"], ["košile", "shirt"], ["bunda", "casual jacket"], ["sako", "formal jacket"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "košile", "options": ["{čepice}", "{košile}", "{sukně}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "ponožky", "options": ["{ponožka}", "{ponožky}", "{boty}"], "answer": 1},
+    {"type": "choice", "q": "Translate: a blue T-shirt", "options": ["{modrý tričko}", "{modrá tričko}", "{modré tričko}"], "answer": 2, "shuffle": false, "explain": "{to tričko} is neuter: <b>-é</b>."},
+    {"type": "choice", "q": "Translate: a brown coat", "options": ["{hnědý kabát}", "{hnědá kabát}", "{hnědé kabát}"], "answer": 0, "shuffle": false, "explain": "{ten kabát} is masculine: <b>-ý</b>."},
+    {"type": "choice", "q": "Translate: a white shirt", "options": ["{bílý košile}", "{bílá košile}", "{bílé košile}"], "answer": 1, "shuffle": false, "explain": "{ta košile} is feminine: <b>-á</b>."},
+    {"type": "type", "q": "Type the Czech word for “skirt”.", "answer": ["sukně"], "explain": "{ta sukně}"},
+    {"type": "type", "q": "Type the Czech word for “backpack”.", "answer": ["batoh"], "explain": "{ten batoh}"},
+    {"type": "type", "q": "Type the Czech word for “shoes” (a pair).", "answer": ["boty"], "explain": "{boty} is the plural of {bota}."},
+    {"type": "type", "q": "Translate: a red casual jacket", "answer": ["červená bunda"], "explain": "{ta bunda} is feminine."},
+    {"type": "type", "q": "Translate: a green pullover", "answer": ["zelený svetr"], "explain": "{ten svetr} is masculine."},
+    {"type": "type", "q": "Complete with “black”: <b lang=\"cs\">To sako je ___.</b>", "answer": ["černé"], "explain": "{To sako je černé.}"}
+  ]
+}

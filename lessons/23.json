@@ -1,0 +1,88 @@
+{
+  "title": "Colours in three genders",
+  "topic": "Adjectives and nouns",
+  "intro": "{Dobrý den!} In the last lessons you learned many things around us, and you learned the colours. Today we put them together: a colour plus a thing, like “a red house” or “a blue bag”. In Czech the colour changes its ending to match the gender of the noun. So the most important skill today is simple: first know the gender of the noun, then choose the correct form of the colour.",
+  "goals": [
+    "Understand why a Czech adjective changes its ending",
+    "Learn the three endings: <b>-ý</b> for masculine, <b>-á</b> for feminine, <b>-é</b> for neuter",
+    "Say colour + noun correctly: {červený dům}, {červená taška}, {červené auto}",
+    "Watch out for nouns ending in <b>-e</b>: {čepice} is feminine, {srdce} is neuter"
+  ],
+  "sections": [
+    {
+      "h": "The adjective follows the noun's gender",
+      "html": "<p>In English, “big” is always “big”: a big tree, a big bag, a big car. In Czech, the adjective has three forms, and the noun decides which one you use.</p><p>Take the word {velký}, big. How do you say “a big tree”? Is it {velký strom}, {velká strom} or {velké strom}? It depends on the gender of {strom}. You know that {strom} is masculine, {ten strom}. So the correct form is the masculine one: {velký strom}.</p><div class=\"tip\"><b>Two steps every time:</b> 1. What gender is the noun: {ten}, {ta} or {to}? 2. Give the adjective the matching ending.</div>"
+    },
+    {
+      "h": "Three endings: -ý, -á, -é",
+      "html": "<table><thead><tr><th>Gender</th><th>Ending</th><th>Example</th><th>English</th></tr></thead><tbody><tr><td>masculine - {ten}</td><td><b>-ý</b></td><td>{červený dům}</td><td>a red house</td></tr><tr><td>feminine - {ta}</td><td><b>-á</b></td><td>{červená taška}</td><td>a red bag</td></tr><tr><td>neuter - {to}</td><td><b>-é</b></td><td>{červené auto}</td><td>a red car</td></tr></tbody></table><p>Only the last letter of the colour changes. The rest of the word stays the same: {červen-ý}, {červen-á}, {červen-é}.</p><p><b>Pronunciation:</b> all three endings are long vowels, so hold them a little longer. <b>ý</b> sounds like “ee” in “see”, <b>á</b> like “a” in “father”, and <b>é</b> like “e” in “bed”, but longer. {červený} sounds roughly like “CHER-ve-nee”. The stress is always on the first syllable.</p><div class=\"tip\">An easy memory trick: feminine nouns often end in <b>-a</b>, and the feminine adjective ends in <b>-á</b>: {modrá taška}, {zelená sukně}.</div>"
+    },
+    {
+      "h": "The colours in all three forms",
+      "html": "<table><thead><tr><th>English</th><th>Masculine</th><th>Feminine</th><th>Neuter</th></tr></thead><tbody><tr><td>red</td><td>{červený}</td><td>{červená}</td><td>{červené}</td></tr><tr><td>blue</td><td>{modrý}</td><td>{modrá}</td><td>{modré}</td></tr><tr><td>green</td><td>{zelený}</td><td>{zelená}</td><td>{zelené}</td></tr><tr><td>yellow</td><td>{žlutý}</td><td>{žlutá}</td><td>{žluté}</td></tr><tr><td>black</td><td>{černý}</td><td>{černá}</td><td>{černé}</td></tr><tr><td>white</td><td>{bílý}</td><td>{bílá}</td><td>{bílé}</td></tr><tr><td>brown</td><td>{hnědý}</td><td>{hnědá}</td><td>{hnědé}</td></tr><tr><td>grey</td><td>{šedý}</td><td>{šedá}</td><td>{šedé}</td></tr><tr><td>pink</td><td>{růžový}</td><td>{růžová}</td><td>{růžové}</td></tr><tr><td>purple</td><td>{fialový}</td><td>{fialová}</td><td>{fialové}</td></tr><tr><td>orange</td><td>{oranžový}</td><td>{oranžová}</td><td>{oranžové}</td></tr><tr><td>golden</td><td>{zlatý}</td><td>{zlatá}</td><td>{zlaté}</td></tr><tr><td>silver</td><td>{stříbrný}</td><td>{stříbrná}</td><td>{stříbrné}</td></tr><tr><td>big</td><td>{velký}</td><td>{velká}</td><td>{velké}</td></tr></tbody></table><p>In a dictionary you always find the masculine form, ending in <b>-ý</b>. From it you can make the other two forms yourself.</p>"
+    },
+    {
+      "h": "Step by step: a red house",
+      "html": "<p>You want to say “a red house”. You can choose from {červený dům}, {červená dům} and {červené dům}. Which one is right?</p><p>Step one: what gender is {dům}? It ends in a consonant, and it is masculine: {ten dům}. Step two: the masculine ending is <b>-ý</b>. So the correct answer is {červený dům}. The other two are wrong.</p><p>Here are more pairs, sorted by gender:</p><ul><li><b>Masculine, -ý:</b> {velký strom}, {zelený strom}, {hnědý strom}, {černý čaj}, {modrý talíř}, {zlatý talíř}, {stříbrný nůž}, {šedý nůž}, {bílý hrnek}, {růžový hrnek}.</li><li><b>Feminine, -á:</b> {modrá taška}, {hnědá bota}, {černá ponožka}, {fialová květina}, {růžová květina}, {žlutá čepice}, {zelená sukně}, {stříbrná lžíce}.</li><li><b>Neuter, -é:</b> {červené auto}, {stříbrné auto}, {růžové tričko}, {zelené jablko}, {bílé vejce}, {červené rajče}, {zlaté srdce}, {fialové srdce}.</li></ul><div class=\"tip\"><b>Careful with nouns ending in -e.</b> Some are feminine: {ta čepice}, {ta sukně}, {ta lžíce}, so you say {žlutá čepice}. Others are neuter: {to srdce}, {to vejce}, {to rajče}, so you say {zlaté srdce}. The ending of the noun does not tell you, so learn these nouns with {ta} or {to}.</div>"
+    },
+    {
+      "h": "Colour after “is”",
+      "html": "<p>The same endings are used when the colour comes after {je}, “is”:</p><ul><li>{Ten dům je červený.} - The house is red.</li><li>{Ta taška je modrá.} - The bag is blue.</li><li>{To auto je černé.} - The car is black.</li></ul><p>Notice how {ten}, {ta} and {to} help you: {ten} goes with <b>-ý</b>, {ta} with <b>-á</b>, and {to} with <b>-é</b>.</p>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In the kitchen</b></p><p>- {Ten hrnek je bílý?}<br>- {Ne, ten hrnek je modrý.}<br>- {A ten talíř?}<br>- {Ten talíř je bílý.}</p><p><b>In the street</b></p><p>- {Je to auto černé?}<br>- {Ne, to auto je šedé.}<br>- {A ta taška?}<br>- {Ta taška je červená.}</p>"
+    }
+  ],
+  "vocab": [
+    ["červený", "red", "{červená}, {červené}"],
+    ["modrý", "blue", "{modrá}, {modré}"],
+    ["zelený", "green", "{zelená}, {zelené}"],
+    ["žlutý", "yellow", "{žlutá}, {žluté}"],
+    ["černý", "black", "{černá}, {černé}"],
+    ["bílý", "white", "{bílá}, {bílé}"],
+    ["hnědý", "brown", "{hnědá}, {hnědé}"],
+    ["šedý", "grey", "{šedá}, {šedé}"],
+    ["růžový", "pink", "{růžová}, {růžové}"],
+    ["fialový", "purple", "{fialová}, {fialové}"],
+    ["oranžový", "orange", "{oranžová}, {oranžové}"],
+    ["zlatý", "golden", "{zlatá}, {zlaté}"],
+    ["stříbrný", "silver", "{stříbrná}, {stříbrné}"],
+    ["velký", "big", "{velká}, {velké}"],
+    ["dům", "house", "masculine - {ten}"],
+    ["strom", "tree", "masculine - {ten}"],
+    ["taška", "bag", "feminine - {ta}"],
+    ["bota", "shoe", "feminine - {ta}"],
+    ["ponožka", "sock", "feminine - {ta}"],
+    ["čepice", "cap, hat", "feminine - {ta}"],
+    ["sukně", "skirt", "feminine - {ta}"],
+    ["auto", "car", "neuter - {to}"],
+    ["tričko", "T-shirt", "neuter - {to}"],
+    ["jablko", "apple", "neuter - {to}"],
+    ["vejce", "egg", "neuter - {to}"],
+    ["rajče", "tomato", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>A Czech adjective takes the gender of its noun.</li><li>Masculine {ten}: <b>-ý</b> - {červený dům}, {velký strom}.</li><li>Feminine {ta}: <b>-á</b> - {červená taška}, {žlutá čepice}.</li><li>Neuter {to}: <b>-é</b> - {červené auto}, {zlaté srdce}.</li><li>First find the gender of the noun, then choose the ending.</li><li>Nouns ending in <b>-e</b> can be feminine ({čepice}, {sukně}, {lžíce}) or neuter ({srdce}, {vejce}, {rajče}).</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "červená", "options": ["{červený}", "{červená}", "{červené}"], "answer": 1, "shuffle": false},
+    {"type": "choice", "q": "Which ending does a colour take with a <b>feminine</b> noun?", "options": ["-ý", "-á", "-é"], "answer": 1, "shuffle": false, "explain": "{modrá taška}, {červená bunda}"},
+    {"type": "choice", "q": "Translate: a red house", "options": ["{červený dům}", "{červená dům}", "{červené dům}"], "answer": 0, "shuffle": false, "explain": "{dům} is masculine, so the colour ends in <b>-ý</b>."},
+    {"type": "choice", "q": "Translate: a big tree", "options": ["{velká strom}", "{velký strom}", "{velké strom}"], "answer": 1, "shuffle": false, "explain": "{ten strom} is masculine: {velký strom}."},
+    {"type": "choice", "q": "Translate: a blue bag", "options": ["{modrý taška}", "{modrá taška}", "{modré taška}"], "answer": 1, "shuffle": false},
+    {"type": "choice", "q": "Translate: a pink T-shirt", "options": ["{růžový tričko}", "{růžová tričko}", "{růžové tričko}"], "answer": 2, "shuffle": false, "explain": "{to tričko} is neuter: <b>-é</b>."},
+    {"type": "choice", "q": "Translate: a yellow cap", "options": ["{žlutý čepice}", "{žlutá čepice}", "{žluté čepice}"], "answer": 1, "shuffle": false, "explain": "{čepice} ends in -e, but it is feminine: {ta čepice}."},
+    {"type": "choice", "q": "Translate: a purple heart", "options": ["{fialový srdce}", "{fialová srdce}", "{fialové srdce}"], "answer": 2, "shuffle": false, "explain": "{srdce} is neuter: {to srdce}."},
+    {"type": "choice", "q": "Translate: black tea", "options": ["{černý čaj}", "{černá čaj}", "{černé čaj}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "{rajče} (tomato) is neuter. Which ending does the colour take?", "options": ["-ý", "-á", "-é"], "answer": 2, "shuffle": false, "explain": "{červené rajče}, {zelené rajče}"},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "stříbrné auto", "options": ["{stříbrný nůž}", "{stříbrné auto}", "{stříbrná lžíce}"], "answer": 1},
+    {"type": "match", "q": "Match the colour with its meaning.", "pairs": [["červený", "red"], ["modrý", "blue"], ["zelený", "green"], ["žlutý", "yellow"], ["černý", "black"], ["bílý", "white"]]},
+    {"type": "match", "q": "Match the colour with its meaning.", "pairs": [["hnědý", "brown"], ["šedý", "grey"], ["růžový", "pink"], ["fialový", "purple"], ["zlatý", "golden"], ["stříbrný", "silver"]]},
+    {"type": "type", "q": "Translate: a white egg", "answer": ["bílé vejce"], "explain": "{to vejce} is neuter."},
+    {"type": "type", "q": "Translate: a green skirt", "answer": ["zelená sukně"], "explain": "{ta sukně} is feminine."},
+    {"type": "type", "q": "Translate: a brown shoe", "answer": ["hnědá bota"], "explain": "{ta bota} is feminine."},
+    {"type": "type", "q": "Translate: a grey knife", "answer": ["šedý nůž"], "explain": "{ten nůž} is masculine."},
+    {"type": "type", "q": "Translate: a golden plate", "answer": ["zlatý talíř"], "explain": "{ten talíř} is masculine."},
+    {"type": "type", "q": "Translate: a pink flower", "answer": ["růžová květina"], "explain": "{ta květina} is feminine."},
+    {"type": "type", "q": "Complete with “black”: <b lang=\"cs\">To auto je ___.</b>", "answer": ["černé"], "explain": "{To auto je černé.}"}
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Náš, naše, váš, vaše: our and your",
+  "topic": "Possessives",
+  "intro": "{Dobrý den!} In the last lesson you learned how to say “my” and “your” with {můj}, {moje}, {tvůj} and {tvoje}. Today we go on with two more words: {náš} means “our”, and {váš} means “your” when you speak formally, or when you speak to more than one person. Just like yesterday, the form you choose depends on the gender of the noun.",
+  "goals": [
+    "Say “our” with {náš} and {naše}",
+    "Say “your” formally or to several people with {váš} and {vaše}",
+    "Choose the right form for masculine, feminine and neuter nouns",
+    "Put all four possessives together: {můj}, {tvůj}, {náš}, {váš}"
+  ],
+  "sections": [
+    {
+      "h": "Quick review: my and your",
+      "html": "<p>In the last lesson you learned two pairs of words:</p><ul><li>{můj} and {moje} - my</li><li>{tvůj} and {tvoje} - your, when you speak informally to one person</li></ul><p>The first word of each pair goes with masculine nouns: {můj svetr}, {tvůj kabát}. The second goes with feminine and neuter nouns: {moje bunda}, {tvoje tričko}.</p><p>Remember also the two words for “you” from Day 2: {ty} is informal, for one friend or a child, and {vy} is formal, or for more people. {tvůj} belongs to {ty}, and today's word {váš} belongs to {vy}.</p>"
+    },
+    {
+      "h": "Our and your",
+      "html": "<p>{náš} means <b>our</b>. You use it for things that belong to you and other people: your family, your class, your company.</p><p>{váš} means <b>your</b>, but only in two situations:</p><ul><li>you speak <b>formally</b> to one adult, to show respect: a stranger, a shop assistant, a doctor, a teacher;</li><li>you speak to <b>more than one person</b>, formally or informally.</li></ul><p>So {váš} is the “your” of {vy}. When you speak informally to one friend, you still use {tvůj} and {tvoje}.</p><div class=\"tip\"><b>Pronunciation:</b> the letter <b>š</b> sounds like English “sh”. {náš} sounds like “nahsh” with a long “ah”, and {váš} like “vahsh”. In {naše} and {vaše} the “a” is short: “nah-sheh”, “vah-sheh”.</div>"
+    },
+    {
+      "h": "Masculine: náš, váš",
+      "html": "<p>With masculine nouns you use {náš} and {váš}:</p><ul><li>{náš bratr} - our brother</li><li>{náš otec} - our father</li><li>{váš bratr} - your brother</li><li>{váš otec} - your father</li></ul><p>The same works with things. All these words are masculine:</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{náš svetr}</td><td>our sweater</td></tr><tr><td>{náš kabát}</td><td>our coat</td></tr><tr><td>{váš batoh}</td><td>your backpack</td></tr><tr><td>{váš mobil}</td><td>your mobile phone</td></tr><tr><td>{náš dům}</td><td>our house</td></tr></tbody></table>"
+    },
+    {
+      "h": "Feminine and neuter: naše, vaše",
+      "html": "<p>With feminine and neuter nouns you use {naše} and {vaše}. It is the same pattern as {moje} and {tvoje}: one form for both genders.</p><ul><li>{naše sestra} - our sister</li><li>{naše auto} - our car</li><li>{vaše sestra} - your sister</li><li>{vaše auto} - your car</li></ul><table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{naše bunda}</td><td>our jacket</td><td>feminine</td></tr><tr><td>{vaše taška}</td><td>your bag</td><td>feminine</td></tr><tr><td>{naše čepice}</td><td>our cap</td><td>feminine</td></tr><tr><td>{naše škola}</td><td>our school</td><td>feminine</td></tr><tr><td>{vaše tričko}</td><td>your T-shirt</td><td>neuter</td></tr><tr><td>{naše auto}</td><td>our car</td><td>neuter</td></tr></tbody></table><div class=\"tip\">{čepice} ends in <b>-e</b>, but it is feminine, so it is {naše čepice}. When you are not sure about the gender, think of {ten}, {ta} or {to}: {ten svetr} gives {náš svetr}, while {ta čepice} and {to auto} give {naše čepice} and {naše auto}.</div>"
+    },
+    {
+      "h": "All four together",
+      "html": "<table><thead><tr><th>English</th><th>Masculine</th><th>Feminine and neuter</th></tr></thead><tbody><tr><td>my</td><td>{můj}</td><td>{moje}</td></tr><tr><td>your (informal, one person)</td><td>{tvůj}</td><td>{tvoje}</td></tr><tr><td>our</td><td>{náš}</td><td>{naše}</td></tr><tr><td>your (formal, or more people)</td><td>{váš}</td><td>{vaše}</td></tr></tbody></table><p>Notice the pattern: the masculine forms are short and have a long vowel, {můj}, {tvůj}, {náš}, {váš}. The other forms end in <b>-e</b>: {moje}, {tvoje}, {naše}, {vaše}.</p><p>A very useful question when you travel is {Je to váš kufr?} - Is it your suitcase? {kufr} is masculine, so we say {váš kufr}.</p>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>At a hotel (formal)</b></p><p>- {Dobrý den. Je to váš kufr?}<br>- {Ano, to je můj kufr.}<br>- {A je to vaše taška?}<br>- {Ano, to je moje taška. Děkuji.}</p><p><b>Two friends in front of a house (informal)</b></p><p>- {Ahoj, Petře! To je tvůj dům?}<br>- {Ne, to je náš dům. Moje sestra a já.}<br>- {A to je vaše auto?}<br>- {Ano, to je naše auto.}</p><p>In the second dialogue, Petr's friend says {vaše auto} because he means the car of Petr and his sister: two people.</p>"
+    }
+  ],
+  "vocab": [
+    ["náš", "our", "with masculine nouns: {náš otec}"],
+    ["naše", "our", "with feminine and neuter nouns: {naše sestra}, {naše auto}"],
+    ["váš", "your", "formal or plural, with masculine nouns: {váš bratr}"],
+    ["vaše", "your", "formal or plural, with feminine and neuter nouns: {vaše auto}"],
+    ["můj / moje", "my", "review"],
+    ["tvůj / tvoje", "your", "informal, one person; review"],
+    ["bratr", "brother", "masculine - {ten}"],
+    ["otec", "father", "masculine - {ten}"],
+    ["sestra", "sister", "feminine - {ta}"],
+    ["svetr", "pullover, sweater", "masculine - {ten}"],
+    ["kabát", "coat", "masculine - {ten}"],
+    ["batoh", "backpack", "masculine - {ten}"],
+    ["mobil", "mobile phone", "masculine - {ten}"],
+    ["kufr", "suitcase", "masculine - {ten}"],
+    ["dům", "house", "masculine - {ten}"],
+    ["bunda", "jacket (casual)", "feminine - {ta}"],
+    ["taška", "bag", "feminine - {ta}"],
+    ["čepice", "cap, hat", "feminine - {ta}"],
+    ["škola", "school", "feminine - {ta}"],
+    ["tričko", "T-shirt", "neuter - {to}"],
+    ["auto", "car", "neuter - {to}"],
+    ["Je to váš kufr?", "Is it your suitcase?", "formal"]
+  ],
+  "summary": "<ul><li>{náš} and {naše} mean “our”.</li><li>{váš} and {vaše} mean “your” when you speak formally, or to more than one person.</li><li>Masculine nouns: {náš}, {váš} - {náš otec}, {váš kabát}.</li><li>Feminine and neuter nouns: {naše}, {vaše} - {naše sestra}, {vaše auto}.</li><li>The full set: {můj} / {moje}, {tvůj} / {tvoje}, {náš} / {naše}, {váš} / {vaše}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "náš otec", "options": ["{náš otec}", "{váš otec}", "{naše sestra}"], "answer": 0},
+    {"type": "choice", "q": "What does {náš} mean?", "options": ["our", "your", "my"], "answer": 0},
+    {"type": "choice", "q": "You talk to two friends at the same time. Which pair means “your”?", "options": ["{tvůj} / {tvoje}", "{váš} / {vaše}"], "answer": 1, "shuffle": false, "explain": "With more than one person you always use {váš} and {vaše}."},
+    {"type": "choice", "q": "Translate: our brother", "options": ["{náš bratr}", "{naše bratr}"], "answer": 0, "shuffle": false, "explain": "{bratr} is masculine: {ten bratr}."},
+    {"type": "choice", "q": "Translate: our sister", "options": ["{náš sestra}", "{naše sestra}"], "answer": 1, "shuffle": false, "explain": "{sestra} is feminine: {ta sestra}."},
+    {"type": "choice", "q": "Translate: your car (formal)", "options": ["{váš auto}", "{vaše auto}"], "answer": 1, "shuffle": false, "explain": "{auto} is neuter, and neuter nouns take {vaše}."},
+    {"type": "choice", "q": "You speak formally to a woman you don't know. How do you say “your bag”?", "options": ["{tvoje taška}", "{vaše taška}", "{váš taška}"], "answer": 1, "explain": "Formal “your” is {váš} / {vaše}; {taška} is feminine, so {vaše taška}."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "vaše bunda", "options": ["{vaše bunda}", "{naše bunda}", "{vaše taška}"], "answer": 0},
+    {"type": "match", "q": "Match the Czech with the English.", "pairs": [["náš otec", "our father"], ["vaše sestra", "your sister"], ["naše auto", "our car"], ["váš mobil", "your mobile phone"], ["naše čepice", "our cap"]]},
+    {"type": "type", "q": "Complete with “our”: <b lang=\"cs\">To je ___ kabát.</b>", "answer": ["náš"], "explain": "{kabát} is masculine: {To je náš kabát.}"},
+    {"type": "type", "q": "Complete with “our”: <b lang=\"cs\">To je ___ taška.</b>", "answer": ["naše"], "explain": "{taška} is feminine: {To je naše taška.}"},
+    {"type": "type", "q": "Complete with formal “your”: <b lang=\"cs\">To je ___ batoh.</b>", "answer": ["váš"], "explain": "{batoh} is masculine: {To je váš batoh.}"},
+    {"type": "type", "q": "Complete with formal “your”: <b lang=\"cs\">To je ___ tričko.</b>", "answer": ["vaše"], "explain": "{tričko} is neuter: {To je vaše tričko.}"},
+    {"type": "choice", "q": "Translate, formally: Is it your suitcase?", "options": ["{Je to váš kufr?}", "{Je to tvůj kufr?}", "{Je to vaše kufr?}"], "answer": 0, "explain": "{kufr} is masculine, and formal “your” is {váš}."},
+    {"type": "choice", "q": "Which pair means “my”?", "options": ["{můj} / {moje}", "{tvůj} / {tvoje}", "{náš} / {naše}", "{váš} / {vaše}"], "answer": 0, "shuffle": false},
+    {"type": "type", "q": "Translate into Czech: our house", "answer": ["náš dům"], "explain": "{dům} is masculine: {náš dům}."},
+    {"type": "type", "q": "Translate into Czech: our school", "answer": ["naše škola"], "explain": "{škola} is feminine: {naše škola}."},
+    {"type": "type", "q": "Translate into Czech, formally: your sweater", "answer": ["váš svetr"], "explain": "{svetr} is masculine: {váš svetr}."},
+    {"type": "type", "q": "Translate into Czech: That is our car.", "answer": ["To je naše auto", "Je to naše auto"], "explain": "{To je naše auto.}"}
+  ]
+}

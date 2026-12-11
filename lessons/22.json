@@ -1,0 +1,83 @@
+{
+  "title": "Colours: barvy",
+  "topic": "Describing things",
+  "intro": "{Dobré ráno!} Today's lesson is easy and colourful. You will learn the names of the common colours in Czech, from {bílý} (white) to {černý} (black), and also gold and silver. Colours are describing words, adjectives, so in Czech they change their ending to match the gender of the noun. Today you learn the basic form, the one you find in a dictionary. The other two forms get only a short preview here; the next lesson explains them properly.",
+  "goals": [
+    "Thirteen colours: {bílý}, {žlutý}, {oranžový}, {růžový}, {červený}, {fialový}, {modrý}, {zelený}, {hnědý}, {šedý}, {černý}, {zlatý}, {stříbrný}",
+    "The word for colour: {barva}",
+    "Short sentences with masculine nouns: {Dům je bílý.}, {Strom je zelený.}",
+    "A first look at the three endings: {bílý papír}, {bílá kniha}, {bílé auto}"
+  ],
+  "sections": [
+    {
+      "h": "The colours",
+      "html": "<p>The Czech word for colour is {barva}. Colours are written with a small letter. Here are thirteen of them, in their dictionary form:</p><table><thead><tr><th>Czech</th><th>English</th><th>Sounds like</th></tr></thead><tbody><tr><td>{bílý}</td><td>white</td><td>“BEE-lee”</td></tr><tr><td>{žlutý}</td><td>yellow</td><td>“ZHLOO-tee”</td></tr><tr><td>{oranžový}</td><td>orange</td><td>“O-ran-zho-vee”</td></tr><tr><td>{růžový}</td><td>pink</td><td>“ROO-zho-vee”</td></tr><tr><td>{červený}</td><td>red</td><td>“CHER-ve-nee”</td></tr><tr><td>{fialový}</td><td>purple, violet</td><td>“FI-a-lo-vee”</td></tr><tr><td>{modrý}</td><td>blue</td><td>“MOD-ree”</td></tr><tr><td>{zelený}</td><td>green</td><td>“ZE-le-nee”</td></tr><tr><td>{hnědý}</td><td>brown</td><td>“HNYE-dee”</td></tr><tr><td>{šedý}</td><td>grey</td><td>“SHE-dee”</td></tr><tr><td>{černý}</td><td>black</td><td>“CHER-nee”</td></tr><tr><td>{zlatý}</td><td>gold, golden</td><td>“ZLA-tee”</td></tr><tr><td>{stříbrný}</td><td>silver</td><td>“STRZHEE-br-nee”</td></tr></tbody></table>"
+    },
+    {
+      "h": "Pronunciation tips",
+      "html": "<ul><li>Every colour in the list ends in <b>-ý</b>, a long “ee”. Make it clearly long.</li><li>As always in Czech, the stress is on the first syllable: say {červený} as “CHER-ve-nee”, never “cher-VE-nee”.</li><li>In {hnědý} you pronounce the h, and the ě makes the n soft: “hnye”.</li><li>{žlutý} and {růžový} have ž, like the “s” in “measure”. {šedý} has š, like “sh”. {červený} and {černý} start with č, like “ch”.</li><li>{stříbrný} is a real tongue-twister: ř, and then an r that works as a vowel in “br”.</li></ul><div class=\"tip\">Don't mix up {žlutý} (yellow) and {zlatý} (golden). They look alike, but žlutý has ž and u, zlatý has z and a.</div>"
+    },
+    {
+      "h": "Where the names come from",
+      "html": "<p>Several colours are made from nouns, often with the ending <b>-ový</b>:</p><ul><li>{růže} - a rose, so {růžový} - pink, “rose-coloured”.</li><li>{fialka} - a violet (the flower), so {fialový} - violet, purple.</li><li>{zlato} - gold, so {zlatý} - golden.</li><li>{stříbro} - silver, so {stříbrný} - silver.</li></ul><p>{oranžový} sounds a lot like the English “orange”, so it is easy to remember.</p>"
+    },
+    {
+      "h": "Colours in short sentences",
+      "html": "<p>With a <b>masculine</b> noun, you can use the dictionary form exactly as you learned it. Take the masculine words from Day 21 and the verb {být} from Day 19:</p><ul><li>{Dům je bílý.} - The house is white.</li><li>{Strom je zelený.} - The tree is green.</li><li>{Hrnek je modrý.} - The mug is blue.</li><li>{Talíř je bílý.} - The plate is white.</li><li>{Nůž je stříbrný.} - The knife is silver.</li><li>{Dům není bílý, je šedý.} - The house is not white, it is grey.</li><li>{Je hrnek modrý?} - Is the mug blue? {Ano, je.}</li></ul><p>You can also put the colour before the noun, as in English: {černý čaj} - black tea, {zelený čaj} - green tea.</p>"
+    },
+    {
+      "h": "Preview: three endings",
+      "html": "<p>Every colour has three forms, just like {velký}, {velká}, {velké} in Day 12. The ending matches the gender of the noun:</p><ul><li><b>-ý</b> with masculine nouns: {bílý papír} - white paper</li><li><b>-á</b> with feminine nouns: {bílá kniha} - a white book</li><li><b>-é</b> with neuter nouns: {bílé auto} - a white car</li></ul><p>All the colours in today's list work the same way: {červený}, {červená}, {červené}; {modrý}, {modrá}, {modré}; {zlatý}, {zlatá}, {zlaté}.</p><div class=\"tip\">For today, just learn the dictionary form with <b>-ý</b> and recognise the other two endings when you hear them. You will practise them in the next lesson.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In the kitchen</b></p><p>- {Je ten hrnek modrý?} (Is the mug blue?)<br>- {Ne, není modrý. Je zelený.} (No, it isn't blue. It's green.)<br>- {A talíř?} (And the plate?)<br>- {Talíř je bílý.} (The plate is white.)</p><p><b>In the park in autumn</b></p><p>- {Ten strom je žlutý!} (That tree is yellow!)<br>- {Ano. A ten strom je červený.} (Yes. And that tree is red.)<br>- {To je krásné.} (That's beautiful.)</p>"
+    }
+  ],
+  "vocab": [
+    ["barva", "colour", "{ta barva}"],
+    ["bílý", "white", ""],
+    ["žlutý", "yellow", "not {zlatý}"],
+    ["oranžový", "orange", ""],
+    ["růžový", "pink", "from {růže}, rose"],
+    ["červený", "red", ""],
+    ["fialový", "purple, violet", "from {fialka}, violet"],
+    ["modrý", "blue", ""],
+    ["zelený", "green", ""],
+    ["hnědý", "brown", ""],
+    ["šedý", "grey", ""],
+    ["černý", "black", ""],
+    ["zlatý", "gold, golden", "from {zlato}, gold"],
+    ["stříbrný", "silver", "from {stříbro}, silver"],
+    ["bílý papír", "white paper", "masculine: -ý"],
+    ["bílá kniha", "a white book", "feminine: -á"],
+    ["bílé auto", "a white car", "neuter: -é"],
+    ["černý čaj", "black tea", ""],
+    ["zelený čaj", "green tea", ""],
+    ["To je krásné.", "That's beautiful.", ""]
+  ],
+  "summary": "<ul><li>Colours: {bílý}, {žlutý}, {oranžový}, {růžový}, {červený}, {fialový}, {modrý}, {zelený}, {hnědý}, {šedý}, {černý}, {zlatý}, {stříbrný}.</li><li>The word for colour is {barva}.</li><li>The dictionary form ends in -ý and goes with masculine nouns: {Dům je bílý.}</li><li>Preview: -ý, -á, -é for masculine, feminine and neuter: {bílý papír}, {bílá kniha}, {bílé auto}.</li><li>Don't mix up {žlutý} (yellow) and {zlatý} (golden).</li></ul>",
+  "exercises": [
+    {"type": "match", "q": "Match the colours.", "pairs": [["bílý", "white"], ["černý", "black"], ["červený", "red"], ["modrý", "blue"], ["zelený", "green"], ["žlutý", "yellow"]]},
+    {"type": "match", "q": "Match the colours.", "pairs": [["hnědý", "brown"], ["šedý", "grey"], ["růžový", "pink"], ["fialový", "purple"], ["oranžový", "orange"], ["zlatý", "gold"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "modrý", "options": ["{modrý}", "{zelený}", "{hnědý}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "šedý", "options": ["{žlutý}", "{šedý}", "{černý}"], "answer": 1},
+    {"type": "choice", "q": "What colour is {fialový}?", "options": ["pink", "purple", "brown"], "answer": 1},
+    {"type": "choice", "q": "What colour is {stříbrný}?", "options": ["gold", "grey", "silver"], "answer": 2},
+    {"type": "choice", "q": "What colour is {hnědý}?", "options": ["brown", "black", "orange"], "answer": 0},
+    {"type": "choice", "q": "Translate: yellow", "options": ["{zlatý}", "{zelený}", "{žlutý}"], "answer": 2, "explain": "{žlutý} is yellow. {zlatý} is golden."},
+    {"type": "choice", "q": "Translate: green", "options": ["{šedý}", "{zelený}", "{žlutý}"], "answer": 1},
+    {"type": "type", "q": "Type the Czech word for “white”.", "answer": ["bílý"]},
+    {"type": "type", "q": "Type the Czech word for “black”.", "answer": ["černý"]},
+    {"type": "type", "q": "Type the Czech word for “red”.", "answer": ["červený"]},
+    {"type": "type", "q": "Type the Czech word for “blue”.", "answer": ["modrý"]},
+    {"type": "type", "q": "Type the Czech word for “pink”.", "answer": ["růžový"]},
+    {"type": "type", "q": "Type the Czech word for “silver”.", "answer": ["stříbrný"]},
+    {"type": "type", "q": "Type the Czech word for “colour”.", "answer": ["barva"]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Talíř není bílý.", "options": ["{Talíř je bílý.}", "{Talíř není bílý.}", "{Talíř je modrý.}"], "answer": 1},
+    {"type": "type", "q": "Translate: The house is white.", "answer": ["Dům je bílý.", "Ten dům je bílý."]},
+    {"type": "type", "q": "Translate: The tree is not green.", "answer": ["Strom není zelený.", "Ten strom není zelený."]},
+    {"type": "choice", "q": "Preview: {kniha} is feminine. Translate: a white book", "options": ["{bílá kniha}", "{bílý kniha}", "{bílé kniha}"], "answer": 0, "explain": "Feminine nouns take -á: {bílá kniha}."},
+    {"type": "choice", "q": "Preview: {auto} is neuter. Translate: a white car", "options": ["{bílý auto}", "{bílá auto}", "{bílé auto}"], "answer": 2, "explain": "Neuter nouns take -é: {bílé auto}."}
+  ]
+}

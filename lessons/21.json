@@ -1,0 +1,89 @@
+{
+  "title": "Things around us: nouns and their gender",
+  "topic": "Everyday vocabulary",
+  "intro": "{Dobrý den!} Today is an easy day with no new grammar. You will learn twenty names of things that we use every day and see all around us: a house, a tree, a cup of tea, clothes and food. Maybe you already know some of them, a few appeared in Day 16. As always, learn each word together with its gender, because the gender decides which little word goes with it: {on}, {ona} or {ono}, and {ten}, {ta} or {to}.",
+  "goals": [
+    "Twenty everyday nouns: house, tree, honey, skirt, bag, egg, tomato, apple and more",
+    "The gender of each word: masculine {ten}, feminine {ta}, neuter {to}",
+    "How to deal with words ending in -e, which can be feminine or neuter",
+    "Using the new words in short sentences: {To je dům.}, {To není rajče.}"
+  ],
+  "sections": [
+    {
+      "h": "Quick review: three genders",
+      "html": "<table><thead><tr><th>Gender</th><th>Pronouns</th><th>Typical endings</th></tr></thead><tbody><tr><td>masculine</td><td>{on}, {ten}</td><td>a consonant: {dům}, {strom}, {hrnek}</td></tr><tr><td>feminine</td><td>{ona}, {ta}</td><td>-a, sometimes -e: {taška}, {sukně}</td></tr><tr><td>neuter</td><td>{ono}, {to}</td><td>-o, sometimes -e: {auto}, {vejce}</td></tr></tbody></table><div class=\"tip\"><b>A learning trick:</b> colour-code your notes. Write masculine words in blue, feminine words in red and neuter words in green. Your memory will connect the word with its colour, and so with its gender.</div>"
+    },
+    {
+      "h": "Masculine words: ten",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>With ten</th></tr></thead><tbody><tr><td>{dům}</td><td>house</td><td>{ten dům}</td></tr><tr><td>{hrnek}</td><td>mug</td><td>{ten hrnek}</td></tr><tr><td>{strom}</td><td>tree</td><td>{ten strom}</td></tr><tr><td>{med}</td><td>honey</td><td>{ten med}</td></tr><tr><td>{čaj}</td><td>tea</td><td>{ten čaj}</td></tr><tr><td>{talíř}</td><td>plate</td><td>{ten talíř}</td></tr><tr><td>{nůž}</td><td>knife</td><td>{ten nůž}</td></tr></tbody></table><ul><li>{dům}: the letter <b>ů</b> is a long “oo”, so it sounds like “doom”.</li><li>{med}: at the end of a word, d sounds like t, so you hear “met”.</li><li>{čaj}: sounds just like “chai”.</li><li>{nůž}: sounds like “noosh”. At the end of a word, ž sounds like “sh”.</li><li>{talíř}: ends with the famous Czech sound ř, a rolled r and “zh” at the same time.</li></ul>"
+    },
+    {
+      "h": "Feminine words: ta",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>With ta</th></tr></thead><tbody><tr><td>{sukně}</td><td>skirt</td><td>{ta sukně}</td></tr><tr><td>{taška}</td><td>bag</td><td>{ta taška}</td></tr><tr><td>{čepice}</td><td>cap, warm hat</td><td>{ta čepice}</td></tr><tr><td>{ponožka}</td><td>sock</td><td>{ta ponožka}</td></tr><tr><td>{bota}</td><td>shoe, boot</td><td>{ta bota}</td></tr><tr><td>{květina}</td><td>flower</td><td>{ta květina}</td></tr></tbody></table><ul><li>{sukně}: sounds like “sook-nye”. The ě makes the n soft.</li><li>{čepice}: sounds like “che-pi-tse”. The Czech c is always “ts”, as in “cats”.</li><li>{taška} and {ponožka}: š is “sh”, ž is like the “s” in “measure”.</li></ul><div class=\"tip\">Many feminine words end in <b>-ka</b>: {taška}, {ponožka}, and from Day 16 {vidlička} and {lžička}.</div>"
+    },
+    {
+      "h": "Neuter words: to",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>With to</th></tr></thead><tbody><tr><td>{vejce}</td><td>egg</td><td>{to vejce}</td></tr><tr><td>{rajče}</td><td>tomato</td><td>{to rajče}</td></tr><tr><td>{tričko}</td><td>T-shirt</td><td>{to tričko}</td></tr><tr><td>{jablko}</td><td>apple</td><td>{to jablko}</td></tr><tr><td>{auto}</td><td>car</td><td>{to auto}</td></tr><tr><td>{srdce}</td><td>heart</td><td>{to srdce}</td></tr><tr><td>{moře}</td><td>sea</td><td>{to moře}</td></tr></tbody></table><ul><li>{vejce}: sounds like “vey-tse”.</li><li>{rajče}: sounds like “rai-che”.</li><li>{srdce}: the first syllable has no vowel at all. The r works as the vowel: “srd-tse”.</li><li>{moře}: “mo-rzhe”, with the Czech ř.</li></ul><div class=\"tip\">Words ending in <b>-ko</b> are neuter, like all words in -o: {tričko}, {jablko}, and {kolo} from Day 16.</div>"
+    },
+    {
+      "h": "Careful with -e",
+      "html": "<p>The ending <b>-e</b> (or <b>-ě</b>) does not tell you the gender. Look at today's words:</p><ul><li>Feminine: {sukně}, {čepice}.</li><li>Neuter: {vejce}, {rajče}, {srdce}, {moře}.</li></ul><p>You met the same problem in Day 16 with {lžíce}, which is feminine. The only safe way is to learn these words together with {ten}, {ta} or {to}: {ta sukně}, {to vejce}.</p>"
+    },
+    {
+      "h": "Using the words",
+      "html": "<p>With the verb {být} from Day 19 you can already talk about things:</p><ul><li>{Co je to?} - What is it?</li><li>{To je dům.} - This is a house.</li><li>{To je strom.} - This is a tree.</li><li>{Je to rajče?} - Is it a tomato?</li><li>{To není rajče, to je jablko.} - It is not a tomato, it is an apple.</li></ul><p>When you point at a particular thing, use {ten}, {ta} or {to}, like “this” or “the”:</p><ul><li>{Ten hrnek je tady.} - The mug is here.</li><li>{Ta taška je tady.} - The bag is here.</li><li>{To auto je tady.} - The car is here.</li></ul>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>At the market</b></p><p>- {Co je to?} (What is this?)<br>- {To je rajče.} (It's a tomato.)<br>- {A to? Je to jablko?} (And this? Is it an apple?)<br>- {Ano, to je jablko.} (Yes, it's an apple.)</p><p><b>Getting ready to go out</b></p><p>- {Kde je taška?} (Where is the bag?)<br>- {Ta taška je tady.} (The bag is here.)<br>- {A kde je čepice?} (And where is the hat?)<br>- {Čepice tady není.} (The hat isn't here.)</p>"
+    }
+  ],
+  "vocab": [
+    ["dům", "house", "masculine - {ten}"],
+    ["hrnek", "mug", "masculine - {ten}"],
+    ["strom", "tree", "masculine - {ten}"],
+    ["med", "honey", "masculine - {ten}"],
+    ["čaj", "tea", "masculine - {ten}"],
+    ["talíř", "plate", "masculine - {ten}"],
+    ["nůž", "knife", "masculine - {ten}"],
+    ["sukně", "skirt", "feminine - {ta}"],
+    ["taška", "bag", "feminine - {ta}"],
+    ["čepice", "cap, warm hat", "feminine - {ta}"],
+    ["ponožka", "sock", "feminine - {ta}"],
+    ["bota", "shoe, boot", "feminine - {ta}"],
+    ["květina", "flower", "feminine - {ta}"],
+    ["vejce", "egg", "neuter - {to}"],
+    ["rajče", "tomato", "neuter - {to}"],
+    ["tričko", "T-shirt", "neuter - {to}"],
+    ["jablko", "apple", "neuter - {to}"],
+    ["auto", "car", "neuter - {to}"],
+    ["srdce", "heart", "neuter - {to}"],
+    ["moře", "sea", "neuter - {to}"],
+    ["Co je to?", "What is it?", ""],
+    ["Kde je…?", "Where is…?", ""]
+  ],
+  "summary": "<ul><li>Masculine, {ten}: {dům}, {hrnek}, {strom}, {med}, {čaj}, {talíř}, {nůž}.</li><li>Feminine, {ta}: {sukně}, {taška}, {čepice}, {ponožka}, {bota}, {květina}.</li><li>Neuter, {to}: {vejce}, {rajče}, {tričko}, {jablko}, {auto}, {srdce}, {moře}.</li><li>Words in -e can be feminine ({sukně}) or neuter ({vejce}), so learn them with {ten}, {ta} or {to}.</li><li>Useful sentences: {Co je to?} {To je dům.} {To není rajče.}</li></ul>",
+  "exercises": [
+    {"type": "match", "q": "Match the words.", "pairs": [["dům", "house"], ["strom", "tree"], ["med", "honey"], ["taška", "bag"], ["vejce", "egg"], ["auto", "car"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "čepice", "options": ["{čepice}", "{tričko}", "{sukně}"], "answer": 0},
+    {"type": "choice", "q": "What gender is {strom}?", "options": ["masculine - {on}, {ten}", "feminine - {ona}, {ta}", "neuter - {ono}, {to}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "What gender is {sukně}?", "options": ["masculine - {on}, {ten}", "feminine - {ona}, {ta}", "neuter - {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "It ends in -ě, but it is feminine: {ta sukně}."},
+    {"type": "choice", "q": "What gender is {rajče}?", "options": ["masculine - {on}, {ten}", "feminine - {ona}, {ta}", "neuter - {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "{to rajče}"},
+    {"type": "choice", "q": "What gender is {med}?", "options": ["masculine - {on}, {ten}", "feminine - {ona}, {ta}", "neuter - {ono}, {to}"], "answer": 0, "shuffle": false, "explain": "{ten med}"},
+    {"type": "choice", "q": "What gender is {vejce}?", "options": ["masculine - {on}, {ten}", "feminine - {ona}, {ta}", "neuter - {ono}, {to}"], "answer": 2, "shuffle": false, "explain": "{to vejce}"},
+    {"type": "choice", "q": "What gender is {bota}?", "options": ["masculine - {on}, {ten}", "feminine - {ona}, {ta}", "neuter - {ono}, {to}"], "answer": 1, "shuffle": false, "explain": "{ta bota}"},
+    {"type": "choice", "q": "Which of these is feminine: mug, sock or T-shirt?", "options": ["{hrnek}", "{ponožka}", "{tričko}"], "answer": 1, "explain": "{ta ponožka}. {hrnek} is masculine and {tričko} is neuter."},
+    {"type": "choice", "q": "Complete with {ten}, {ta} or {to}: <b lang=\"cs\">___ auto</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 2, "shuffle": false},
+    {"type": "choice", "q": "Complete with {ten}, {ta} or {to}: <b lang=\"cs\">___ nůž</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "Complete with {ten}, {ta} or {to}: <b lang=\"cs\">___ květina</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 1, "shuffle": false},
+    {"type": "match", "q": "Match the words.", "pairs": [["rajče", "tomato"], ["jablko", "apple"], ["tričko", "T-shirt"], ["ponožka", "sock"], ["bota", "shoe"], ["srdce", "heart"]]},
+    {"type": "type", "q": "Type the Czech word for “house”.", "answer": ["dům"], "explain": "{ten dům}"},
+    {"type": "type", "q": "Type the Czech word for “tree”.", "answer": ["strom"], "explain": "{ten strom}"},
+    {"type": "type", "q": "Type the Czech word for “honey”.", "answer": ["med"], "explain": "{ten med}"},
+    {"type": "type", "q": "Type the Czech word for “skirt”.", "answer": ["sukně"], "explain": "{ta sukně}"},
+    {"type": "type", "q": "Type the Czech word for “egg”.", "answer": ["vejce"], "explain": "{to vejce}"},
+    {"type": "type", "q": "Type the Czech word for “tomato”.", "answer": ["rajče"], "explain": "{to rajče}"},
+    {"type": "type", "q": "Translate: This is a bag.", "answer": ["To je taška."]},
+    {"type": "type", "q": "Translate: It isn't a tomato, it's an apple.", "answer": ["To není rajče, to je jablko.", "To není rajče. To je jablko."]}
+  ]
+}

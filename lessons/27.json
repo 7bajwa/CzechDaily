@@ -1,0 +1,87 @@
+{
+  "title": "Adjectives: size, quality, price and age",
+  "topic": "Describing things",
+  "intro": "{Dobrý den!} Today you will learn a group of very common Czech adjectives: words like big, small, good, bad, beautiful, ugly, cheap and expensive. You probably know some of them already, so this lesson should not be difficult. As with colours, every adjective has three forms, and you choose the form by the gender of the noun.",
+  "goals": [
+    "Learn sixteen common adjectives and their opposites",
+    "Use the three forms of an adjective: {dobrý}, {dobrá}, {dobré}",
+    "Several ways to say “beautiful”: {hezký}, {pěkný}, {krásný}, {nádherný}",
+    "Put adjectives with nouns: {malý hrnek}, {krátká sukně}, {velké kino}"
+  ],
+  "sections": [
+    {
+      "h": "Three forms of one adjective",
+      "html": "<p>Czech adjectives change their ending to match the gender of the noun. You already know this from colours: {červený}, {červená}, {červené}. All the adjectives in this lesson work the same way:</p><table><thead><tr><th>Gender</th><th>Ending</th><th>Example</th></tr></thead><tbody><tr><td>masculine</td><td><b>-ý</b></td><td>{dobrý}</td></tr><tr><td>feminine</td><td><b>-á</b></td><td>{dobrá}</td></tr><tr><td>neuter</td><td><b>-é</b></td><td>{dobré}</td></tr></tbody></table><p>You know this from greetings: {dobrý den} and {dobrý večer}, because {den} and {večer} are masculine, but {dobré ráno}, because {ráno} is neuter.</p><div class=\"tip\"><b>Pronunciation:</b> all three endings are long vowels. <b>-ý</b> sounds like “ee” in “see”, <b>-á</b> like “ah” in “father”, and <b>-é</b> like “eh” held a little longer. Hold them clearly: {dobrý}, {dobrá}, {dobré}.</div>"
+    },
+    {
+      "h": "Quality: good and bad",
+      "html": "<ul><li>{dobrý} - good: {dobrý oběd}, a good lunch</li><li>{špatný} - bad: {špatná kniha}, a bad book</li></ul><p>In {špatný} the letters <b>šp</b> sound like “shp”, and the <b>a</b> is short: “shpat-nee”.</p>"
+    },
+    {
+      "h": "Beautiful and ugly",
+      "html": "<p>Czech has several words for “beautiful”, from mild to strong:</p><ul><li>{hezký} - nice, pretty</li><li>{pěkný} - nice, pretty; it means almost the same as {hezký}</li><li>{krásný} - beautiful</li><li>{nádherný} - gorgeous, wonderful, super beautiful</li></ul><p>If something is not beautiful, it is ugly:</p><ul><li>{ošklivý} - ugly; this is the normal, neutral word</li><li>{hnusný} - ugly, nasty, disgusting</li></ul><div class=\"tip\">{hnusný} is used very often, but mainly in spoken, informal Czech, so you may not find it in your textbook. It is stronger than {ošklivý}, and it can also describe bad food or bad weather.</div><p>In {pěkný} the letters <b>ě</b> after <b>p</b> sound like “ye”: “pyek-nee”.</p>"
+    },
+    {
+      "h": "Age, price, size and length",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Opposite</th></tr></thead><tbody><tr><td>{starý}</td><td>old</td><td>{nový} - new</td></tr><tr><td>{drahý}</td><td>expensive</td><td>{levný} - cheap</td></tr><tr><td>{velký}</td><td>big</td><td>{malý} - small</td></tr><tr><td>{dlouhý}</td><td>long</td><td>{krátký} - short</td></tr></tbody></table><p>In {dlouhý} the letters <b>ou</b> sound like “oh” in “go”, so the word sounds like “dloh-hee”. In {krátký} the first <b>á</b> is long: “kraht-kee”.</p><div class=\"tip\">{starý} is used for things and for people. For people, the opposite of {starý} is not {nový} but {mladý}, young.</div>"
+    },
+    {
+      "h": "Adjectives with nouns",
+      "html": "<p>Look at the gender of the noun, then choose the ending. The adjective usually comes before the noun, as in English.</p><table><thead><tr><th>Masculine -ý</th><th>Feminine -á</th><th>Neuter -é</th></tr></thead><tbody><tr><td>{malý hrnek}</td><td>{velká místnost}</td><td>{malé okno}</td></tr><tr><td>{hezký svetr}</td><td>{krátká sukně}</td><td>{dobré jablko}</td></tr><tr><td>{velký batoh}</td><td>{drahá bunda}</td><td>{nové nádraží}</td></tr><tr><td>{nový kabát}</td><td>{nová koupelna}</td><td>{staré náměstí}</td></tr><tr><td>{dobrý oběd}</td><td>{stará pošta}</td><td>{velké kino}</td></tr><tr><td>{dlouhý vlak}</td><td>{hezká kavárna}</td><td>{dlouhé jméno}</td></tr><tr><td>{drahý dárek}</td><td>{dlouhá řeka}</td><td>{levné tričko}</td></tr></tbody></table><div class=\"tip\">Watch out for nouns that break the simple rules. {místnost} (room) ends in -ost, so it is feminine: {velká místnost}. {sukně} (skirt) ends in -e and is feminine: {krátká sukně}. {nádraží} and {náměstí} end in long -í and are neuter: {nové nádraží}, {staré náměstí}.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In a clothes shop</b></p><p>- {Ta bunda je hezká.}<br>- {Ano, je krásná. Ale je drahá.}<br>- {A to tričko?}<br>- {To tričko je levné.}</p><p><b>Two friends</b></p><p>- {To je tvůj nový batoh?}<br>- {Ne, to je starý batoh.}<br>- {Je velký!}<br>- {Ano, velký a ošklivý.}</p>"
+    }
+  ],
+  "vocab": [
+    ["dobrý", "good", "{dobrý}, {dobrá}, {dobré}"],
+    ["špatný", "bad", ""],
+    ["hezký", "nice, pretty", ""],
+    ["pěkný", "nice, pretty", "almost the same as {hezký}"],
+    ["krásný", "beautiful", ""],
+    ["nádherný", "gorgeous, wonderful", "stronger than {krásný}"],
+    ["ošklivý", "ugly", "neutral"],
+    ["hnusný", "ugly, nasty, disgusting", "spoken, informal"],
+    ["starý", "old", ""],
+    ["nový", "new", ""],
+    ["drahý", "expensive", ""],
+    ["levný", "cheap", ""],
+    ["velký", "big", ""],
+    ["malý", "small", ""],
+    ["dlouhý", "long", ""],
+    ["krátký", "short", ""],
+    ["mladý", "young", "for people"],
+    ["oběd", "lunch", "masculine - {ten}"],
+    ["dárek", "gift, present", "masculine - {ten}"],
+    ["vlak", "train", "masculine - {ten}"],
+    ["místnost", "room", "feminine - {ta}"],
+    ["sukně", "skirt", "feminine - {ta}"],
+    ["kavárna", "café", "feminine - {ta}"],
+    ["okno", "window", "neuter - {to}"],
+    ["jméno", "name", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>Adjectives have three forms: <b>-ý</b> masculine, <b>-á</b> feminine, <b>-é</b> neuter - {dobrý den}, {dobrá káva}, {dobré ráno}.</li><li>Quality: {dobrý} - {špatný}.</li><li>Beautiful: {hezký}, {pěkný}, {krásný}, {nádherný}; ugly: {ošklivý}, {hnusný}.</li><li>Age: {starý} - {nový}. Price: {drahý} - {levný}.</li><li>Size: {velký} - {malý}. Length: {dlouhý} - {krátký}.</li><li>Always check the gender of the noun first: {malý hrnek}, {krátká sukně}, {velké kino}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "dlouhý", "options": ["{dlouhý}", "{drahý}", "{dobrý}"], "answer": 0},
+    {"type": "choice", "q": "What does {levný} mean?", "options": ["cheap", "expensive", "small"], "answer": 0},
+    {"type": "choice", "q": "What is the opposite of {velký}?", "options": ["{malý}", "{dlouhý}", "{starý}"], "answer": 0},
+    {"type": "match", "q": "Match the adjective with its meaning.", "pairs": [["velký", "big"], ["malý", "small"], ["drahý", "expensive"], ["levný", "cheap"], ["starý", "old"], ["nový", "new"]]},
+    {"type": "match", "q": "Match the adjective with its meaning.", "pairs": [["dobrý", "good"], ["špatný", "bad"], ["krásný", "beautiful"], ["ošklivý", "ugly"], ["dlouhý", "long"], ["krátký", "short"]]},
+    {"type": "choice", "q": "Which word means “gorgeous, super beautiful”?", "options": ["{nádherný}", "{hezký}", "{hnusný}"], "answer": 0},
+    {"type": "choice", "q": "How do you say “good morning” in Czech? ({ráno} is neuter.)", "options": ["{dobrý ráno}", "{dobrá ráno}", "{dobré ráno}"], "answer": 2, "shuffle": false, "explain": "Neuter nouns take <b>-é</b>: {dobré ráno}."},
+    {"type": "choice", "q": "Translate: small mug ({hrnek} is masculine)", "options": ["{malý hrnek}", "{malá hrnek}", "{malé hrnek}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "Translate: long river ({řeka} is feminine)", "options": ["{dlouhý řeka}", "{dlouhá řeka}", "{dlouhé řeka}"], "answer": 1, "shuffle": false},
+    {"type": "choice", "q": "Translate: small window ({okno} is neuter)", "options": ["{malý okno}", "{malá okno}", "{malé okno}"], "answer": 2, "shuffle": false},
+    {"type": "choice", "q": "Translate: big room ({místnost} is feminine)", "options": ["{velký místnost}", "{velká místnost}", "{velké místnost}"], "answer": 1, "shuffle": false, "explain": "Nouns ending in -ost are feminine: {velká místnost}."},
+    {"type": "choice", "q": "Translate: old square ({náměstí} is neuter)", "options": ["{starý náměstí}", "{stará náměstí}", "{staré náměstí}"], "answer": 2, "shuffle": false, "explain": "Nouns ending in long -í are neuter: {staré náměstí}."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "drahý dárek", "options": ["{drahý dárek}", "{dobrý oběd}", "{dlouhý vlak}"], "answer": 0},
+    {"type": "type", "q": "Translate into Czech: new bathroom ({koupelna})", "answer": ["nová koupelna"], "explain": "{koupelna} is feminine: {nová koupelna}."},
+    {"type": "type", "q": "Translate into Czech: short skirt ({sukně})", "answer": ["krátká sukně"], "explain": "{sukně} is feminine: {krátká sukně}."},
+    {"type": "type", "q": "Translate into Czech: cheap T-shirt ({tričko})", "answer": ["levné tričko"], "explain": "{tričko} is neuter: {levné tričko}."},
+    {"type": "type", "q": "Translate into Czech: good lunch ({oběd})", "answer": ["dobrý oběd"], "explain": "{oběd} is masculine: {dobrý oběd}."},
+    {"type": "type", "q": "Translate into Czech: big cinema ({kino})", "answer": ["velké kino"], "explain": "{kino} is neuter: {velké kino}."},
+    {"type": "type", "q": "Translate into Czech: expensive coffee ({káva})", "answer": ["drahá káva"], "explain": "{káva} is feminine: {drahá káva}."},
+    {"type": "type", "q": "Write the feminine form of {starý}.", "answer": ["stará"], "explain": "{starý}, {stará}, {staré}"}
+  ]
+}

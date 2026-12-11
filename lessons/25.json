@@ -1,0 +1,80 @@
+{
+  "title": "My and your: můj, moje, tvůj, tvoje",
+  "topic": "Possessives",
+  "intro": "{Dobrý den!} Today you will learn how to say that something is <b>mine</b> or <b>yours</b>. In Czech, “my” is {můj} or {moje}, and the informal “your” is {tvůj} or {tvoje}. Which form you use depends on the gender of the thing you talk about, just like the colours in the last lessons. So once again: know the gender of the noun, and the right word follows.",
+  "goals": [
+    "Say “my”: {můj} for masculine nouns, {moje} for feminine and neuter nouns",
+    "Say the informal “your”: {tvůj} and {tvoje}",
+    "Understand that the word follows the thing, not the owner: a woman also says {můj bratr}",
+    "Combine with clothes and colours: {můj modrý svetr}, {moje červená bunda}"
+  ],
+  "sections": [
+    {
+      "h": "My: můj and moje",
+      "html": "<p>{můj} and {moje} both mean “my”, something that belongs to me. The difference is the gender of the noun that follows.</p><p><b>{můj}</b> is used with <b>masculine</b> nouns:</p><ul><li>{můj otec} - my father</li><li>{můj bratr} - my brother</li><li>{můj mobil} - my mobile phone</li><li>{můj dům} - my house</li><li>{můj svetr}, {můj kabát}, {můj batoh} - my pullover, my coat, my backpack</li></ul><p><b>{moje}</b> is used with <b>feminine</b> nouns and also with <b>neuter</b> nouns:</p><ul><li>{moje žena} - my wife</li><li>{moje sestra} - my sister</li><li>{moje bunda}, {moje taška}, {moje čepice} - my jacket, my bag, my hat</li><li>{moje auto} - my car</li><li>{moje tričko} - my T-shirt</li></ul>"
+    },
+    {
+      "h": "Your: tvůj and tvoje",
+      "html": "<p>{tvůj} and {tvoje} mean “your”, but only in <b>informal</b> Czech: when you talk to one friend, a family member or a child, the people you say {ahoj} to.</p><ul><li><b>{tvůj}</b> with masculine nouns: {tvůj mobil}, {tvůj bratr}, {tvůj svetr}.</li><li><b>{tvoje}</b> with feminine and neuter nouns: {tvoje žena}, {tvoje bunda}, {tvoje auto}.</li></ul><table><thead><tr><th>Gender</th><th>my</th><th>your (informal)</th><th>Example</th></tr></thead><tbody><tr><td>masculine - {ten}</td><td>{můj}</td><td>{tvůj}</td><td>{můj mobil}, {tvůj mobil}</td></tr><tr><td>feminine - {ta}</td><td>{moje}</td><td>{tvoje}</td><td>{moje bunda}, {tvoje bunda}</td></tr><tr><td>neuter - {to}</td><td>{moje}</td><td>{tvoje}</td><td>{moje auto}, {tvoje auto}</td></tr></tbody></table><div class=\"tip\">When you speak formally to someone, or to more people at once, “your” is a different word: {váš} or {vaše}, for example {váš kabát} or {vaše taška}. For now just recognise it when you hear it.</div>"
+    },
+    {
+      "h": "The word follows the thing, not the owner",
+      "html": "<p>In English you think about the owner: “his” or “her”. In Czech, {můj} or {moje} depends only on the noun that follows. A woman says {můj bratr}, because {bratr} is masculine. A man says {moje sestra}, because {sestra} is feminine. And everybody says {moje auto}, because {auto} is neuter.</p><div class=\"tip\">A quick check: if you would say {ten} before the noun, use {můj} or {tvůj}. If you would say {ta} or {to}, use {moje} or {tvoje}.</div>"
+    },
+    {
+      "h": "Pronunciation",
+      "html": "<ul><li>{můj} sounds like “mooy”. The letter <b>ů</b>, with a small ring, is a long “oo” as in “moon”, and <b>j</b> is like “y” in “yes”.</li><li>{tvůj} sounds like “tvooy”, one syllable.</li><li>{moje} sounds like “MO-ye”, and {tvoje} like “TVO-ye”, with the stress on the first syllable.</li></ul>"
+    },
+    {
+      "h": "Short forms and plural",
+      "html": "<p>You will sometimes see or hear shorter forms with the same meaning. {moje} and {tvoje} are the most common in everyday speech, so use those yourself.</p><ul><li>Feminine: {má} instead of {moje}, {tvá} instead of {tvoje}: {má sestra}, {tvá taška}.</li><li>Neuter: {mé} instead of {moje}, {tvé} instead of {tvoje}: {mé auto}, {tvé tričko}.</li></ul><p>One more useful thing: {moje} and {tvoje} also work with plural words that you already know, such as {moje boty}, my shoes, or {tvoje ponožky}, your socks.</p>"
+    },
+    {
+      "h": "With colours",
+      "html": "<p>You can put a colour between the possessive and the noun. Both words follow the gender of the noun:</p><ul><li>{můj modrý svetr} - my blue pullover</li><li>{moje červená bunda} - my red jacket</li><li>{tvoje černé auto} - your black car</li><li>{tvůj hnědý kabát} - your brown coat</li></ul>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>Two friends after school</b></p><p>- {Je to tvoje taška?}<br>- {Ano, to je moje taška.}<br>- {A to je tvůj batoh?}<br>- {Ne. Můj batoh je černý.}</p><p><b>Looking at family photos</b></p><p>- {To je tvůj bratr?}<br>- {Ano, to je můj bratr. A to je moje sestra.}<br>- {A to je tvoje auto?}<br>- {Ano, to je moje auto.}</p>"
+    }
+  ],
+  "vocab": [
+    ["můj", "my", "with masculine nouns: {můj dům}"],
+    ["moje", "my", "with feminine and neuter nouns: {moje taška}, {moje auto}"],
+    ["tvůj", "your (informal)", "with masculine nouns: {tvůj mobil}"],
+    ["tvoje", "your (informal)", "with feminine and neuter nouns: {tvoje bunda}, {tvoje auto}"],
+    ["má / mé", "my", "short forms: feminine {má}, neuter {mé}"],
+    ["tvá / tvé", "your (informal)", "short forms: feminine {tvá}, neuter {tvé}"],
+    ["váš / vaše", "your (formal or plural)", "for recognition only"],
+    ["otec", "father", "masculine - {ten}"],
+    ["bratr", "brother", "masculine - {ten}"],
+    ["mobil", "mobile phone", "masculine - {ten}"],
+    ["dům", "house", "masculine - {ten}"],
+    ["žena", "wife; woman", "feminine - {ta}"],
+    ["sestra", "sister", "feminine - {ta}"],
+    ["auto", "car", "neuter - {to}"],
+    ["tričko", "T-shirt", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>“my”: {můj} with masculine nouns, {moje} with feminine and neuter nouns.</li><li>informal “your”: {tvůj} with masculine nouns, {tvoje} with feminine and neuter nouns.</li><li>Use {tvůj} and {tvoje} only with people you speak to informally.</li><li>The word follows the gender of the thing, not of the owner: {můj bratr}, {moje sestra}, {moje auto}.</li><li>Short forms: {má}, {tvá} (feminine), {mé}, {tvé} (neuter).</li><li>With a colour: {můj modrý svetr}, {moje červená bunda}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "můj", "options": ["{můj}", "{moje}", "{tvůj}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "Which word means “my” with a masculine noun?", "options": ["{můj}", "{moje}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "Translate: my brother", "options": ["{můj bratr}", "{moje bratr}"], "answer": 0, "shuffle": false, "explain": "{bratr} is masculine."},
+    {"type": "choice", "q": "Translate: my sister", "options": ["{můj sestra}", "{moje sestra}"], "answer": 1, "shuffle": false, "explain": "{sestra} is feminine."},
+    {"type": "choice", "q": "Translate: my car", "options": ["{můj auto}", "{moje auto}"], "answer": 1, "shuffle": false, "explain": "{auto} is neuter, and neuter nouns take {moje}."},
+    {"type": "choice", "q": "Translate, speaking to a friend: your mobile phone", "options": ["{tvůj mobil}", "{tvoje mobil}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "Translate, speaking to a friend: your wife", "options": ["{tvůj žena}", "{tvoje žena}"], "answer": 1, "shuffle": false},
+    {"type": "choice", "q": "Who can you say {tvůj} and {tvoje} to?", "options": ["A friend, a family member or a child", "A shop assistant you don't know", "Your doctor"], "answer": 0, "explain": "{tvůj} and {tvoje} are informal."},
+    {"type": "choice", "q": "A woman talks about her brother. What does she say?", "options": ["{můj bratr}", "{moje bratr}"], "answer": 0, "shuffle": false, "explain": "The word follows {bratr}, which is masculine, not the woman who speaks."},
+    {"type": "match", "q": "Match the Czech with its meaning.", "pairs": [["můj otec", "my father"], ["moje žena", "my wife"], ["tvůj bratr", "your brother"], ["tvoje sestra", "your sister"], ["moje tričko", "my T-shirt"], ["tvůj dům", "your house"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "tvoje bunda", "options": ["{tvoje bunda}", "{moje bunda}", "{tvůj batoh}"], "answer": 0},
+    {"type": "choice", "q": "Translate: my blue pullover", "options": ["{můj modrý svetr}", "{moje modrá svetr}", "{můj modré svetr}"], "answer": 0, "shuffle": false, "explain": "{svetr} is masculine: {můj} and <b>-ý</b>."},
+    {"type": "type", "q": "Translate: my house", "answer": ["můj dům"], "explain": "{dům} is masculine."},
+    {"type": "type", "q": "Translate: my father", "answer": ["můj otec"]},
+    {"type": "type", "q": "Translate: my T-shirt", "answer": ["moje tričko", "mé tričko"], "explain": "{tričko} is neuter."},
+    {"type": "type", "q": "Translate, speaking to a friend: your casual jacket", "answer": ["tvoje bunda", "tvá bunda"], "explain": "{bunda} is feminine."},
+    {"type": "type", "q": "Complete with “my”: <b lang=\"cs\">To je ___ taška.</b>", "answer": ["moje", "má"], "explain": "{To je moje taška.}"},
+    {"type": "type", "q": "Complete with the informal “your”: <b lang=\"cs\">To je ___ svetr.</b>", "answer": ["tvůj"], "explain": "{To je tvůj svetr.}"},
+    {"type": "type", "q": "Translate, speaking to a friend: your black car", "answer": ["tvoje černé auto", "tvé černé auto"], "explain": "{auto} is neuter: {tvoje} and <b>-é</b>."}
+  ]
+}
