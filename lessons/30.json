@@ -1,0 +1,86 @@
+{
+  "title": "This: ten, ta, to",
+  "topic": "Grammar basics",
+  "intro": "{Dobrý den!} Today we will talk about the little word “this”. In Czech there are three different words for it: {ten}, {ta} and {to}. You already know them from the lessons about gender, where they helped you remember if a noun is masculine, feminine or neuter. Now you will learn to use them in real phrases and sentences, also together with adjectives.",
+  "goals": [
+    "Say “this”, “that” or “the” with a noun: {ten dům}, {ta káva}, {to auto}",
+    "Add an adjective: {ten velký dům}, {ta černá káva}, {to staré auto}",
+    "Choose {ten}, {ta} or {to} by the gender of the noun",
+    "Know the difference between {to auto} and {To je auto.}"
+  ],
+  "sections": [
+    {
+      "h": "One English word, three Czech words",
+      "html": "<p>In English, “this” is the same for a house, a coffee and a car. In Czech the word depends on the <b>gender</b> of the noun:</p><table><thead><tr><th>Gender</th><th>Czech name</th><th>This</th><th>Example</th></tr></thead><tbody><tr><td>masculine</td><td>{mužský rod}</td><td>{ten}</td><td>{ten dům} - this house</td></tr><tr><td>feminine</td><td>{ženský rod}</td><td>{ta}</td><td>{ta káva} - this coffee</td></tr><tr><td>neuter</td><td>{střední rod}</td><td>{to}</td><td>{to auto} - this car</td></tr></tbody></table><p>{dům} is like “he”, so we say {ten}. {káva} is like “she”, so we say {ta}. {auto} is like “it”, so we say {to}.</p><div class=\"tip\"><b>Pronunciation:</b> all three words are short. {ten} sounds like the English number “ten”. {ta} is a short “tah”. {to} is a short “toh”, with the vowel of “not”. It never sounds like the English word “to”.</div>"
+    },
+    {
+      "h": "This, that or the?",
+      "html": "<p>Czech has no articles, so there is no exact word for “a” or “the”. The words {ten}, {ta} and {to} point at one particular thing. In English you can translate them as “this”, “that” or sometimes “the”, depending on the situation:</p><ul><li>{Ten dům je nový.} - This house is new. That house is new. The house is new.</li><li>{Kde je ta kniha?} - Where is that book? Where is the book?</li></ul><p>If you don't need to point at anything, leave the word out: {Káva je dobrá.} - Coffee is good.</p><div class=\"tip\">When Czech people want to stress “this one here”, they often add <b>-hle</b> in speech: {tenhle dům}, {tahle káva}, {tohle auto}. You don't have to use these forms now. Just notice {ten}, {ta} and {to} hidden at the beginning.</div>"
+    },
+    {
+      "h": "With an adjective",
+      "html": "<p>You can put an adjective between {ten}, {ta} or {to} and the noun. The word order is the same as in English: this, big, house. But be careful: the adjective must have the correct gender too.</p><ul><li>{ten velký dům} - this big house</li><li>{ta černá káva} - this black coffee</li><li>{to staré auto} - this old car</li></ul><p>So the noun controls two words at once. Learn the three pairs as a little rhyme:</p><ul><li>{ten} goes with <b>-ý</b>: {ten velký}</li><li>{ta} goes with <b>-á</b>: {ta velká}</li><li>{to} goes with <b>-é</b>: {to velké}</li></ul><div class=\"tip\">The adjective can help you. If you hear {nová čepice}, the ending <b>-á</b> tells you that {čepice} is feminine, so it is {ta nová čepice}.</div>"
+    },
+    {
+      "h": "Practise with words you know",
+      "html": "<table><thead><tr><th>Masculine: ten</th><th>Feminine: ta</th><th>Neuter: to</th></tr></thead><tbody><tr><td>{ten modrý svetr}</td><td>{ta stará kniha}</td><td>{to bílé tričko}</td></tr><tr><td>{ten velký strom}</td><td>{ta červená bunda}</td><td>{to nové auto}</td></tr><tr><td>{ten velký hrnek}</td><td>{ta nová čepice}</td><td>{to dlouhé jméno}</td></tr><tr><td>{ten nový mobil}</td><td>{ta velká radost}</td><td>{to červené křeslo}</td></tr><tr><td>{ten dobrý čaj}</td><td>{ta černá taška}</td><td>{to staré nádraží}</td></tr><tr><td>{ten drahý nábytek}</td><td>{ta hnědá bota}</td><td>{to velké město}</td></tr><tr><td>{ten dlouhý vlak}</td><td>{ta černá káva}</td><td>{to zelené jablko}</td></tr></tbody></table><p>Do you remember the endings? Most nouns ending in a consonant are masculine, nouns ending in -a are feminine, and nouns ending in -o are neuter. Three words in the table need more attention:</p><ul><li>{radost} (joy) ends in -ost, so it is feminine: {ta radost}.</li><li>{čepice} (cap) ends in -e, but it is feminine: {ta čepice}.</li><li>{nádraží} (railway station) ends in long -í, so it is neuter: {to nádraží}.</li></ul>"
+    },
+    {
+      "h": "Don't mix up: to auto and To je auto",
+      "html": "<p>The word {to} has two jobs in Czech.</p><p><b>Job one:</b> it stands before a neuter noun and means “this”: {to auto}, this car.</p><p><b>Job two:</b> in the phrase {To je}, “This is”, it introduces something. Here it never changes, and the gender of the noun does not matter:</p><ul><li>{To je dům.} - This is a house.</li><li>{To je káva.} - This is coffee.</li><li>{To je auto.} - This is a car.</li></ul><p>Compare these two sentences:</p><ul><li>{To je velký dům.} - This is a big house.</li><li>{Ten dům je velký.} - This house is big.</li></ul><div class=\"tip\"><b>Simple test:</b> if the noun comes right after “this”, use {ten}, {ta} or {to}. If “is” comes right after “this”, always say {To je}.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In a clothes shop (formal)</b></p><p>- {Dobrý den. Je ten modrý svetr drahý?}<br>- {Ne, ten svetr je levný.}<br>- {A ta červená bunda?}<br>- {Ta bunda je drahá, ale je krásná.}<br>- {Děkuju vám.}<br>- {Není zač.}</p><p><b>In town (informal)</b></p><p>- {Co je to?}<br>- {To je staré nádraží.}<br>- {A ten velký dům?}<br>- {To je nové divadlo.}</p>"
+    }
+  ],
+  "vocab": [
+    ["ten", "this, that, the", "masculine: {ten dům}"],
+    ["ta", "this, that, the", "feminine: {ta káva}"],
+    ["to", "this, that, the", "neuter: {to auto}"],
+    ["to je", "this is, that is, it is", "never changes"],
+    ["mužský rod", "masculine gender", ""],
+    ["ženský rod", "feminine gender", ""],
+    ["střední rod", "neuter gender", ""],
+    ["dům", "house", "masculine - {ten}"],
+    ["svetr", "sweater", "masculine - {ten}"],
+    ["strom", "tree", "masculine - {ten}"],
+    ["hrnek", "mug", "masculine - {ten}"],
+    ["nábytek", "furniture", "masculine - {ten}"],
+    ["vlak", "train", "masculine - {ten}"],
+    ["káva", "coffee", "feminine - {ta}"],
+    ["bunda", "jacket", "feminine - {ta}"],
+    ["čepice", "cap, hat", "feminine - {ta}"],
+    ["radost", "joy", "feminine - {ta}"],
+    ["taška", "bag", "feminine - {ta}"],
+    ["auto", "car", "neuter - {to}"],
+    ["jméno", "name", "neuter - {to}"],
+    ["křeslo", "armchair", "neuter - {to}"],
+    ["nádraží", "railway station", "neuter - {to}"],
+    ["město", "town, city", "neuter - {to}"],
+    ["jablko", "apple", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>“This” has three forms: masculine {ten}, feminine {ta}, neuter {to}.</li><li>Examples: {ten dům}, {ta káva}, {to auto}.</li><li>With an adjective, both words follow the noun: {ten velký dům}, {ta černá káva}, {to staré auto}.</li><li>{ten} goes with <b>-ý</b>, {ta} with <b>-á</b>, {to} with <b>-é</b>.</li><li>The same words can also mean “that” or “the”.</li><li>{To je} means “This is” and never changes: {To je dům.} {To je káva.} {To je auto.}</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "ten velký dům", "options": ["{ten velký dům}", "{ta černá káva}", "{to staré auto}"], "answer": 0},
+    {"type": "choice", "q": "Which word for “this” goes with masculine nouns, {mužský rod}?", "options": ["{ten}", "{ta}", "{to}"], "answer": 0, "shuffle": false},
+    {"type": "choice", "q": "Which word for “this” goes with feminine nouns, {ženský rod}?", "options": ["{ten}", "{ta}", "{to}"], "answer": 1, "shuffle": false},
+    {"type": "choice", "q": "Which gender is {střední rod}, the one with {to}?", "options": ["masculine", "feminine", "neuter"], "answer": 2, "shuffle": false},
+    {"type": "match", "q": "Match the Czech with the English.", "pairs": [["ten dům", "this house"], ["ta káva", "this coffee"], ["to auto", "this car"], ["ten vlak", "this train"], ["ta kniha", "this book"], ["to jablko", "this apple"]]},
+    {"type": "choice", "q": "Complete with “this”: <b lang=\"cs\">___ modrý svetr</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 0, "shuffle": false, "explain": "{ten modrý svetr}"},
+    {"type": "choice", "q": "Complete with “this”: <b lang=\"cs\">___ stará kniha</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 1, "shuffle": false, "explain": "{ta stará kniha}"},
+    {"type": "choice", "q": "Complete with “this”: <b lang=\"cs\">___ bílé tričko</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 2, "shuffle": false, "explain": "{to bílé tričko}"},
+    {"type": "choice", "q": "Complete with “this”: <b lang=\"cs\">___ drahý nábytek</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 0, "shuffle": false, "explain": "{nábytek} ends in -k: {ten drahý nábytek}."},
+    {"type": "choice", "q": "Complete with “this”: <b lang=\"cs\">___ staré nádraží</b>", "options": ["{ten}", "{ta}", "{to}"], "answer": 2, "shuffle": false, "explain": "{nádraží} ends in long -í, so it is neuter: {to staré nádraží}."},
+    {"type": "type", "q": "Complete with “this”: <b lang=\"cs\">___ nová čepice</b>", "answer": ["ta", "tahle", "tato"], "explain": "{čepice} is feminine: {ta nová čepice}."},
+    {"type": "type", "q": "Complete with “this”: <b lang=\"cs\">___ velká radost</b>", "answer": ["ta", "tahle", "tato"], "explain": "Nouns ending in -ost are feminine: {ta velká radost}."},
+    {"type": "type", "q": "Complete with “this”: <b lang=\"cs\">___ dobrý čaj</b>", "answer": ["ten", "tenhle", "tento"], "explain": "{čaj} is masculine: {ten dobrý čaj}."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "to zelené jablko", "options": ["{to červené křeslo}", "{to zelené jablko}", "{to dlouhé jméno}"], "answer": 1},
+    {"type": "choice", "q": "Translate: this red jacket ({bunda} is feminine)", "options": ["{ten červený bunda}", "{ta červená bunda}", "{to červené bunda}"], "answer": 1, "shuffle": false, "explain": "Both words follow the noun: {ta červená bunda}."},
+    {"type": "choice", "q": "Translate: This is a house.", "options": ["{To je dům.}", "{Ten je dům.}", "{Ta je dům.}"], "answer": 0, "explain": "{To je} never changes, even though {dům} is masculine."},
+    {"type": "type", "q": "Translate into Czech: this big house ({dům})", "answer": ["ten velký dům", "tenhle velký dům", "tento velký dům"], "explain": "{ten velký dům}"},
+    {"type": "type", "q": "Translate into Czech: this black coffee ({káva})", "answer": ["ta černá káva", "tahle černá káva", "tato černá káva"], "explain": "{ta černá káva}"},
+    {"type": "type", "q": "Translate into Czech: this old car ({auto})", "answer": ["to staré auto", "tohle staré auto", "toto staré auto"], "explain": "{to staré auto}"},
+    {"type": "type", "q": "Translate into Czech: This train is long. ({vlak})", "answer": ["Ten vlak je dlouhý", "Tenhle vlak je dlouhý", "Tento vlak je dlouhý"], "explain": "{vlak} is masculine: {Ten vlak je dlouhý.}"}
+  ]
+}

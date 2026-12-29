@@ -1,0 +1,83 @@
+{
+  "title": "His, her, its, their: jeho, její, jejich",
+  "topic": "Possessives",
+  "intro": "{Dobrý den!} You already know how to say my, your and our in Czech: {můj}, {tvůj}, {náš}, {váš}. Today you will learn the last three words of this family: {jeho}, his or its, {její}, her, and {jejich}, their. There is good news: these three words are easier than {můj} and {moje}, because they do not change with the gender of the noun.",
+  "goals": [
+    "Say “his” and “its”: {jeho}",
+    "Say “her”: {její}",
+    "Say “their”: {jejich}",
+    "Understand why {můj} changes to {moje}, but {jeho} always stays {jeho}"
+  ],
+  "sections": [
+    {
+      "h": "Three new words",
+      "html": "<table><thead><tr><th>Owner</th><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>one man or boy - {on}</td><td>{jeho}</td><td>his</td></tr><tr><td>a thing, an animal or a small child - {ono}</td><td>{jeho}</td><td>its</td></tr><tr><td>one woman or girl - {ona}</td><td>{její}</td><td>her</td></tr><tr><td>more than one person - {oni}</td><td>{jejich}</td><td>their</td></tr></tbody></table><p>So Czech has one word for both “his” and “its”: {jeho}. Listen to the three words in short examples:</p><ul><li>{jeho auto} - his car</li><li>{její auto} - her car</li><li>{jejich auto} - their car</li></ul>"
+    },
+    {
+      "h": "Pronunciation: j is always “y”",
+      "html": "<p>All three words start with the letter <b>j</b>. In Czech it always sounds like “y” in “yes”, never like the “j” in “job”.</p><ul><li>{jeho} sounds like “YEH-ho”. You can hear the <b>h</b> clearly.</li><li>{její} sounds like “YEH-yee”. The <b>í</b> at the end is long.</li><li>{jejich} sounds like “YEH-yikh”. The <b>i</b> is short, and <b>ch</b> is the sound in the Scottish word “loch”.</li></ul><div class=\"tip\">{její} and {jejich} begin in the same way, so listen to the end of the word. A long “ee” means “her”. A short “i” with <b>ch</b> means “their”.</div>"
+    },
+    {
+      "h": "They do not change with gender",
+      "html": "<p>{můj} means “my” with a masculine noun, but with feminine and neuter nouns you must say {moje}. The words {jeho}, {její} and {jejich} are different. They stay the same with masculine, feminine and neuter nouns:</p><table><thead><tr><th>Noun</th><th>my</th><th>his, its</th><th>her</th><th>their</th></tr></thead><tbody><tr><td>masculine</td><td>{můj mobil}</td><td>{jeho mobil}</td><td>{její mobil}</td><td>{jejich mobil}</td></tr><tr><td>feminine</td><td>{moje kniha}</td><td>{jeho kniha}</td><td>{její kniha}</td><td>{jejich kniha}</td></tr><tr><td>neuter</td><td>{moje auto}</td><td>{jeho auto}</td><td>{její auto}</td><td>{jejich auto}</td></tr></tbody></table><p>This is just like English: “his phone, his book, his car”. You do not have to think about the gender of the noun at all.</p>"
+    },
+    {
+      "h": "Think about the owner",
+      "html": "<p>With these words you ask only one question: who is the owner?</p><ul><li>{Petr a jeho sestra} - Petr and his sister. The owner is Petr, a man, so we say {jeho}, although {sestra} is feminine.</li><li>{Eva a její bratr} - Eva and her brother. The owner is Eva, a woman, so we say {její}, although {bratr} is masculine.</li><li>{Petr a Eva a jejich syn} - Petr and Eva and their son. There are two owners, so we say {jejich}.</li></ul><p>And one example for “its”:</p><ul><li>{To je náš pes. Jeho jméno je Max.} - This is our dog. Its name is Max.</li></ul><div class=\"tip\"><b>A small detail about “its”:</b> in Czech, things have a gender too. If the owner is a feminine noun, Czech uses {její}. For example {Praha} is feminine: {Praha je krásná. Její centrum je staré.} It means: Prague is beautiful. Its centre is old.</div>"
+    },
+    {
+      "h": "Add an adjective",
+      "html": "<p>You can put an adjective between the possessive and the noun. Be careful: {jeho}, {její} and {jejich} do not change, but the adjective still does.</p><ul><li>{jeho nový mobil} - his new mobile phone</li><li>{její nová kniha} - her new book</li><li>{jejich nové auto} - their new car</li><li>{jeho černý kabát} - his black coat</li><li>{její červená bunda} - her red jacket</li><li>{jejich velký dům} - their big house</li></ul>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>Looking at photos (informal)</b></p><p>- {To je tvoje sestra?}<br>- {Ano, to je Eva. A to je její syn.}<br>- {A to je jejich dům?}<br>- {Ano, to je jejich nový dům.}</p><p><b>In the park (formal)</b></p><p>- {Dobrý den, paní Nováková. Je to váš pes?}<br>- {Ne, to není můj pes. To je jejich pes.}<br>- {Je krásný!}<br>- {Ano. A jeho jméno je Max.}</p>"
+    }
+  ],
+  "vocab": [
+    ["jeho", "his, its", "owner: {on} or {ono}"],
+    ["její", "her", "owner: {ona}"],
+    ["jejich", "their", "owner: {oni}"],
+    ["můj / moje", "my", "changes with gender"],
+    ["tvůj / tvoje", "your (informal)", "changes with gender"],
+    ["náš / naše", "our", "changes with gender"],
+    ["váš / vaše", "your (formal or plural)", "changes with gender"],
+    ["bratr", "brother", "masculine - {ten}"],
+    ["sestra", "sister", "feminine - {ta}"],
+    ["otec", "father", "masculine - {ten}"],
+    ["matka", "mother", "feminine - {ta}"],
+    ["syn", "son", "masculine - {ten}"],
+    ["dcera", "daughter", "feminine - {ta}"],
+    ["pes", "dog", "masculine - {ten}"],
+    ["dům", "house", "masculine - {ten}"],
+    ["mobil", "mobile phone", "masculine - {ten}"],
+    ["kniha", "book", "feminine - {ta}"],
+    ["bunda", "casual jacket", "feminine - {ta}"],
+    ["auto", "car", "neuter - {to}"],
+    ["jméno", "name", "neuter - {to}"],
+    ["centrum", "centre", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>{jeho} means “his” and “its”, {její} means “her”, {jejich} means “their”.</li><li>The letter <b>j</b> always sounds like “y” in “yes”.</li><li>These words do not change with gender: {jeho mobil}, {jeho kniha}, {jeho auto}.</li><li>Compare {můj mobil}, but {moje kniha} and {moje auto}.</li><li>Think about the owner: {Petr a jeho sestra}, {Eva a její bratr}.</li><li>An adjective still changes: {jeho nový mobil}, {jeho nová kniha}, {jeho nové auto}.</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "What does {jeho} mean?", "options": ["his, its", "her", "their"], "answer": 0},
+    {"type": "choice", "q": "What does {jejich} mean?", "options": ["his, its", "her", "their"], "answer": 2},
+    {"type": "choice", "q": "What does {její} mean?", "options": ["his, its", "her", "their"], "answer": 1},
+    {"type": "match", "q": "Match the possessive with its meaning.", "pairs": [["jeho", "his, its"], ["její", "her"], ["jejich", "their"], ["můj", "my"], ["náš", "our"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "jejich", "options": ["{jeho}", "{její}", "{jejich}"], "answer": 2},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "její kniha", "options": ["{jeho kniha}", "{její kniha}", "{jejich kniha}"], "answer": 1},
+    {"type": "choice", "q": "How does the letter <b>j</b> sound in {jeho}?", "options": ["like “y” in “yes”", "like “j” in “job”", "like “h” in “hat”"], "answer": 0},
+    {"type": "choice", "q": "Translate: his brother", "options": ["{jeho bratr}", "{její bratr}", "{jejich bratr}"], "answer": 0},
+    {"type": "choice", "q": "Translate: her brother", "options": ["{jeho bratr}", "{její bratr}", "{jejich bratr}"], "answer": 1, "explain": "The owner is a woman, so {její}. The gender of {bratr} is not important."},
+    {"type": "choice", "q": "Translate: their house", "options": ["{jeho dům}", "{její dům}", "{jejich dům}"], "answer": 2},
+    {"type": "choice", "q": "Which word changes with the gender of the noun?", "options": ["the word for “my”: {můj}", "the word for “his”: {jeho}", "the word for “their”: {jejich}"], "answer": 0, "explain": "{můj mobil}, but {moje kniha}. The words {jeho} and {jejich} stay the same."},
+    {"type": "choice", "q": "Complete with “his”: <b lang=\"cs\">Petr a ___ sestra.</b>", "options": ["{jeho}", "{její}", "{jejich}"], "answer": 0, "shuffle": false, "explain": "The owner is Petr, a man: {Petr a jeho sestra.}"},
+    {"type": "choice", "q": "Complete with “their”: <b lang=\"cs\">Petr a Eva a ___ syn.</b>", "options": ["{jeho}", "{její}", "{jejich}"], "answer": 2, "shuffle": false, "explain": "Two owners: {Petr a Eva a jejich syn.}"},
+    {"type": "type", "q": "Complete with “its”: <b lang=\"cs\">To je náš pes. ___ jméno je Max.</b>", "answer": ["Jeho"], "explain": "{To je náš pes. Jeho jméno je Max.}"},
+    {"type": "type", "q": "Complete with “her”: <b lang=\"cs\">To je Eva a to je ___ auto.</b>", "answer": ["její"], "explain": "{To je Eva a to je její auto.}"},
+    {"type": "type", "q": "Translate into Czech: his book", "answer": ["jeho kniha"], "explain": "{jeho kniha}"},
+    {"type": "type", "q": "Translate into Czech: their school ({škola})", "answer": ["jejich škola"], "explain": "{jejich škola}"},
+    {"type": "choice", "q": "Translate: her new mobile phone", "options": ["{její nový mobil}", "{její nová mobil}", "{jejich nový mobil}"], "answer": 0, "explain": "{její} does not change, but the adjective follows the noun. {mobil} is masculine, so {nový}."},
+    {"type": "type", "q": "Translate into Czech: his new car", "answer": ["jeho nové auto"], "explain": "{auto} is neuter: {jeho nové auto}."},
+    {"type": "type", "q": "Translate into Czech: It is their big house.", "answer": ["To je jejich velký dům", "Je to jejich velký dům"], "explain": "{To je jejich velký dům.}"}
+  ]
+}

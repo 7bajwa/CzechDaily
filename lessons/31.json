@@ -1,0 +1,94 @@
+{
+  "title": "Family: rodina",
+  "topic": "Everyday vocabulary",
+  "intro": "{Dobrý den!} In this lesson you will learn the names of family members. The Czech word for family is {rodina}. There are more than thirty words today, but don't worry: you know some of them already, and many come in pairs that look alike, such as {manžel} and {manželka}, husband and wife. You will also learn which words people write and which ones they really say at home.",
+  "goals": [
+    "Name the closest family: {matka}, {otec}, {sestra}, {bratr}, {syn}, {dcera}",
+    "Understand the friendly spoken words: {máma}, {táta}, {ségra}, {brácha}, {strejda}",
+    "Name grandparents, aunts, uncles and in-laws",
+    "Talk about children: {dítě}, {děti}, {miminko}, {batole}, {dvojče}"
+  ],
+  "sections": [
+    {
+      "h": "The closest family: women",
+      "html": "<ul><li>{žena} - woman; {moje žena} also means “my wife”</li><li>{matka} - mother; the official word</li><li>{maminka} - mum; warm and friendly</li><li>{máma} - mum; the everyday spoken word</li><li>{sestra} - sister</li><li>{ségra} - sis; only in informal speech</li><li>{manželka} - wife</li><li>{dcera} - daughter</li></ul><p>All these words end in <b>-a</b> and they are feminine, so we say {ta sestra} and {moje sestra}.</p><div class=\"tip\">{matka} is correct, but it sounds a little cold, like a word from a document. Czech people normally talk about their {maminka} or {máma}. And {ségra} is for speaking only: in writing use {sestra}.</div><p><b>Pronunciation:</b> <b>ž</b> sounds like the “s” in “pleasure”: {žena}, {manželka}. In {dcera} the <b>d</b> almost disappears and <b>c</b> is “ts”: say “tseh-ra”.</p>"
+    },
+    {
+      "h": "The closest family: men",
+      "html": "<ul><li>{muž} - man; {můj muž} also means “my husband”</li><li>{otec} - father; the official word</li><li>{tatínek} - dad; warm and friendly</li><li>{táta} - dad; the everyday spoken word</li><li>{bratr} - brother</li><li>{brácha} - bro; only in informal speech</li><li>{manžel} - husband</li><li>{syn} - son</li></ul><p>It is the same as with mother: {otec} is what you read in documents, but at home people say {tatínek} or {táta}.</p><div class=\"tip\"><b>Careful with gender:</b> {táta} and {brácha} end in -a, but they are men, so they are masculine: {ten táta}, {můj brácha}.</div><p><b>Pronunciation:</b> {otec} is “oh-tets”. In {brácha} the letters <b>ch</b> are one sound, like in the Scottish word “loch”: “brah-kha”. At the end of {muž} you hear “sh”: “moosh”.</p><p>Look at {manžel} and {manželka}. Czech often makes the word for a woman by adding <b>-ka</b> to the word for a man. You know it from {student} and {studentka}.</p>"
+    },
+    {
+      "h": "Grandparents, aunts and uncles",
+      "html": "<table><thead><tr><th>Women</th><th>Men</th></tr></thead><tbody><tr><td>{babička} - grandmother</td><td>{dědeček} - grandfather</td></tr><tr><td>{vnučka} - granddaughter</td><td>{vnuk} - grandson</td></tr><tr><td>{teta} - aunt</td><td>{strýc} - uncle, the written word<br>{strejda} - uncle, the spoken word</td></tr><tr><td>{neteř} - niece</td><td>{synovec} - nephew</td></tr></tbody></table><p>{babička} and {dědeček} are friendly words, like “grandma” and “grandpa”, and you can use them everywhere. {strýc} is correct, but in speech you will nearly always hear {strejda}. It ends in -a, but it is a man, so it is masculine: {ten strejda}.</p><div class=\"tip\">{neteř} ends in a consonant, but a niece is a girl, so it is feminine: {ta neteř}, {moje neteř}. And notice that {synovec} contains the word {syn}, son.</div><p><b>Pronunciation:</b> {strýc} sounds almost like the English word “streets”. {dědeček} is “dyeh-deh-chek”, and <b>ř</b> in {neteř} is a rolled “r” and “sh” said together.</p>"
+    },
+    {
+      "h": "In-laws: the family you marry",
+      "html": "<p>When you get married, you get not only a {manžel} or a {manželka}, but their whole family too. English builds these words with “in-law”. Czech has a special word for each person:</p><table><thead><tr><th>Czech</th><th>English</th><th>Who is it?</th></tr></thead><tbody><tr><td>{tchyně}</td><td>mother-in-law</td><td>the mother of your husband or wife</td></tr><tr><td>{tchán}</td><td>father-in-law</td><td>the father of your husband or wife</td></tr><tr><td>{švagrová}</td><td>sister-in-law</td><td>for example the sister of your husband or wife</td></tr><tr><td>{švagr}</td><td>brother-in-law</td><td>for example the brother of your husband or wife</td></tr><tr><td>{snacha}</td><td>daughter-in-law</td><td>your son's wife</td></tr><tr><td>{zeť}</td><td>son-in-law</td><td>your daughter's husband</td></tr></tbody></table><div class=\"tip\"><b>Pronunciation:</b> {tchyně} and {tchán} start with “t” and the “ch” from “loch”, said quickly together: “tkhi-nyeh”, “tkhahn”. <b>š</b> is “sh”: “shva-gr”. The <b>ť</b> in {zeť} is a soft “t”, as if you wanted to add a very short “y”.</div><p>{tchyně} ends in -ě and is feminine: {moje tchyně}. {zeť} ends in a consonant and is masculine: {můj zeť}.</p>"
+    },
+    {
+      "h": "Children",
+      "html": "<p>Some words for children are <b>neuter</b>, for boys and for girls:</p><ul><li>{dítě} - child: {to dítě}, {moje dítě}</li><li>{miminko} or {mimino} - baby, up to about one year old</li><li>{batole} - toddler, a small child from about one to three years</li><li>{dvojče} - twin</li></ul><p>{miminko} sounds sweeter, {mimino} is more casual.</p><p>The word {dítě} has an unusual plural: {děti}, children. With {děti} use {jsou}, “are”: {To jsou moje děti.} - These are my children.</p><div class=\"tip\"><b>Pronunciation:</b> {dítě} is “dyee-tyeh”, {děti} is “dyeh-tyi”. The letter <b>d</b> is soft in both words. {dvojče} is “dvoy-cheh”.</div>"
+    },
+    {
+      "h": "Talking about your family",
+      "html": "<p>Use the words you already know, {můj} and {moje}, {tvůj} and {tvoje}, {váš} and {vaše}. To ask who somebody is, say {Kdo je to?}, “Who is it?”</p><ul><li>{To je můj bratr.} - This is my brother.</li><li>{To je moje babička.} - This is my grandmother.</li><li>{To je naše dítě.} - This is our child.</li><li>{Moje sestra je mladá.} - My sister is young.</li></ul><p><b>Two friends look at a photo (informal)</b></p><p>- {Kdo je to?}<br>- {To je moje ségra.}<br>- {A to je tvůj táta?}<br>- {Ne, to je můj strejda.}<br>- {A to malé miminko?}<br>- {To je můj synovec.}</p><p><b>Neighbours (formal)</b></p><p>- {Dobrý den, paní Nováková. To je vaše dcera?}<br>- {Dobrý den. Ne, to je moje snacha.}<br>- {A to je váš syn?}<br>- {Ano, to je můj syn. A to je náš vnuk.}<br>- {Je krásný!}<br>- {Děkuju vám.}</p>"
+    }
+  ],
+  "vocab": [
+    ["rodina", "family", "feminine - {ta}"],
+    ["žena", "woman; wife", "feminine - {ta}"],
+    ["muž", "man; husband", "masculine - {ten}"],
+    ["matka", "mother", "official word"],
+    ["maminka / máma", "mum", "friendly / everyday"],
+    ["otec", "father", "official word"],
+    ["tatínek / táta", "dad", "friendly / everyday; both masculine"],
+    ["sestra / ségra", "sister / sis", "{ségra} only in speech"],
+    ["bratr / brácha", "brother / bro", "{brácha} only in speech"],
+    ["manželka", "wife", ""],
+    ["manžel", "husband", ""],
+    ["dcera", "daughter", ""],
+    ["syn", "son", ""],
+    ["babička", "grandmother", ""],
+    ["dědeček", "grandfather", ""],
+    ["vnučka", "granddaughter", ""],
+    ["vnuk", "grandson", ""],
+    ["teta", "aunt", ""],
+    ["strýc / strejda", "uncle", "written / spoken"],
+    ["neteř", "niece", "feminine - {ta}"],
+    ["synovec", "nephew", ""],
+    ["tchyně", "mother-in-law", "feminine - {ta}"],
+    ["tchán", "father-in-law", ""],
+    ["snacha", "daughter-in-law", ""],
+    ["zeť", "son-in-law", "masculine - {ten}"],
+    ["švagrová", "sister-in-law", ""],
+    ["švagr", "brother-in-law", ""],
+    ["dítě", "child", "neuter - {to}"],
+    ["děti", "children", "plural of {dítě}"],
+    ["miminko / mimino", "baby", "neuter - {to}"],
+    ["batole", "toddler", "neuter - {to}"],
+    ["dvojče", "twin", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>Parents: {matka}, {maminka}, {máma} and {otec}, {tatínek}, {táta}.</li><li>Brothers and sisters: {sestra}, {ségra} and {bratr}, {brácha}.</li><li>Husband and wife: {manžel}, {manželka}. Son and daughter: {syn}, {dcera}.</li><li>Wider family: {babička}, {dědeček}, {vnučka}, {vnuk}, {teta}, {strýc}, {strejda}, {neteř}, {synovec}.</li><li>In-laws: {tchyně}, {tchán}, {snacha}, {zeť}, {švagrová}, {švagr}.</li><li>Children: {dítě}, {děti}, {miminko}, {mimino}, {batole}, {dvojče}.</li><li>{táta}, {brácha} and {strejda} end in -a, but they are masculine.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "babička", "options": ["{babička}", "{vnučka}", "{maminka}"], "answer": 0},
+    {"type": "match", "q": "Match the women in the family.", "pairs": [["matka", "mother"], ["sestra", "sister"], ["manželka", "wife"], ["dcera", "daughter"], ["babička", "grandmother"], ["teta", "aunt"]]},
+    {"type": "match", "q": "Match the men in the family.", "pairs": [["otec", "father"], ["bratr", "brother"], ["manžel", "husband"], ["syn", "son"], ["dědeček", "grandfather"], ["strýc", "uncle"]]},
+    {"type": "choice", "q": "What does {rodina} mean?", "options": ["family", "parents", "children"], "answer": 0},
+    {"type": "choice", "q": "What is the informal, spoken word for {sestra}?", "options": ["{ségra}", "{snacha}", "{teta}"], "answer": 0},
+    {"type": "choice", "q": "What is the informal, spoken word for {bratr}?", "options": ["{strejda}", "{brácha}", "{táta}"], "answer": 1},
+    {"type": "choice", "q": "Which Czech word for “father” would you find in an official document?", "options": ["{otec}", "{táta}", "{tatínek}"], "answer": 0, "explain": "{otec} is the official word for “father”. {tatínek} and {táta} are used at home."},
+    {"type": "choice", "q": "Complete with “my”: <b lang=\"cs\">To je ___ táta.</b>", "options": ["{můj}", "{moje}"], "answer": 0, "shuffle": false, "explain": "{táta} ends in -a, but he is a man: {To je můj táta.}"},
+    {"type": "choice", "q": "Complete with “my”: <b lang=\"cs\">To je ___ neteř.</b>", "options": ["{můj}", "{moje}"], "answer": 1, "shuffle": false, "explain": "{neteř} is a girl, so the word is feminine: {To je moje neteř.}"},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "tchyně", "options": ["{tchán}", "{dítě}", "{tchyně}"], "answer": 2},
+    {"type": "match", "q": "Match the in-laws.", "pairs": [["tchyně", "mother-in-law"], ["tchán", "father-in-law"], ["švagrová", "sister-in-law"], ["švagr", "brother-in-law"], ["snacha", "daughter-in-law"], ["zeť", "son-in-law"]]},
+    {"type": "choice", "q": "Who is the husband of your daughter? Answer in Czech.", "options": ["{tchán}", "{zeť}", "{švagr}"], "answer": 1, "explain": "{zeť} is a son-in-law."},
+    {"type": "choice", "q": "Who is the son of your brother or sister? Answer in Czech.", "options": ["{synovec}", "{vnuk}", "{strýc}"], "answer": 0, "explain": "{synovec} is a nephew."},
+    {"type": "choice", "q": "What is a {batole}?", "options": ["a newborn baby", "a child from about one to three years", "a twin"], "answer": 1},
+    {"type": "type", "q": "What is the plural of {dítě}? Type the Czech word for “children”.", "answer": ["děti"], "explain": "{dítě} - {děti}"},
+    {"type": "type", "q": "Type the Czech word for “granddaughter”. The word for “grandson” is {vnuk}.", "answer": ["vnučka"], "explain": "{vnuk} - {vnučka}"},
+    {"type": "type", "q": "Type the Czech word for “wife”. The word for “husband” is {manžel}.", "answer": ["manželka", "žena"], "explain": "{manžel} - {manželka}"},
+    {"type": "type", "q": "Type a Czech word for “uncle”.", "answer": ["strýc", "strejda", "strýček", "strejček"], "explain": "{strýc} in writing, {strejda} in speech."},
+    {"type": "type", "q": "Translate into Czech: This is my brother.", "answer": ["To je můj bratr", "To je můj brácha", "Tohle je můj bratr", "Tohle je můj brácha", "Toto je můj bratr"], "explain": "{To je můj bratr.}"},
+    {"type": "type", "q": "Translate into Czech: This is our grandmother.", "answer": ["To je naše babička", "Tohle je naše babička", "Toto je naše babička"], "explain": "{babička} is feminine: {To je naše babička.}"}
+  ]
+}

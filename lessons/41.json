@@ -1,0 +1,375 @@
+{
+  "title": "Hard, soft and neutral consonants",
+  "topic": "Letters and grammar",
+  "intro": "{Dobrý den!} Today we come back to consonants. In the first two weeks you learned how to say them. Now you will learn to use them as a grammar tool. Every Czech consonant is <b>hard</b>, <b>soft</b> or <b>neutral</b>. This small label decides two things: which endings a noun takes, and whether you write {i} or {y}. The next lessons are built on it, so it is worth learning the three lists by heart.",
+  "goals": [
+    "Know the three groups: hard, soft and neutral",
+    "Use the hook as a quick way to recognise soft consonants",
+    "Look at the last letter of a noun and say if it is hard or soft",
+    "Choose between {i} and {y} after hard and soft consonants"
+  ],
+  "sections": [
+    {
+      "h": "The three groups",
+      "html": "<table><thead><tr><th>Group</th><th>Czech name</th><th>Letters</th></tr></thead><tbody><tr><td>Hard</td><td>{tvrdé souhlásky}</td><td>{h}, {ch}, {k}, {r}, {d}, {t}, {n}</td></tr><tr><td>Soft</td><td>{měkké souhlásky}</td><td>{ž}, {š}, {č}, {ř}, {c}, {j}, {ď}, {ť}, {ň}</td></tr><tr><td>Neutral</td><td>{obojetné souhlásky}</td><td>{b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}</td></tr></tbody></table><p>The word {souhláska} means consonant. You know {tvrdý}, hard, and {měkký}, soft, from food: {tvrdý chleba} is hard bread and {měkký chleba} is soft bread. Letters use the same two words.</p><p>The letter {g} belongs to the hard group too. It is rare and appears mostly in words from other languages, so it is often left out of the list.</p><div class=\"tip\">Remember that {ch} is one letter in Czech. It is hard, just like {h}.</div>"
+    },
+    {
+      "h": "How to remember them",
+      "html": "<ul><li><b>Soft: look for the hook.</b> Every consonant with a hook is soft: {ž}, {š}, {č}, {ř}, {ď}, {ť}, {ň}. Then add two letters without a hook: {c} and {j}.</li><li><b>Hard: learn seven letters.</b> Say them in the order Czech children use: {h}, {ch}, {k}, {r}, {d}, {t}, {n}.</li><li><b>Neutral: all the others.</b> They go in alphabetical order: {b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}.</li></ul><p>Be careful with pairs that look similar. The hook makes a hard or neutral letter soft. {c} is soft already:</p><table><thead><tr><th>Without a hook</th><th>With a hook</th></tr></thead><tbody><tr><td>{r} is hard</td><td>{ř} is soft</td></tr><tr><td>{d} is hard</td><td>{ď} is soft</td></tr><tr><td>{t} is hard</td><td>{ť} is soft</td></tr><tr><td>{n} is hard</td><td>{ň} is soft</td></tr><tr><td>{s} is neutral</td><td>{š} is soft</td></tr><tr><td>{z} is neutral</td><td>{ž} is soft</td></tr><tr><td>{c} is soft</td><td>{č} is soft</td></tr></tbody></table><div class=\"tip\">The most common mistake is {c}. It has no hook, but it is <b>soft</b>. The same is true for {j}.</div>"
+    },
+    {
+      "h": "Reason 1: the last letter of a noun",
+      "html": "<p>Czech nouns change their endings, and nouns with a hard ending take different endings from nouns with a soft ending. So when a noun ends in a consonant, look at the <b>last letter</b>. It tells you which group the noun belongs to.</p><table><thead><tr><th>Last letter</th><th>Examples</th></tr></thead><tbody><tr><td>hard</td><td>{hrách} peas, {vlak} train, {cukr} sugar, {hrad} castle, {salát} salad, {telefon} telephone</td></tr><tr><td>soft</td><td>{nůž} knife, {koš} basket, bin, {klíč} key, {talíř} plate, {hrnec} pot, {čaj} tea, {loď} boat, {labuť} swan, {kůň} horse</td></tr><tr><td>neutral</td><td>{chléb} bread, {mobil} mobile phone, {dům} house, {sirup} syrup, {pes} dog, {lev} lion, {obraz} picture</td></tr></tbody></table><p>Nouns with a neutral last letter have no group of their own. They join the hard group or the soft group. Most of them, like all the examples here, behave like hard nouns.</p><p>Nouns that end in a vowel, such as {káva} or {pivo}, have their own groups. You will learn all these groups step by step in the next lessons. Today it is enough to recognise the last letter.</p><div class=\"tip\">Compare two words from the kitchen: {hrnek}, a mug, ends in {k} and is hard. {hrnec}, a pot, ends in {c} and is soft. One letter makes the difference.</div>"
+    },
+    {
+      "h": "Reason 2: i or y?",
+      "html": "<p>The letters {i} and {y} sound the same, and so do the long {í} and {ý}. The consonant before them tells you which one to write. This is why Czechs call them {měkké i}, soft i, and {tvrdé y}, hard y.</p><table><thead><tr><th>Before it</th><th>Write</th><th>Examples</th></tr></thead><tbody><tr><td>a hard consonant</td><td>{y}, {ý}</td><td>{ryba} fish, {rýže} rice, {chyba} mistake, {kyselý} sour, {týden} week, {dýně} pumpkin</td></tr><tr><td>a soft consonant</td><td>{i}, {í}</td><td>{židle} chair, {široký} wide, {číslo} number, {říjen} October, {cibule} onion, {jídlo} food</td></tr><tr><td>a neutral consonant</td><td>{i} or {y}</td><td>{pivo} beer, {zima} winter, {silný} strong, but {sýr} cheese, {jazyk} language, {syrový} raw</td></tr></tbody></table><p>With neutral consonants there is no quick rule. Learn the spelling together with the word.</p><p>This also explains the adjectives you know. In {sladký}, {dobrý}, {studený} and {drahý} the ending <b>-ý</b> comes after a hard consonant, so it is always written with {ý}.</p><div class=\"tip\"><b>Two things to know.</b> First, words from other languages can break the rule: {kino} cinema, {historie} history, {cyklista} cyclist. Second, you will see {di}, {ti} and {ni} in Czech words, but there the consonant <b>sounds soft</b>: {divadlo} theatre, {ticho} silence, {nic} nothing. Hard {dy}, {ty}, {ny} are written with {y}: {týden}.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p>The question {Jak se píše…?} means “How do you write…?” It is very useful in every lesson.</p><p><b>At a Czech lesson</b></p><p>- {Jak se píše ryba? Měkké i, nebo tvrdé y?}<br>- {Tvrdé y. R je tvrdá souhláska.}<br>- {A jídlo?}<br>- {Měkké í. J je měkká souhláska.}</p><p>In English: How do you write fish? Soft i or hard y? Hard y. R is a hard consonant. And food? Soft {í}. J is a soft consonant.</p><p><b>One more question</b></p><p>- {Jak se píše sýr?}<br>- {Tvrdé ý. Ale pozor, S je obojetná souhláska.}<br>- {Aha. Děkuji!}</p><p>In English: How do you write cheese? Hard {ý}. But careful, S is a neutral consonant. I see. Thank you! The word {pozor} means “careful” or “attention”.</p>"
+    }
+  ],
+  "vocab": [
+    [
+      "souhláska",
+      "consonant",
+      "feminine - {ta}"
+    ],
+    [
+      "tvrdý",
+      "hard",
+      "{tvrdá souhláska}"
+    ],
+    [
+      "měkký",
+      "soft",
+      "{měkká souhláska}"
+    ],
+    [
+      "obojetný",
+      "neutral, two-sided",
+      "{obojetná souhláska}"
+    ],
+    [
+      "Jak se píše…?",
+      "How do you write…?",
+      ""
+    ],
+    [
+      "pozor",
+      "careful, attention",
+      ""
+    ],
+    [
+      "hrad",
+      "castle",
+      "ends in hard {d}"
+    ],
+    [
+      "vlak",
+      "train",
+      "ends in hard {k}"
+    ],
+    [
+      "cukr",
+      "sugar",
+      "ends in hard {r}"
+    ],
+    [
+      "salát",
+      "salad",
+      "ends in hard {t}"
+    ],
+    [
+      "klíč",
+      "key",
+      "ends in soft {č}"
+    ],
+    [
+      "koš",
+      "basket, bin",
+      "ends in soft {š}"
+    ],
+    [
+      "talíř",
+      "plate",
+      "ends in soft {ř}"
+    ],
+    [
+      "hrnec",
+      "pot",
+      "ends in soft {c}"
+    ],
+    [
+      "čaj",
+      "tea",
+      "ends in soft {j}"
+    ],
+    [
+      "obraz",
+      "picture",
+      "ends in neutral {z}"
+    ],
+    [
+      "mobil",
+      "mobile phone",
+      "ends in neutral {l}"
+    ],
+    [
+      "ryba",
+      "fish",
+      "hard {r}, so {y}"
+    ],
+    [
+      "chyba",
+      "mistake",
+      "hard {ch}, so {y}"
+    ],
+    [
+      "týden",
+      "week",
+      "hard {t}, so {ý}"
+    ],
+    [
+      "židle",
+      "chair",
+      "soft {ž}, so {i}"
+    ],
+    [
+      "cibule",
+      "onion",
+      "soft {c}, so {i}"
+    ],
+    [
+      "jídlo",
+      "food",
+      "soft {j}, so {í}"
+    ]
+  ],
+  "summary": "<ul><li>Hard: {h}, {ch}, {k}, {r}, {d}, {t}, {n}, and also {g}.</li><li>Soft: {ž}, {š}, {č}, {ř}, {c}, {j}, {ď}, {ť}, {ň}. All the letters with a hook, plus {c} and {j}.</li><li>Neutral: {b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}.</li><li>The last letter of a noun shows its group: {hrad} is hard, {čaj} is soft.</li><li>After hard consonants write {y} or {ý}: {ryba}. After soft consonants write {i} or {í}: {židle}.</li><li>After neutral consonants both are possible: {pivo}, but {sýr}.</li></ul>",
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "Which group do these letters belong to: {h}, {k}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "The hard group is {h}, {ch}, {k}, {r}, {d}, {t}, {n}."
+    },
+    {
+      "type": "choice",
+      "q": "Which group do these letters belong to: {ž}, {š}, {č}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "Every consonant with a hook is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Which group do these letters belong to: {b}, {m}, {p}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "The neutral group is {b}, {f}, {l}, {m}, {p}, {s}, {v}, {z}."
+    },
+    {
+      "type": "choice",
+      "q": "Which group does this letter belong to: {ch}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "{ch} is one letter and it is hard, like {h}."
+    },
+    {
+      "type": "choice",
+      "q": "Which group does this letter belong to: {c}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{c} has no hook, but it is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Which group does this letter belong to: {r}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "{r} without a hook is hard."
+    },
+    {
+      "type": "choice",
+      "q": "Which group does this letter belong to: {ř}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{ř} with a hook is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Which group do these letters belong to: {d}, {t}, {n}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "Without a hook, these three are hard."
+    },
+    {
+      "type": "choice",
+      "q": "Which group do these letters belong to: {ď}, {ť}, {ň}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "With a hook, these three are soft."
+    },
+    {
+      "type": "choice",
+      "q": "Which group does this letter belong to: {j}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{j} has no hook, but it is soft, like {c}."
+    },
+    {
+      "type": "choice",
+      "q": "Which group do these letters belong to: {f}, {l}, {s}, {v}, {z}?",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "All five are neutral."
+    },
+    {
+      "type": "choice",
+      "q": "Look at the last letter. The noun {hrnec}, a pot, ends in a consonant that is…",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "The last letter is {c}, and {c} is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Look at the last letter. The noun {hrad}, a castle, ends in a consonant that is…",
+      "options": [
+        "hard",
+        "soft",
+        "neutral"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "The last letter is {d}, and {d} is hard."
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "hrnek",
+      "options": [
+        "{hrnec}",
+        "{hrnek}",
+        "{hrad}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "What do you write after a soft consonant in Czech words?",
+      "options": [
+        "{i} or {í}",
+        "{y} or {ý}",
+        "both are possible"
+      ],
+      "answer": 0,
+      "explain": "For example {židle}, {číslo}, {jídlo}."
+    },
+    {
+      "type": "choice",
+      "q": "Choose the correct spelling of “mistake”.",
+      "options": [
+        "{chiba}",
+        "{chyba}"
+      ],
+      "answer": 1,
+      "explain": "{ch} is hard, so we write {y}: {chyba}."
+    },
+    {
+      "type": "choice",
+      "q": "Choose the correct spelling of “onion”.",
+      "options": [
+        "{cibule}",
+        "{cybule}"
+      ],
+      "answer": 0,
+      "explain": "{c} is soft, so we write {i}: {cibule}."
+    },
+    {
+      "type": "type",
+      "q": "Write the whole word with {i} or {y}: <b lang=\"cs\">r___ba</b> (fish)",
+      "answer": [
+        "ryba"
+      ],
+      "explain": "{r} is hard, so {y}: {ryba}."
+    },
+    {
+      "type": "type",
+      "q": "Write the whole word with {i} or {y}: <b lang=\"cs\">ž___dle</b> (chair)",
+      "answer": [
+        "židle"
+      ],
+      "explain": "{ž} is soft, so {i}: {židle}."
+    },
+    {
+      "type": "type",
+      "q": "Write the whole word with {í} or {ý}: <b lang=\"cs\">t___den</b> (week)",
+      "answer": [
+        "týden"
+      ],
+      "explain": "{t} is hard here, so {ý}: {týden}."
+    }
+  ]
+}

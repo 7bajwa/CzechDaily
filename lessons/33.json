@@ -1,0 +1,83 @@
+{
+  "title": "Sentence: věta",
+  "topic": "Building sentences",
+  "intro": "{Dobrý den!} Today we will talk about Czech sentences and how to make them. First you will learn the words that teachers and textbooks use all the time: letter, word, verb, sentence, question and answer. Then you will build your own sentence, step by step, from three short words to a longer one: {To je moje nové auto.}",
+  "goals": [
+    "Understand the words {písmeno}, {slovo}, {sloveso} and {věta}",
+    "Name the marks at the end of a sentence: {tečka}, {otazník}, {vykřičník}",
+    "Know the difference between {otázka}, a question, and {odpověď}, an answer",
+    "Build a simple sentence and make it longer: {To je auto.} {To je moje nové auto.}"
+  ],
+  "sections": [
+    {
+      "h": "Letters and words",
+      "html": "<ul><li>{písmeno} - a letter of the alphabet</li><li>{velké písmeno} - a big letter, a capital letter, for example <b>M</b></li><li>{malé písmeno} - a small letter, for example <b>m</b></li><li>{slovo} - a word</li><li>{sloveso} - a verb</li></ul><p>All three nouns, {písmeno}, {slovo} and {sloveso}, end in <b>-o</b>, so they are neuter. That is why we say {velké písmeno} and {malé písmeno}, with <b>-é</b>.</p><p>{sloveso} is a special kind of {slovo}: it says what somebody does or is. Some examples are {být}, to be, {mít}, to have, {dělat}, to do, {koupit}, to buy, and {pít}, to drink.</p><div class=\"tip\">{písmeno} is only a letter of the alphabet. A letter that you send by post is a different word: {dopis}.</div>"
+    },
+    {
+      "h": "Sentence, question, answer",
+      "html": "<ul><li>{věta} - a sentence</li><li>{otázka} - a question</li><li>{odpověď} - an answer</li></ul><p>These three words are feminine: {ta věta}, {ta otázka}, {ta odpověď}. A question is a special type of sentence, and when you have a question, you also need an answer:</p><ul><li>{otázka}: {Je to auto?} - Is it a car?</li><li>{odpověď}: {Ano, to je auto.} - Yes, it is a car.</li></ul><div class=\"tip\"><b>Pronunciation:</b> {věta} sounds like “VYEH-ta”, because <b>ě</b> after <b>v</b> adds a little “y”. In {otázka} the <b>z</b> sounds like “s”: “O-tahs-ka”. In {odpověď} the first <b>d</b> sounds like “t”, and the last letter sounds like a soft “t”: “OT-po-vyet”, with a tiny “y” at the end.</div>"
+    },
+    {
+      "h": "The beginning and the end",
+      "html": "<p>Every sentence starts with {velké písmeno}, a big letter. At the end there is one of three marks:</p><table><thead><tr><th>Mark</th><th>Czech</th><th>English</th><th>Example</th></tr></thead><tbody><tr><td><b>.</b></td><td>{tečka}</td><td>dot, full stop</td><td>{To je auto.}</td></tr><tr><td><b>?</b></td><td>{otazník}</td><td>question mark</td><td>{Je to auto?}</td></tr><tr><td><b>!</b></td><td>{vykřičník}</td><td>exclamation mark</td><td>{To je krásné auto!}</td></tr></tbody></table><p>{otázka} and {otazník} look similar, but {otázka} is the whole question and {otazník} is only the mark at the end.</p><p>{vykřičník} is a long word, so take it slowly, in three parts: {vy}, {křič}, {ník}. The stress is on the first part.</p><p>Big letters are also used at the start of names: names of people, places, animals and organisations. In the next lesson you will learn more about that.</p>"
+    },
+    {
+      "h": "A simple sentence",
+      "html": "<p>Here is a very simple Czech sentence:</p><ul><li>{To je auto.} - It is a car.</li></ul><p>It starts with a big <b>T</b> and ends with {tečka}. It has three words:</p><ul><li>{to} - it, this or that</li><li>{je} - is. This is the {sloveso}, the most important word in the sentence.</li><li>{auto} - car</li></ul><p>Did you notice what is missing? The English sentence has the little word “a”. Czech has no word for “a” or “the”, so you do not translate it.</p><ul><li>{To je kniha.} - It is a book.</li><li>{To je mobil.} - It is a mobile phone.</li></ul><div class=\"tip\">Do not forget the verb. {To auto} means only “that car”. When you add {je}, you get a whole sentence: {To je auto.}</div>"
+    },
+    {
+      "h": "Make it longer",
+      "html": "<p>A short sentence is a good start, and it is easy to make it longer. Put the words for “my” and “new” before the noun:</p><ul><li>{To je auto.} - {To je moje nové auto.} It is my new car.</li><li>{To je kniha.} - {To je moje nová kniha.} It is my new book.</li><li>{To je mobil.} - {To je můj nový mobil.} It is my new mobile phone.</li></ul><p>In English “my new” is always the same. In Czech both words must have the correct form for the gender of the noun:</p><table><thead><tr><th>Gender</th><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>masculine</td><td>{můj nový mobil}</td><td>my new mobile phone</td></tr><tr><td>feminine</td><td>{moje nová kniha}</td><td>my new book</td></tr><tr><td>neuter</td><td>{moje nové auto}</td><td>my new car</td></tr></tbody></table><div class=\"tip\"><b>Recipe for a sentence:</b> 1. Start with {To je}. 2. Add whose it is: {můj} or {moje}. 3. Add what it is like: {nový}, {nová} or {nové}. 4. Finish with the noun and {tečka}.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In a Czech lesson (formal)</b></p><p>- {Je to slovo, nebo věta?}<br>- {To je věta.}<br>- {Ano, výborně! A je to otázka?}<br>- {Ne, to není otázka. To je odpověď.}</p><p>The word {nebo} means “or”, and {výborně} means “excellent”.</p><p><b>Two friends (informal)</b></p><p>- {Je to tvoje kniha?}<br>- {Ano, to je moje nová kniha.}<br>- {Je krásná! A to je tvůj mobil?}<br>- {Ne, to není můj mobil.}</p>"
+    }
+  ],
+  "vocab": [
+    ["písmeno", "letter (of the alphabet)", "neuter - {to}"],
+    ["velké písmeno", "big letter, capital letter", ""],
+    ["malé písmeno", "small letter", ""],
+    ["slovo", "word", "neuter - {to}"],
+    ["sloveso", "verb", "neuter - {to}"],
+    ["věta", "sentence", "feminine - {ta}"],
+    ["otázka", "question", "feminine - {ta}"],
+    ["odpověď", "answer", "feminine - {ta}"],
+    ["tečka", "dot, full stop", "feminine - {ta}"],
+    ["otazník", "question mark", "masculine - {ten}"],
+    ["vykřičník", "exclamation mark", "masculine - {ten}"],
+    ["dopis", "letter (sent by post)", "masculine - {ten}"],
+    ["to je", "it is, this is, that is", ""],
+    ["být", "to be", "verb"],
+    ["mít", "to have", "verb"],
+    ["dělat", "to do", "verb"],
+    ["koupit", "to buy", "verb"],
+    ["pít", "to drink", "verb"],
+    ["nebo", "or", ""],
+    ["auto", "car", "neuter - {to}"],
+    ["kniha", "book", "feminine - {ta}"],
+    ["mobil", "mobile phone", "masculine - {ten}"]
+  ],
+  "summary": "<ul><li>{písmeno} is a letter, {slovo} is a word, {sloveso} is a verb and {věta} is a sentence.</li><li>{otázka} is a question and {odpověď} is an answer.</li><li>A sentence starts with {velké písmeno} and ends with {tečka}, {otazník} or {vykřičník}.</li><li>Czech has no words for “a” and “the”: {To je auto.}</li><li>Every sentence here needs its verb: {je}.</li><li>Longer sentences: {To je můj nový mobil.} {To je moje nová kniha.} {To je moje nové auto.}</li></ul>",
+  "exercises": [
+    {"type": "match", "q": "Match the word with its meaning.", "pairs": [["písmeno", "letter"], ["slovo", "word"], ["sloveso", "verb"], ["věta", "sentence"], ["otázka", "question"], ["odpověď", "answer"]]},
+    {"type": "choice", "q": "What does {velké písmeno} mean?", "options": ["big letter", "small letter", "long word"], "answer": 0},
+    {"type": "choice", "q": "What does {sloveso} mean?", "options": ["word", "verb", "sentence"], "answer": 1, "explain": "{slovo} is a word, {sloveso} is a verb."},
+    {"type": "match", "q": "Match the mark with its name.", "pairs": [["tečka", ". (dot)"], ["otazník", "? (question mark)"], ["vykřičník", "! (exclamation mark)"], ["malé písmeno", "m (small letter)"], ["velké písmeno", "M (big letter)"]]},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "otazník", "options": ["{otázka}", "{otazník}", "{vykřičník}"], "answer": 1},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "odpověď", "options": ["{odpověď}", "{otázka}", "{věta}"], "answer": 0},
+    {"type": "choice", "q": "What is the Czech word for “small letter”?", "options": ["{malé písmeno}", "{velké písmeno}", "{malé slovo}"], "answer": 0},
+    {"type": "choice", "q": "What is the Czech name of the mark at the end of this sentence? <b lang=\"cs\">Je to auto?</b>", "options": ["{tečka}", "{otazník}", "{vykřičník}"], "answer": 1},
+    {"type": "choice", "q": "What is the Czech name of the mark at the end of this sentence? <b lang=\"cs\">To je auto.</b>", "options": ["{tečka}", "{otazník}", "{vykřičník}"], "answer": 0},
+    {"type": "choice", "q": "Which word is the verb in this sentence? <b lang=\"cs\">To je kniha.</b>", "options": ["{to}", "{je}", "{kniha}"], "answer": 1, "shuffle": false, "explain": "{je} means “is”. It is a form of {být}, to be."},
+    {"type": "choice", "q": "What is wrong here? <b lang=\"cs\">to je mobil.</b>", "options": ["The first letter must be big.", "The word for “a” is missing.", "The verb is missing."], "answer": 0, "explain": "A sentence starts with {velké písmeno}: {To je mobil.}"},
+    {"type": "type", "q": "Type the Czech word for “sentence”.", "answer": ["věta"], "explain": "{věta}"},
+    {"type": "type", "q": "Type the Czech word for “question”.", "answer": ["otázka"], "explain": "{otázka}"},
+    {"type": "type", "q": "Translate into Czech: It is a book.", "answer": ["To je kniha", "Je to kniha"], "explain": "There is no word for “a”: {To je kniha.}"},
+    {"type": "choice", "q": "Complete with “my new”: <b lang=\"cs\">To je ___ auto.</b>", "options": ["{můj nový}", "{moje nová}", "{moje nové}"], "answer": 2, "shuffle": false, "explain": "{auto} is neuter: {To je moje nové auto.}"},
+    {"type": "choice", "q": "Complete with “my new”: <b lang=\"cs\">To je ___ mobil.</b>", "options": ["{můj nový}", "{moje nová}", "{moje nové}"], "answer": 0, "shuffle": false, "explain": "{mobil} is masculine: {To je můj nový mobil.}"},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "To je moje nová kniha.", "options": ["{To je moje nové auto.}", "{To je moje nová kniha.}", "{To je můj nový mobil.}"], "answer": 1},
+    {"type": "type", "q": "Put the words in the right order to say “It is my new car.”: <b lang=\"cs\">nové, je, auto, to, moje</b>", "answer": ["To je moje nové auto", "Je to moje nové auto"], "explain": "{To je moje nové auto.}"},
+    {"type": "type", "q": "Translate into Czech: It is my new mobile phone.", "answer": ["To je můj nový mobil", "Je to můj nový mobil"], "explain": "{To je můj nový mobil.}"}
+  ]
+}

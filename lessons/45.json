@@ -1,0 +1,374 @@
+{
+  "title": "Women in the family: singular and plural",
+  "topic": "Nouns and plural",
+  "intro": "{Dobrý den!} Do you remember the lesson about the family? Today we come back to the women: mothers, sisters, aunts and grandmothers. You will learn how to talk about <b>more than one</b> of them. You already know the feminine groups, so most of this lesson will be easy: nearly all the words follow the pattern {žena} - {ženy}.",
+  "goals": [
+    "Repeat the Czech words for women in the family",
+    "Make their plural: {sestra} - {sestry}, {dcera} - {dcery}",
+    "Learn the three words that are different: {neteř}, {švagrová} and {tchyně}",
+    "Say how many you have: {Mám dvě sestry.}"
+  ],
+  "sections": [
+    {
+      "h": "The easy ones: -a changes to -y",
+      "html": "<p>All these words end in <b>-a</b>. They belong to the group {žena}, so the plural ends in <b>-y</b>.</p><table><thead><tr><th>One</th><th>More than one</th><th>English</th></tr></thead><tbody><tr><td>{žena}</td><td>{ženy}</td><td>woman, women</td></tr><tr><td>{matka}</td><td>{matky}</td><td>mother, mothers</td></tr><tr><td>{máma}</td><td>{mámy}</td><td>mum, mums</td></tr><tr><td>{maminka}</td><td>{maminky}</td><td>mum or mummy, mums</td></tr><tr><td>{dcera}</td><td>{dcery}</td><td>daughter, daughters</td></tr><tr><td>{sestra}</td><td>{sestry}</td><td>sister, sisters</td></tr><tr><td>{ségra}</td><td>{ségry}</td><td>sis, sisters (informal)</td></tr><tr><td>{manželka}</td><td>{manželky}</td><td>wife, wives</td></tr><tr><td>{teta}</td><td>{tety}</td><td>aunt, aunts</td></tr><tr><td>{babička}</td><td>{babičky}</td><td>grandmother, grandmothers</td></tr><tr><td>{vnučka}</td><td>{vnučky}</td><td>granddaughter, granddaughters</td></tr><tr><td>{snacha}</td><td>{snachy}</td><td>daughter-in-law, daughters-in-law</td></tr></tbody></table><p>{matka} is the neutral word, for example in documents. In the family people say {máma} or {maminka}. In the same way {sestra} is the standard word, while {ségra} is only for informal speech.</p><div class=\"tip\">{dcera} is written with d at the beginning, but most people say simply “tseh-ra”. The ending -y is short: {dcery} sounds like “tseh-rih”.</div>"
+    },
+    {
+      "h": "Three words that are different",
+      "html": "<p>Three women in the family do not end in -a, so they have a different plural.</p><table><thead><tr><th>One</th><th>More than one</th><th>English</th></tr></thead><tbody><tr><td>{neteř}</td><td>{neteře}</td><td>niece, nieces</td></tr><tr><td>{švagrová}</td><td>{švagrové}</td><td>sister-in-law, sisters-in-law</td></tr><tr><td>{tchyně}</td><td>{tchyně}</td><td>mother-in-law, mothers-in-law</td></tr></tbody></table><ul><li>{neteř} ends in a consonant and is like {píseň} or {postel}: add <b>-e</b>.</li><li>{švagrová} ends in a long <b>-á</b>, like the adjective {nová}. The long -á changes to a long <b>-é</b>.</li><li>{tchyně} ends in <b>-ě</b> and is like {růže}: <b>nothing changes</b>.</li></ul><div class=\"tip\">{tchyně} starts with t and then the Czech sound <b>ch</b>, as in the Scottish word “loch”. Say “t-khih-nyeh”. You may also see the spelling {tchýně} with a long ý. Both are correct.</div>"
+    },
+    {
+      "h": "Counting: one, two, three, four",
+      "html": "<p>With one woman use {jedna}. With two use {dvě}, never {dva}, because {dva} is for masculine nouns. The numbers {tři} and {čtyři} are the same for all genders.</p><ul><li>{jedna sestra} - one sister</li><li>{dvě sestry} - two sisters</li><li>{tři dcery} - three daughters</li><li>{čtyři tety} - four aunts</li><li>{dvě neteře} - two nieces</li><li>{dvě švagrové} - two sisters-in-law</li><li>{jedna tchyně}, {dvě tchyně} - one mother-in-law, two mothers-in-law</li></ul><div class=\"tip\">After five and higher numbers Czech uses another form of the noun. You will learn it later, so today we stop at four.</div>"
+    },
+    {
+      "h": "Sentences about your family",
+      "html": "<p>For one person say {To je}, and for more people say {To jsou}. The words {moje}, {tvoje}, {naše} and {vaše} stay the same here:</p><ul><li>{To je moje sestra.} - This is my sister.</li><li>{To jsou moje sestry.} - These are my sisters.</li><li>{To je naše babička.} - This is our grandmother.</li><li>{To jsou naše babičky.} - These are our grandmothers.</li></ul><p>To say “I have”, use {mám}. To ask a friend “do you have”, use {máš}. The plural forms of the women in this lesson stay the same after these verbs:</p><ul><li>{Mám dvě sestry.} - I have two sisters.</li><li>{Mám tři dcery.} - I have three daughters.</li><li>{Máš sestry?} - Do you have any sisters?</li></ul>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>Two friends</b></p><p>- {Máš sestry?}<br>- {Ano, mám dvě sestry. A ty?}<br>- {Já mám tři sestry!}</p><p>Do you have any sisters? Yes, I have two sisters. And you? I have three sisters!</p><p><b>Looking at a family photo</b></p><p>- {Kdo je to?}<br>- {To je moje teta Jana.}<br>- {A to jsou tvoje sestry?}<br>- {Ne, to jsou moje neteře, Eva a Marie.}</p><p>Who is this? This is my aunt Jana. And are these your sisters? No, these are my nieces, Eva and Marie.</p>"
+    }
+  ],
+  "vocab": [
+    [
+      "žena",
+      "woman",
+      "plural {ženy}"
+    ],
+    [
+      "matka",
+      "mother",
+      "plural {matky}"
+    ],
+    [
+      "máma",
+      "mum",
+      "plural {mámy}"
+    ],
+    [
+      "maminka",
+      "mum",
+      "plural {maminky}"
+    ],
+    [
+      "dcera",
+      "daughter",
+      "plural {dcery}"
+    ],
+    [
+      "sestra",
+      "sister",
+      "plural {sestry}"
+    ],
+    [
+      "ségra",
+      "sis (informal)",
+      "plural {ségry}"
+    ],
+    [
+      "manželka",
+      "wife",
+      "plural {manželky}"
+    ],
+    [
+      "teta",
+      "aunt",
+      "plural {tety}"
+    ],
+    [
+      "babička",
+      "grandmother",
+      "plural {babičky}"
+    ],
+    [
+      "vnučka",
+      "granddaughter",
+      "plural {vnučky}"
+    ],
+    [
+      "snacha",
+      "daughter-in-law",
+      "plural {snachy}"
+    ],
+    [
+      "neteř",
+      "niece",
+      "plural {neteře}"
+    ],
+    [
+      "švagrová",
+      "sister-in-law",
+      "plural {švagrové}"
+    ],
+    [
+      "tchyně",
+      "mother-in-law",
+      "plural {tchyně}"
+    ],
+    [
+      "jedna",
+      "one",
+      "with feminine nouns"
+    ],
+    [
+      "dvě",
+      "two",
+      "with feminine and neuter nouns"
+    ],
+    [
+      "tři",
+      "three",
+      "the same for all genders"
+    ],
+    [
+      "čtyři",
+      "four",
+      "the same for all genders"
+    ],
+    [
+      "to jsou",
+      "these are, they are",
+      "singular {to je}"
+    ],
+    [
+      "mám",
+      "I have",
+      ""
+    ],
+    [
+      "máš",
+      "you have (informal)",
+      ""
+    ]
+  ],
+  "summary": "<ul><li>Most women in the family are like {žena}: {sestra} - {sestry}, {teta} - {tety}, {babička} - {babičky}.</li><li>{neteř} - {neteře}: add -e.</li><li>{švagrová} - {švagrové}: long -á changes to long -é.</li><li>{tchyně} - {tchyně}: no change.</li><li>Two women are always {dvě}: {dvě dcery}.</li><li>{To je moje sestra.} but {To jsou moje sestry.}</li><li>{Mám dvě sestry.} - I have two sisters.</li></ul>",
+  "exercises": [
+    {
+      "type": "match",
+      "q": "Match the words for one person.",
+      "pairs": [
+        [
+          "matka",
+          "mother"
+        ],
+        [
+          "dcera",
+          "daughter"
+        ],
+        [
+          "teta",
+          "aunt"
+        ],
+        [
+          "vnučka",
+          "granddaughter"
+        ],
+        [
+          "neteř",
+          "niece"
+        ]
+      ]
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "sestry",
+      "options": [
+        "{sestra}",
+        "{sestry}",
+        "{dcery}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Translate one word: women",
+      "options": [
+        "{žena}",
+        "{ženy}",
+        "{tety}",
+        "{matky}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Translate one word: daughters",
+      "options": [
+        "{dcera}",
+        "{sestry}",
+        "{dcery}",
+        "{vnučky}"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Translate one word: wife",
+      "options": [
+        "{manželka}",
+        "{manželky}",
+        "{máma}",
+        "{teta}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Translate one word: grandmothers",
+      "options": [
+        "{babička}",
+        "{vnučky}",
+        "{matky}",
+        "{babičky}"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Translate one word: nieces",
+      "options": [
+        "{neteře}",
+        "{neteř}",
+        "{neteřy}"
+      ],
+      "answer": 0,
+      "explain": "{neteř} is like {píseň}: the plural ends in -e."
+    },
+    {
+      "type": "match",
+      "q": "Match the words for more than one person.",
+      "pairs": [
+        [
+          "mámy",
+          "mums"
+        ],
+        [
+          "manželky",
+          "wives"
+        ],
+        [
+          "tety",
+          "aunts"
+        ],
+        [
+          "vnučky",
+          "granddaughters"
+        ],
+        [
+          "švagrové",
+          "sisters-in-law"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "q": "What is the plural of {švagrová}, sister-in-law?",
+      "options": [
+        "{švagrovy}",
+        "{švagrové}",
+        "{švagrová}"
+      ],
+      "answer": 1,
+      "explain": "The long -á changes to a long -é."
+    },
+    {
+      "type": "choice",
+      "q": "Which word is the same in the singular and in the plural: {neteř}, {tchyně} or {sestra}?",
+      "options": [
+        "{neteř}",
+        "{tchyně}",
+        "{sestra}"
+      ],
+      "answer": 1,
+      "explain": "{jedna tchyně}, {dvě tchyně}."
+    },
+    {
+      "type": "choice",
+      "q": "Complete with “two”: <b lang=\"cs\">___ sestry</b>",
+      "options": [
+        "{dva}",
+        "{dvě}"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{sestra} is feminine, so use {dvě}."
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "To jsou moje dcery.",
+      "options": [
+        "{To je moje dcera.}",
+        "{To jsou moje dcery.}",
+        "{To jsou moje sestry.}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "type",
+      "q": "Write the plural of {matka}, mother.",
+      "answer": [
+        "matky"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Write the plural of {teta}, aunt.",
+      "answer": [
+        "tety"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Write the plural of {neteř}, niece.",
+      "answer": [
+        "neteře"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Complete with the right form of {vnučka}: <b lang=\"cs\">tři ___</b>",
+      "answer": [
+        "vnučky"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: two daughters",
+      "answer": [
+        "dvě dcery"
+      ]
+    },
+    {
+      "type": "choice",
+      "q": "Translate: These are our grandmothers.",
+      "options": [
+        "{To jsou naše babičky.}",
+        "{To je naše babička.}",
+        "{To jsou vaše babičky.}"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: I have two sisters.",
+      "answer": [
+        "Mám dvě sestry",
+        "Já mám dvě sestry",
+        "Mám dvě ségry"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: These are my aunts.",
+      "answer": [
+        "To jsou moje tety",
+        "Tohle jsou moje tety",
+        "Toto jsou moje tety",
+        "To jsou mé tety"
+      ]
+    }
+  ]
+}

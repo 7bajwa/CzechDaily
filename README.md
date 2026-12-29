@@ -24,8 +24,8 @@ Then open http://localhost:8765.
 ## Adding a new day
 
 1. Save the email as `emails/NN.pdf` (kept local, not committed).
-2. Add an entry `"NN"` to `data/old.json` with title, text, `videos` (YouTube IDs), `exerciseVideos`, `forms` and `links`. This alone makes the old-version page appear.
-3. Download the material and transcribe the videos (needs `yt-dlp`, `ffmpeg`, `faster-whisper`; raw files go to `sources/NN/`, which is not committed):
+2. Add an entry `"NN"` to `data/old.json` with title, text, `videos` (YouTube IDs), `exerciseVideos`, `forms` and `links` (a Canva slide deck in `links` is shown on the page). This alone makes the old-version page appear.
+3. Download the material and transcribe the videos (needs `yt-dlp`, `ffmpeg`, `faster-whisper`; raw files go to `sources/NN/`, which is not committed). Canva decks are saved as `slidesN.txt` plus their recordings:
    ```
    python tools/fetch.py NN
    python tools/transcribe.py NN

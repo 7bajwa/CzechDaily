@@ -1,0 +1,107 @@
+{
+  "title": "Food: jídlo",
+  "topic": "Food and drink",
+  "intro": "{Dobrý den!} Today we start a tasty topic: food, in Czech {jídlo}. You will meet vegetables, fruit, bread and pastry, and a few basic foods from the kitchen. There are many words, so do not try to learn them all in one day. Listen, repeat aloud, and always say the noun together with {ten}, {ta} or {to}, because gender is important here too.",
+  "goals": [
+    "Name common vegetables: {brambora}, {mrkev}, {rajče}",
+    "Name common fruit: {jablko}, {hruška}, {pomeranč}",
+    "Recognise Czech bread and pastry: {rohlík}, {houska}, {koláč}",
+    "Know the gender of basic foods and add an adjective: {čerstvý chléb}, {horká polévka}, {zelené jablko}"
+  ],
+  "sections": [
+    {
+      "h": "Vegetables: {zelenina}",
+      "html": "<p>The Czech word for vegetables is {zelenina}. It comes from {zelený}, green. It is feminine and singular: {ta zelenina}.</p><p><b>Feminine vegetables</b>, {ta}:</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{brambora}</td><td>potato</td></tr><tr><td>{brokolice}</td><td>broccoli</td></tr><tr><td>{cibule}</td><td>onion</td></tr><tr><td>{cuketa}</td><td>zucchini, courgette</td></tr><tr><td>{dýně}</td><td>pumpkin</td></tr><tr><td>{kapusta}</td><td>savoy cabbage</td></tr><tr><td>{kedlubna}</td><td>kohlrabi</td></tr><tr><td>{mrkev}</td><td>carrot</td></tr><tr><td>{okurka}</td><td>cucumber</td></tr><tr><td>{paprika}</td><td>pepper, bell pepper</td></tr><tr><td>{petržel}</td><td>parsley</td></tr><tr><td>{ředkvička}</td><td>radish</td></tr><tr><td>{řepa}</td><td>beet, beetroot</td></tr></tbody></table><p><b>Masculine vegetables</b>, {ten}:</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{celer}</td><td>celery, celeriac</td></tr><tr><td>{česnek}</td><td>garlic</td></tr><tr><td>{chřest}</td><td>asparagus</td></tr><tr><td>{květák}</td><td>cauliflower</td></tr><tr><td>{pórek}</td><td>leek</td></tr><tr><td>{salát}</td><td>lettuce</td></tr><tr><td>{špenát}</td><td>spinach</td></tr></tbody></table><p><b>Neuter vegetables</b>, {to}:</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{rajče}</td><td>tomato</td></tr><tr><td>{zelí}</td><td>cabbage</td></tr></tbody></table><ul><li>{zelí} is the smooth, round cabbage. {kapusta} has curly, dark green leaves.</li><li>{salát} means lettuce, but also a salad in a bowl.</li><li>{celer} in a Czech kitchen is usually the round root, and {petržel} can be the white root or the green leaves.</li></ul><div class=\"tip\"><b>Pronunciation:</b> the Czech <b>c</b> is always “ts”, never “k” or “s”: {celer}, {cibule}, {cuketa}. The letter <b>č</b> is “ch” as in “cheese”: {česnek}. The stress is always on the first syllable: {brambora}, {paprika}.</div>"
+    },
+    {
+      "h": "Fruit: {ovoce}",
+      "html": "<p>Fruit is {ovoce}. It ends in -e and it is neuter: {to ovoce}.</p><p><b>Feminine fruit</b>, {ta}:</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{hruška}</td><td>pear</td></tr><tr><td>{švestka}</td><td>plum</td></tr><tr><td>{třešeň}</td><td>cherry (sweet)</td></tr><tr><td>{višeň}</td><td>sour cherry</td></tr><tr><td>{meruňka}</td><td>apricot</td></tr><tr><td>{broskev}</td><td>peach</td></tr><tr><td>{borůvka}</td><td>blueberry</td></tr><tr><td>{malina}</td><td>raspberry</td></tr><tr><td>{ostružina}</td><td>blackberry</td></tr><tr><td>{jahoda}</td><td>strawberry</td></tr><tr><td>{mandarinka}</td><td>tangerine, mandarin</td></tr></tbody></table><p><b>Masculine fruit</b>, {ten}:</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{rybíz}</td><td>currant</td></tr><tr><td>{angrešt}</td><td>gooseberry</td></tr><tr><td>{citron}</td><td>lemon</td></tr><tr><td>{grapefruit}</td><td>grapefruit</td></tr><tr><td>{banán}</td><td>banana</td></tr><tr><td>{pomeranč}</td><td>orange</td></tr></tbody></table><p><b>Neuter fruit</b>, {to}:</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{jablko}</td><td>apple</td></tr><tr><td>{hroznové víno}</td><td>grapes</td></tr></tbody></table><ul><li>Czech has two cherries. {třešeň} is the sweet one and {višeň} is the sour one.</li><li>Currants come in colours: {černý rybíz} is blackcurrant and {červený rybíz} is redcurrant.</li><li>Grapes have two names: {hroznové víno} and {hrozny}. The word {víno} on its own means wine. {hrozny} is a plural word.</li></ul><div class=\"tip\"><b>Pronunciation:</b> in {jablko} the <b>j</b> sounds like “y” in “yes”: “yabl-ko”. In {třešeň} and {ostružina} do not hurry: say each syllable slowly first, then faster. The <b>ň</b> in {meruňka} sounds like “ny” in “canyon”.</div>"
+    },
+    {
+      "h": "Bread and pastry: {pečivo}",
+      "html": "<p>{pečivo} means everything from the bakery: bread rolls and sweet pastry. It is neuter: {to pečivo}.</p><table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{chléb}</td><td>bread</td><td>masculine</td></tr><tr><td>{rohlík}</td><td>a long, thin white roll</td><td>masculine</td></tr><tr><td>{houska}</td><td>a round, plaited roll</td><td>feminine</td></tr><tr><td>{buchta}</td><td>a sweet bun, usually with a filling</td><td>feminine</td></tr><tr><td>{koláč}</td><td>a round, flat cake with fruit, cheese or poppy seeds</td><td>masculine</td></tr><tr><td>{dort}</td><td>a cake</td><td>masculine</td></tr><tr><td>{štrúdl}</td><td>strudel</td><td>masculine</td></tr><tr><td>{perníčky}</td><td>small gingerbread biscuits</td><td>plural</td></tr><tr><td>{zákusky}</td><td>small cakes, desserts</td><td>plural</td></tr></tbody></table><p>The last two words are plural, because you usually see many of them together. One piece is {perníček} or {zákusek}, both masculine. {perníčky} are a traditional Christmas sweet.</p><div class=\"tip\"><b>Spoken Czech:</b> the correct written word for bread is {chléb}, but almost everybody says {chleba}. Both are masculine: {ten chléb}, {ten chleba}. In {chléb} the last <b>b</b> sounds like “p”, and <b>ch</b> is one sound, like the end of the Scottish word “loch”.</div>"
+    },
+    {
+      "h": "Other basic food by gender",
+      "html": "<p>These words are useful every day. The ending often helps you to find the gender.</p><table><thead><tr><th>Masculine, {ten}</th><th>Feminine, {ta}</th><th>Neuter, {to}</th></tr></thead><tbody><tr><td>{cukr} - sugar</td><td>{polévka} - soup</td><td>{maso} - meat</td></tr><tr><td>{sýr} - cheese</td><td>{omáčka} - sauce</td><td>{máslo} - butter</td></tr><tr><td>{chléb} - bread</td><td>{rýže} - rice</td><td>{vejce} - egg</td></tr><tr><td>{dort} - cake</td><td>{brambora} - potato</td><td>{kuře} - chicken</td></tr><tr><td>{česnek} - garlic</td><td>{cibule} - onion</td><td>{jablko} - apple</td></tr></tbody></table><div class=\"tip\"><b>Spoken Czech:</b> at home and in the pub you will also hear {polívka} for {polévka}. In very informal speech, mostly in Bohemia, you may hear {rejže} for {rýže} and {sejr} for {sýr}. Understand these forms, but write {polévka}, {rýže} and {sýr}.</div>"
+    },
+    {
+      "h": "Words to watch",
+      "html": "<p>Most food words follow the simple rules: a consonant is masculine, -a is feminine and -o is neuter. These groups need more attention:</p><ul><li><b>-e or -ě can be feminine:</b> {cibule}, {rýže}, {brokolice}, {dýně}.</li><li><b>-e can also be neuter:</b> {rajče}, {kuře}, {vejce}, {ovoce}.</li><li><b>A consonant can be feminine:</b> {mrkev}, {petržel}, {broskev}, {třešeň}, {višeň}.</li><li><b>Long -í is neuter:</b> {zelí}.</li></ul><div class=\"tip\">Learn these nouns as a pair with the little word in front: {ta mrkev}, {ta cibule}, {to kuře}.</div>"
+    },
+    {
+      "h": "Food with adjectives",
+      "html": "<p>You already know how adjectives work. Look at the gender of the food and choose -ý, -á or -é. Three new adjectives are very useful: {čerstvý} means fresh, {sladký} means sweet, and {ostrý} means sharp or spicy.</p><table><thead><tr><th>Masculine -ý</th><th>Feminine -á</th><th>Neuter -é</th></tr></thead><tbody><tr><td>{čerstvý chléb} - fresh bread</td><td>{zelená okurka} - a green cucumber</td><td>{zelené jablko} - a green apple</td></tr><tr><td>{drahý sýr} - expensive cheese</td><td>{žlutá paprika} - a yellow pepper</td><td>{červené rajče} - a red tomato</td></tr><tr><td>{sladký cukr} - sweet sugar</td><td>{bílá rýže} - white rice</td><td>{čerstvé máslo} - fresh butter</td></tr><tr><td>{ostrý česnek} - sharp garlic</td><td>{ostrá cibule} - a sharp onion</td><td>{sladké pečivo} - sweet pastry</td></tr></tbody></table>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>At the market (formal)</b></p><p>- {Dobrý den. Co je to?}<br>- {Dobrý den. To je kedlubna.}<br>- {A to je kapusta?}<br>- {Ne, to je zelí. Je čerstvé.}<br>- {Děkuji. Na shledanou.}</p><p><b>Breakfast at home (informal)</b></p><p>- {Ten chleba je čerstvý?}<br>- {Ano, je čerstvý. A to je čerstvé máslo.}<br>- {A co je to?}<br>- {To je sladký koláč.}</p>"
+    }
+  ],
+  "vocab": [
+    ["jídlo", "food; meal", "neuter - {to}"],
+    ["zelenina", "vegetables", "feminine - {ta}"],
+    ["brambora", "potato", "feminine - {ta}"],
+    ["cibule", "onion", "feminine - {ta}"],
+    ["česnek", "garlic", "masculine - {ten}"],
+    ["mrkev", "carrot", "feminine - {ta}, although it ends in a consonant"],
+    ["okurka", "cucumber", "feminine - {ta}"],
+    ["paprika", "pepper, bell pepper", "feminine - {ta}"],
+    ["rajče", "tomato", "neuter - {to}"],
+    ["salát", "lettuce; salad", "masculine - {ten}"],
+    ["zelí", "cabbage", "neuter - {to}"],
+    ["květák", "cauliflower", "masculine - {ten}"],
+    ["špenát", "spinach", "masculine - {ten}"],
+    ["ovoce", "fruit", "neuter - {to}"],
+    ["jablko", "apple", "neuter - {to}"],
+    ["hruška", "pear", "feminine - {ta}"],
+    ["švestka", "plum", "feminine - {ta}"],
+    ["třešeň", "cherry", "feminine - {ta}, although it ends in a consonant"],
+    ["meruňka", "apricot", "feminine - {ta}"],
+    ["broskev", "peach", "feminine - {ta}, although it ends in a consonant"],
+    ["jahoda", "strawberry", "feminine - {ta}"],
+    ["malina", "raspberry", "feminine - {ta}"],
+    ["citron", "lemon", "masculine - {ten}"],
+    ["banán", "banana", "masculine - {ten}"],
+    ["pomeranč", "orange", "masculine - {ten}"],
+    ["pečivo", "bread rolls and pastry", "neuter - {to}"],
+    ["chléb", "bread", "masculine - {ten}, spoken Czech: {chleba}"],
+    ["rohlík", "long white roll", "masculine - {ten}"],
+    ["houska", "round plaited roll", "feminine - {ta}"],
+    ["koláč", "round cake with a topping", "masculine - {ten}"],
+    ["dort", "cake", "masculine - {ten}"],
+    ["cukr", "sugar", "masculine - {ten}"],
+    ["sýr", "cheese", "masculine - {ten}"],
+    ["polévka", "soup", "feminine - {ta}, spoken Czech: {polívka}"],
+    ["omáčka", "sauce", "feminine - {ta}"],
+    ["rýže", "rice", "feminine - {ta}"],
+    ["maso", "meat", "neuter - {to}"],
+    ["máslo", "butter", "neuter - {to}"],
+    ["vejce", "egg", "neuter - {to}"],
+    ["kuře", "chicken", "neuter - {to}"],
+    ["čerstvý / čerstvá / čerstvé", "fresh", "masculine / feminine / neuter"]
+  ],
+  "summary": "<ul><li>{jídlo} is food, {zelenina} is vegetables, {ovoce} is fruit and {pečivo} is bread rolls and pastry.</li><li>Vegetables: {brambora}, {mrkev}, {cibule}, {česnek}, {rajče}.</li><li>Fruit: {jablko}, {hruška}, {jahoda}, {banán}, {pomeranč}.</li><li>From the bakery: {chléb}, {rohlík}, {houska}, {koláč}, {dort}.</li><li>Watch the gender of -e words: {ta cibule}, {ta rýže}, but {to rajče}, {to kuře}, {to vejce}.</li><li>These end in a consonant but are feminine: {ta mrkev}, {ta petržel}, {ta broskev}, {ta třešeň}.</li><li>Spoken Czech: {chleba} for {chléb} and {polívka} for {polévka}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "brambora", "options": ["{brambora}", "{brokolice}", "{broskev}"], "answer": 0},
+    {"type": "match", "q": "Match the vegetables.", "pairs": [["mrkev", "carrot"], ["cibule", "onion"], ["okurka", "cucumber"], ["česnek", "garlic"], ["rajče", "tomato"]]},
+    {"type": "match", "q": "Match the fruit.", "pairs": [["jablko", "apple"], ["hruška", "pear"], ["švestka", "plum"], ["jahoda", "strawberry"], ["pomeranč", "orange"]]},
+    {"type": "match", "q": "Match the food from the bakery.", "pairs": [["chléb", "bread"], ["rohlík", "long white roll"], ["houska", "round plaited roll"], ["dort", "cake"], ["perníčky", "gingerbread biscuits"]]},
+    {"type": "choice", "q": "Which word means “vegetables”?", "options": ["{zelenina}", "{ovoce}", "{pečivo}"], "answer": 0, "explain": "{ovoce} is fruit and {pečivo} is bread rolls and pastry."},
+    {"type": "choice", "q": "What gender is {mrkev}?", "options": ["masculine - {ten}", "feminine - {ta}", "neuter - {to}"], "answer": 1, "shuffle": false, "explain": "It ends in a consonant, but it is feminine: {ta mrkev}."},
+    {"type": "choice", "q": "What gender is {kuře}?", "options": ["masculine - {ten}", "feminine - {ta}", "neuter - {to}"], "answer": 2, "shuffle": false, "explain": "It ends in -e and it is neuter: {to kuře}."},
+    {"type": "type", "q": "Type the Czech word for “cheese”.", "answer": ["sýr"], "explain": "{ten sýr}"},
+    {"type": "type", "q": "Type the Czech word for “soup”.", "answer": ["polévka", "polívka"], "explain": "{ta polévka}. The form {polívka} is spoken Czech."},
+    {"type": "choice", "q": "What is the correct written form of the spoken word {chleba}?", "options": ["{chléb}", "{chlév}", "{chlap}"], "answer": 0, "explain": "{chléb} is bread. {chleba} is what people usually say."},
+    {"type": "choice", "q": "Complete with “fresh” ({čerstvý}): <b lang=\"cs\">To je ___ chléb.</b>", "options": ["{čerstvý}", "{čerstvá}", "{čerstvé}"], "answer": 0, "shuffle": false, "explain": "{chléb} is masculine: {čerstvý chléb}"},
+    {"type": "choice", "q": "Complete with “green” ({zelený}): <b lang=\"cs\">To je ___ jablko.</b>", "options": ["{zelený}", "{zelená}", "{zelené}"], "answer": 2, "shuffle": false, "explain": "{jablko} is neuter: {zelené jablko}"},
+    {"type": "choice", "q": "Complete with “yellow” ({žlutý}): <b lang=\"cs\">To je ___ paprika.</b>", "options": ["{žlutý}", "{žlutá}", "{žluté}"], "answer": 1, "shuffle": false, "explain": "{paprika} is feminine: {žlutá paprika}"},
+    {"type": "choice", "q": "Complete with “sharp” ({ostrý}): <b lang=\"cs\">To je ___ cibule.</b>", "options": ["{ostrý}", "{ostrá}", "{ostré}"], "answer": 1, "shuffle": false, "explain": "{cibule} ends in -e but is feminine: {ostrá cibule}"},
+    {"type": "choice", "q": "Complete with “expensive” ({drahý}): <b lang=\"cs\">To je ___ sýr.</b>", "options": ["{drahý}", "{drahá}", "{drahé}"], "answer": 0, "shuffle": false, "explain": "{sýr} is masculine: {drahý sýr}"},
+    {"type": "type", "q": "Complete with “fresh” ({čerstvý}): <b lang=\"cs\">To je ___ máslo.</b>", "answer": ["čerstvé"], "explain": "{máslo} is neuter: {čerstvé máslo}"},
+    {"type": "type", "q": "Complete with “red” ({červený}): <b lang=\"cs\">To je ___ rajče.</b>", "answer": ["červené"], "explain": "{rajče} ends in -e and is neuter: {červené rajče}"},
+    {"type": "type", "q": "Complete with “white” ({bílý}): <b lang=\"cs\">To je ___ rýže.</b>", "answer": ["bílá"], "explain": "{rýže} ends in -e but is feminine: {bílá rýže}"},
+    {"type": "choice", "q": "Complete with “sweet” ({sladký}): <b lang=\"cs\">To je ___ pečivo.</b>", "options": ["{sladký}", "{sladká}", "{sladké}"], "answer": 2, "shuffle": false, "explain": "{pečivo} is neuter: {sladké pečivo}"},
+    {"type": "type", "q": "Translate into Czech: It is a green cucumber.", "answer": ["To je zelená okurka", "Je to zelená okurka"], "explain": "{To je zelená okurka.}"}
+  ]
+}

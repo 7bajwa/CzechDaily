@@ -1,0 +1,81 @@
+{
+  "title": "Thank you and I am sorry: děkuju, prosím, promiňte",
+  "topic": "Speaking to people",
+  "intro": "{Dobrý den!} Today you will learn a few short phrases that you will use every single day: how to say thank you, how to answer when somebody thanks you, and how to apologise. There is almost no grammar in this lesson. Listen to each phrase, repeat it aloud a few times, and you can use it in the street, in a shop or at work today.",
+  "goals": [
+    "Say thank you: {děkuju}, {děkuji}, {děkujeme}, {díky}",
+    "Choose the right word for “you”: {Děkuju vám.} or {Děkuju ti.}",
+    "Reply to thanks: {Prosím.}, {Není zač.}, {Rádo se stalo.}",
+    "Apologise: {Promiňte.} and {Omlouvám se.}"
+  ],
+  "sections": [
+    {
+      "h": "Thank you: děkuju",
+      "html": "<p>The basic word is {děkuju}. It is a verb, and it means “I thank you”. You can use it on its own with anybody.</p><ul><li>{Děkuju.} - Thank you. This is the most common form in speech.</li><li>{Děkuji.} - Thank you. It means the same, but it is a little more formal, and you will see it more often in writing.</li><li>{Děkujeme.} - We thank you. Use it when you speak for two or more people, for example for your family.</li><li>{Díky.} - Thanks. This is the short, informal version.</li></ul><div class=\"tip\"><b>Pronunciation:</b> the letters <b>dě</b> sound like “dyeh”, so {děkuju} is “dyeh-koo-yoo” and {děkuji} is “dyeh-koo-yi”. The letter <b>j</b> is always like the “y” in “yes”. In {díky} the <b>í</b> is long: “dyee-ki”. The stress is always on the first part of the word.</div>"
+    },
+    {
+      "h": "Formal or informal: vám or ti",
+      "html": "<p>You can add the word “to you” after {děkuju}. Then you have to choose between formal and informal Czech, as you learned on Day 1.</p><table><thead><tr><th>Czech</th><th>English</th><th>Who do you say it to?</th></tr></thead><tbody><tr><td>{Děkuju vám.}</td><td>Thank you. (formal)</td><td>adults you are not close to, or more than one person</td></tr><tr><td>{Děkuju ti.}</td><td>Thank you. (informal)</td><td>a family member, a friend or a child</td></tr></tbody></table><p>{vám} belongs to {vy}, the formal “you”. {ti} belongs to {ty}, the informal “you”. In {vám} hold the long <b>á</b>: “vahm”. In {ti} the <b>t</b> is soft, almost “tyi”.</p><div class=\"tip\">Not sure which one to use? Just say {Děkuju.} without any “you”. It is always polite and always correct.</div>"
+    },
+    {
+      "h": "Thank you very much",
+      "html": "<p>To make your thanks stronger, add {moc} or {velmi}. Both mean “very” or “very much”.</p><ul><li>{Moc děkuju.} - Thank you very much.</li><li>{Díky moc.} - Thanks a lot. (informal)</li><li>{Velmi děkuju.} - Thank you very much. (more formal)</li></ul><p>{moc} is the everyday word, {velmi} sounds more formal. The word order with {moc} is free: {Moc děkuju} and {Děkuju moc} are both fine.</p><div class=\"tip\">The Czech letter <b>c</b> is pronounced “ts”, so {moc} sounds like “mots”, never like the English word “mock”.</div>"
+    },
+    {
+      "h": "You're welcome",
+      "html": "<p>When somebody says {Děkuju}, you can choose from several answers. They all mean “You're welcome”.</p><table><thead><tr><th>Czech</th><th>Idea behind it</th></tr></thead><tbody><tr><td>{Prosím.}</td><td>You're welcome. The shortest answer.</td></tr><tr><td>{Není zač.}</td><td>There is nothing to thank for.</td></tr><tr><td>{Nemáte zač.}</td><td>You have nothing to thank me for. (formal)</td></tr><tr><td>{Rádo se stalo.}</td><td>I was happy to do it. Word for word: it happened gladly.</td></tr><tr><td>{Za málo.}</td><td>It was only a little thing.</td></tr></tbody></table><p>{Není zač} works with everybody. {Nemáte zač} has the formal ending <b>-te</b>. To a friend you say {Nemáš zač}, with the informal ending <b>-š</b>.</p><p>The letter <b>č</b> sounds like “ch” in “church”, so {zač} is “zach”. {není} is “neh-nyee”, with a long <b>í</b> at the end.</p><div class=\"tip\">{Prosím} is a very useful word. It means “you're welcome”, but also “please”. You will also hear it when somebody gives you something, like “here you are”.</div>"
+    },
+    {
+      "h": "Excuse me and I'm sorry",
+      "html": "<p>Czech has two main phrases for apologising.</p><p>{Promiňte.} means “Excuse me” or “Sorry”. Use it for small things:</p><ul><li>when you touch or bump into somebody by accident,</li><li>when you need to get past people, for example on a crowded tram,</li><li>when you want to ask a stranger something: {Promiňte, kde je pošta?} - Excuse me, where is the post office?</li></ul><p>{Omlouvám se.} means “I apologise”. Use it when you want to apologise for something more serious, for example when you come late: {Omlouvám se, jdu pozdě.} - I'm sorry, I'm late.</p><p>{Promiňte} is formal. To a friend or a child say {Promiň}. {Omlouvám se} does not change, so you can say it to anybody.</p><div class=\"tip\"><b>Pronunciation:</b> the letter <b>ň</b> is a soft “n”, like “ny” in “canyon”: {promiňte}. In {omlouvám} the letters <b>ou</b> sound like “oh”: “om-loh-vahm seh”. Don't forget the little word {se}: it is a part of the phrase.</div><p>And what if somebody apologises to you? Say {To nic.} or {Nic se nestalo.} Both mean “That's all right, nothing happened.”</p>"
+    },
+    {
+      "h": "Three mini-dialogues",
+      "html": "<p><b>In a shop (formal)</b></p><p>- {Prosím, tady je káva.}<br>- {Děkuju vám.}<br>- {Není zač. Na shledanou.}<br>- {Na shledanou.}</p><p><b>Two friends (informal)</b></p><p>- {Ahoj, Jano! To je dárek.}<br>- {Je krásný! Moc ti děkuju.}<br>- {Rádo se stalo.}</p><p><b>On a tram</b></p><p>- {Promiňte!}<br>- {To nic.}<br>- {Omlouvám se.}<br>- {Nic se nestalo.}</p>"
+    }
+  ],
+  "vocab": [
+    ["děkuju", "thank you, I thank you", "the most common spoken form"],
+    ["děkuji", "thank you, I thank you", "a little more formal"],
+    ["děkujeme", "we thank you", "for two or more people"],
+    ["díky", "thanks", "short and informal"],
+    ["Děkuju vám.", "Thank you.", "formal, or to more people"],
+    ["Děkuju ti.", "Thank you.", "informal"],
+    ["moc", "very, very much", "everyday word"],
+    ["velmi", "very, very much", "more formal"],
+    ["Moc děkuju.", "Thank you very much.", ""],
+    ["Díky moc.", "Thanks a lot.", "informal"],
+    ["Velmi děkuju.", "Thank you very much.", "more formal"],
+    ["prosím", "you're welcome; please", "also “here you are”"],
+    ["Není zač.", "You're welcome.", "to anybody"],
+    ["Nemáte zač.", "You're welcome.", "formal; informal is {Nemáš zač.}"],
+    ["Rádo se stalo.", "You're welcome, happy to do it.", ""],
+    ["Za málo.", "You're welcome, it was just a little thing.", ""],
+    ["Promiňte.", "Excuse me. Sorry.", "formal; informal is {Promiň.}"],
+    ["Omlouvám se.", "I apologise. I'm sorry.", "to anybody"],
+    ["To nic.", "That's all right.", "answer to an apology"],
+    ["Nic se nestalo.", "Nothing happened, no problem.", "answer to an apology"]
+  ],
+  "summary": "<ul><li>Thank you: {děkuju}, {děkuji}; we thank you: {děkujeme}; thanks: {díky}.</li><li>Formal: {Děkuju vám.} Informal: {Děkuju ti.}</li><li>Very much: {Moc děkuju.} {Díky moc.} {Velmi děkuju.}</li><li>You're welcome: {Prosím.} {Není zač.} {Nemáte zač.} {Rádo se stalo.} {Za málo.}</li><li>Excuse me, sorry: {Promiňte.} I apologise: {Omlouvám se.}</li><li>That's all right: {To nic.} {Nic se nestalo.}</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Děkuju vám.", "options": ["{Děkuju vám.}", "{Děkuju ti.}", "{Díky moc.}"], "answer": 0},
+    {"type": "choice", "q": "What does {Děkujeme.} mean?", "options": ["We thank you.", "I apologise.", "You're welcome."], "answer": 0, "explain": "The ending <b>-eme</b> means “we”."},
+    {"type": "match", "q": "Match the Czech phrase with its meaning.", "pairs": [["děkuju", "thank you"], ["není zač", "you're welcome"], ["promiňte", "excuse me"], ["omlouvám se", "I apologise"], ["moc", "very much"]]},
+    {"type": "choice", "q": "A stranger helps you in the street. Say “Thank you”, starting with {Děkuju} and adding the formal “you”.", "options": ["{Děkuju vám.}", "{Děkuju ti.}"], "answer": 0, "explain": "{vám} is formal."},
+    {"type": "choice", "q": "Your sister gives you a present. Say “Thank you”, starting with {Děkuju} and adding the informal “you”.", "options": ["{Děkuju vám.}", "{Děkuju ti.}"], "answer": 1, "explain": "{ti} is for family, friends and children."},
+    {"type": "type", "q": "Type the short, informal Czech word for “thanks” (four letters).", "answer": ["díky"], "explain": "{Díky.}"},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Rádo se stalo.", "options": ["{Není zač.}", "{Za málo.}", "{Rádo se stalo.}"], "answer": 2},
+    {"type": "choice", "q": "Somebody says {Moc děkuju.} Which group of phrases can you use to answer?", "options": ["{Prosím.} or {Není zač.}", "{Promiňte.} or {Omlouvám se.}", "{Díky.} or {Díky moc.}"], "answer": 0},
+    {"type": "choice", "q": "You bump into a stranger on the tram. Say “Excuse me” (one word, formal).", "options": ["{Prosím.}", "{Promiňte.}", "{Děkuji.}"], "answer": 1},
+    {"type": "choice", "q": "You come late to work. Say “I apologise.”", "options": ["{Omlouvám se.}", "{Rádo se stalo.}", "{Nemáte zač.}"], "answer": 0},
+    {"type": "match", "q": "Match the reply with the idea behind it.", "pairs": [["Není zač.", "there is nothing to thank for"], ["Rádo se stalo.", "I was happy to do it"], ["Za málo.", "it was just a little thing"], ["To nic.", "that's all right (after an apology)"]]},
+    {"type": "choice", "q": "Your friend thanks you. What is the informal version of {Nemáte zač.}?", "options": ["{Nemáš zač.}", "{Děkuju ti.}", "{Promiň.}"], "answer": 0, "explain": "The ending <b>-š</b> is informal, <b>-te</b> is formal."},
+    {"type": "choice", "q": "Somebody steps on your foot and says {Promiň!} What does the form tell you?", "options": ["The person speaks to you formally.", "The person speaks to you informally."], "answer": 1, "shuffle": false, "explain": "The formal form is {Promiňte!}"},
+    {"type": "type", "q": "Complete the reply to “thank you”: <b lang=\"cs\">Není ___.</b>", "answer": ["zač", "za co"], "explain": "{Není zač.}"},
+    {"type": "type", "q": "Complete the reply “I was happy to do it”: <b lang=\"cs\">___ se stalo.</b>", "answer": ["Rádo"], "explain": "{Rádo se stalo.}"},
+    {"type": "type", "q": "Complete the apology: <b lang=\"cs\">Omlouvám ___.</b>", "answer": ["se"], "explain": "{Omlouvám se.}"},
+    {"type": "type", "q": "Translate “We thank you.” Use one Czech word.", "answer": ["Děkujeme"], "explain": "{Děkujeme.}"},
+    {"type": "type", "q": "Translate “Thank you very much.” Start with {Moc}.", "answer": ["Moc děkuju", "Moc děkuji", "Moc vám děkuju", "Moc vám děkuji", "Moc ti děkuju", "Moc ti děkuji", "Moc děkuju vám", "Moc děkuju ti", "Moc děkuji vám", "Moc děkuji ti"], "explain": "{Moc děkuju.}"},
+    {"type": "type", "q": "Translate into formal Czech: Excuse me, where is the post office? ({pošta})", "answer": ["Promiňte, kde je pošta?", "Promiňte prosím, kde je pošta?", "Promiňte, kde je tady pošta?", "Promiňte, kde je tu pošta?", "Prosím vás, kde je pošta?"], "explain": "{Promiňte, kde je pošta?}"}
+  ]
+}

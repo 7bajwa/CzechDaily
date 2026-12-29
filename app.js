@@ -266,9 +266,11 @@ function pager(d) {
 function oldPage(d) {
   const o = OLD[d];
   const vid = id => `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}" title="Lesson video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>`;
+  const slides = o.links.filter(l => l.url.startsWith("https://www.canva.com/design/")).slice(0, 1); // the first deck is the day's own
   return `${crumbDay(d, "old")}<div class="kicker">Day ${+d} · old version</div><h1>${esc(o.title)}</h1>
     <div class="card"><p>${esc(o.text)}</p></div>
     ${o.videos.length ? `<h2>Video</h2>${o.videos.map(vid).join("")}` : ""}
+    ${slides.length ? `<h2>Slides</h2>${slides.map(l => `<div class="video"><iframe src="${esc(l.url)}?embed" title="${esc(l.label)}" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>`).join("")}` : ""}
     ${o.exerciseVideos.length ? `<h2>Pronunciation exercise video</h2>${o.exerciseVideos.map(vid).join("")}` : ""}
     ${o.forms.length ? `<h2>Exercises</h2>${o.forms.map((f, i) => `<div class="card"><p><a href="${esc(f)}" target="_blank" rel="noopener">Open exercise ${i + 1} in Google Forms ↗</a></p>
       <details><summary>Show exercise ${i + 1} here</summary><iframe class="form" loading="lazy" src="${esc(f)}?embedded=true" title="Exercise ${i + 1}"></iframe></details></div>`).join("")}` : ""}

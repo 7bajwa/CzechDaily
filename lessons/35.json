@@ -1,0 +1,92 @@
+{
+  "title": "Questions: yes or no, and question words",
+  "topic": "Asking questions",
+  "intro": "{Dobrý den!} Questions are very important in conversation, and Czech questions are easier than English ones. There is no word like “do” or “does”. For a yes or no question you only change the melody of your voice. For all other questions you put a question word at the beginning: who, what, when, where, how or why. Today you will learn ten question words and many useful questions that people will really ask you.",
+  "goals": [
+    "Ask yes or no questions with your voice only: {Máte pas?}",
+    "Learn ten question words: {kdo}, {co}, {kdy}, {kde}, {kam}, {odkud}, {jak}, {proč}, {kolik}, {čí}",
+    "Hear the difference between {kde}, {kam} and {odkud}",
+    "Understand common questions such as {Kde bydlíte?} and {Kolik je vám let?}"
+  ],
+  "sections": [
+    {
+      "h": "Yes or no questions",
+      "html": "<p>In English you need an extra word: “Do you have a passport?” In Czech you say the same words as in a normal sentence, and your voice goes <b>up</b> at the end:</p><table><thead><tr><th>Sentence, voice goes down</th><th>Question, voice goes up</th></tr></thead><tbody><tr><td>{Máte pas.} - You have a passport.</td><td>{Máte pas?} - Do you have a passport?</td></tr><tr><td>{Chcete kávu.} - You want coffee.</td><td>{Chcete kávu?} - Do you want coffee?</td></tr></tbody></table><p>The answer is {ano}, yes, or {ne}, no. You can add a little more:</p><ul><li>{Máte pas?} - {Ano, mám.} Yes, I do. Or: {Ne, nemám.} No, I don't.</li><li>{Chcete kávu?} - {Ano, prosím.} Yes, please. Or: {Ne, děkuji.} No, thank you.</li></ul><div class=\"tip\"><b>Use your voice:</b> if your voice does not go up at the end, people will think you are telling them something, not asking. It is better to raise it too much than too little.</div><p>You know the word {káva}, coffee. After {chcete}, you want, it changes to {kávu}. For now, just learn {Chcete kávu?} as a whole phrase.</p>"
+    },
+    {
+      "h": "Ten question words",
+      "html": "<p>When the answer is not just yes or no, the question starts with a question word:</p><table><thead><tr><th>Czech</th><th>English</th><th>Sounds like</th></tr></thead><tbody><tr><td>{kdo}</td><td>who</td><td>gdo</td></tr><tr><td>{co}</td><td>what</td><td>tso</td></tr><tr><td>{kdy}</td><td>when</td><td>gdi</td></tr><tr><td>{kde}</td><td>where (place)</td><td>gde</td></tr><tr><td>{kam}</td><td>where to (direction)</td><td>kam, with a short “a”</td></tr><tr><td>{odkud}</td><td>where from</td><td>ot-kut</td></tr><tr><td>{jak}</td><td>how</td><td>yak</td></tr><tr><td>{proč}</td><td>why</td><td>proch</td></tr><tr><td>{kolik}</td><td>how much, how many</td><td>ko-lik</td></tr><tr><td>{čí}</td><td>whose</td><td>chee</td></tr></tbody></table><p>Here are three questions you already know or can guess: {Jak se máte?} How are you? {Odkud jste?} Where are you from? {Co je to?} What is it?</p><div class=\"tip\"><b>Pronunciation:</b> in {kdo}, {kdy} and {kde} the letter <b>k</b> sounds like “g”, because it stands before <b>d</b>. The three words are very similar, so listen to the last vowel: {kdo} is a person, {kdy} is time, {kde} is a place.</div><p>With question words your voice does not have to go up at the end. It usually falls, because the question word already shows that you are asking.</p>"
+    },
+    {
+      "h": "Three words for “where”",
+      "html": "<p>English uses “where” for everything. Czech has three different words:</p><ul><li>{kde} asks about a <b>place</b>, where nothing moves: {Kde bydlíte?} - Where do you live?</li><li>{kam} asks about a <b>direction</b>, where to: {Kam jdete?} - Where are you going?</li><li>{odkud} asks about the <b>starting point</b>, where from: {Odkud jste?} - Where are you from?</li></ul><p>Compare the same verb with two question words:</p><ul><li>{Kam jdete?} - Where are you going?</li><li>{Odkud jdete?} - Where are you coming from?</li></ul><div class=\"tip\"><b>Quick test:</b> if you can say “where to” in English, use {kam}. If you can say “where from”, use {odkud}. In all other cases use {kde}.</div><p>{Kam jdete?} is about walking. For a bus or a car we say {Kam jede ten autobus?} - Where is this bus going? And for a plane: {Kam letíte?} - Where are you flying?</p>"
+    },
+    {
+      "h": "Questions people will ask you",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{Kdo to je?}</td><td>Who is it?</td></tr><tr><td>{Co to je?}</td><td>What is it?</td></tr><tr><td>{Kdy jste se narodil?}</td><td>When were you born? (to a man)</td></tr><tr><td>{Kdy jste se narodila?}</td><td>When were you born? (to a woman)</td></tr><tr><td>{Kde jste se narodil?}</td><td>Where were you born? (to a man)</td></tr><tr><td>{Kde jste se narodila?}</td><td>Where were you born? (to a woman)</td></tr><tr><td>{Kam jdete?}</td><td>Where are you going?</td></tr><tr><td>{Odkud jste?}</td><td>Where are you from?</td></tr><tr><td>{Jak se máte?}</td><td>How are you?</td></tr><tr><td>{Proč se učíte česky?}</td><td>Why are you learning Czech?</td></tr><tr><td>{Kde bydlíte?}</td><td>Where do you live?</td></tr><tr><td>{Kde pracujete?}</td><td>Where do you work?</td></tr><tr><td>{Jak dlouho jste v České republice?}</td><td>How long have you been in the Czech Republic?</td></tr></tbody></table><div class=\"tip\"><b>Man or woman?</b> When Czech talks about the past, the verb shows who the person is. Ask a man {Kde jste se narodil?} and a woman {Kde jste se narodila?} The woman's form has an extra <b>-a</b>, just like many feminine nouns.</div><p>{Co to je?} and {Co je to?} mean the same thing. You can use either of them.</p><p>All these questions are formal. With friends the verb ends in <b>-š</b>: {Jak se máš?}, {Kde bydlíš?}, {Kam jdeš?} And instead of {jste} you say {jsi}: {Odkud jsi?}</p>"
+    },
+    {
+      "h": "Questions with {kolik} and {jak dlouho}",
+      "html": "<p>Sometimes Czech and English use different question words. Learn these questions as whole phrases:</p><ul><li>{Kolik je hodin?} - What time is it? Czech really asks “How many hours is it?”</li><li>{Kolik je vám let?} - How old are you? Czech really asks “How many years is it to you?”</li><li>{Kolik to stojí?} - How much is it? You need this one in every shop.</li><li>{Jak dlouho?} - How long? This is only about time: {Jak dlouho jste v České republice?}</li></ul><p>Possible answers:</p><ul><li>{Kolik je hodin?} - {Je pět hodin.} It is five o'clock.</li><li>{Kolik je vám let?} - {Je mi třicet let.} I am thirty years old.</li></ul><div class=\"tip\">Do not translate “How old are you?” word by word. In Czech you do not use {jak} here, but {kolik}: {Kolik je vám let?} To a friend or a child you say {Kolik je ti let?}</div>"
+    },
+    {
+      "h": "Whose is it?",
+      "html": "<p>{Čí} means “whose”. It stays the same for all three genders here, and the answer is a possessive word that you already know:</p><ul><li>{Čí je ten mobil?} - Whose mobile phone is it? {To je můj mobil.}</li><li>{Čí je ta kniha?} - Whose book is it? {To je moje kniha.}</li><li>{Čí je to auto?} - Whose car is it? {To je naše auto.}</li></ul>"
+    },
+    {
+      "h": "More questions to understand",
+      "html": "<p>You do not have to know every word in a question. Catch the question word first, and you already know what kind of answer the other person wants: a person, a time, a place or a reason.</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{Kdo bude vařit?}</td><td>Who will cook?</td></tr><tr><td>{Kdo přijde večer?}</td><td>Who will come in the evening?</td></tr><tr><td>{Co potřebujete?}</td><td>What do you need?</td></tr><tr><td>{Co je na stole?}</td><td>What is on the table?</td></tr><tr><td>{Kdy budete pracovat?}</td><td>When will you work?</td></tr><tr><td>{Kdy budete mít volný den?}</td><td>When will you have a free day?</td></tr><tr><td>{Odkud je váš kamarád?}</td><td>Where is your friend from?</td></tr><tr><td>{Jak se mluví ve vaší zemi?}</td><td>How do people speak in your country?</td></tr><tr><td>{Proč hledáte poštu?}</td><td>Why are you looking for the post office?</td></tr><tr><td>{Proč potřebujete práci?}</td><td>Why do you need a job?</td></tr></tbody></table>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>At an office (formal, the visitor is a woman)</b></p><p>- {Dobrý den. Máte pas?}<br>- {Ano, mám. Tady je.}<br>- {Odkud jste?}<br>- {Jsem z Anglie.}<br>- {Kde bydlíte?}<br>- {V Praze.}<br>- {Proč se učíte česky?}<br>- {Protože bydlím v Praze!}</p><p>{Protože} means “because”. It is the natural answer to {proč}.</p><p><b>Two friends (informal)</b></p><p>- {Ahoj! Kam jdeš?}<br>- {Do kina. A ty?}<br>- {Domů. Kolik je hodin?}<br>- {Je pět hodin. Čí je ten mobil?}<br>- {Můj! Díky!}</p><p>{Do kina} means “to the cinema” and {domů} means “home”. Both answer the question {kam}.</p>"
+    }
+  ],
+  "vocab": [
+    ["kdo", "who", "{Kdo to je?}"],
+    ["co", "what", "{Co to je?}"],
+    ["kdy", "when", ""],
+    ["kde", "where", "place - {Kde bydlíte?}"],
+    ["kam", "where to", "direction - {Kam jdete?}"],
+    ["odkud", "where from", "{Odkud jste?}"],
+    ["jak", "how", "{Jak se máte?}"],
+    ["proč", "why", "answer with {protože}, because"],
+    ["kolik", "how much, how many", "{Kolik to stojí?}"],
+    ["čí", "whose", "{Čí je ta kniha?}"],
+    ["jak dlouho", "how long", "about time"],
+    ["ano / ne", "yes / no", ""],
+    ["Máte pas?", "Do you have a passport?", "answer: {Ano, mám.}"],
+    ["Chcete kávu?", "Do you want coffee?", ""],
+    ["Kdy jste se narodil?", "When were you born?", "to a woman: {Kdy jste se narodila?}"],
+    ["Kde jste se narodil?", "Where were you born?", "to a woman: {Kde jste se narodila?}"],
+    ["Proč se učíte česky?", "Why are you learning Czech?", ""],
+    ["Kde pracujete?", "Where do you work?", "informal: {Kde pracuješ?}"],
+    ["Kolik je hodin?", "What time is it?", ""],
+    ["Kolik je vám let?", "How old are you?", "informal: {Kolik je ti let?}"],
+    ["Kolik to stojí?", "How much is it?", ""],
+    ["Co potřebujete?", "What do you need?", ""]
+  ],
+  "summary": "<ul><li>Yes or no questions: the same words as in a sentence, but your voice goes up: {Máte pas?} {Chcete kávu?}</li><li>Person, thing, time: {kdo}, {co}, {kdy}.</li><li>Three words for “where”: {kde} for a place, {kam} for a direction, {odkud} for where from.</li><li>Manner, reason, amount, owner: {jak}, {proč}, {kolik}, {čí}.</li><li>To a man: {Kdy jste se narodil?} To a woman: {Kdy jste se narodila?}</li><li>Different from English: {Kolik je hodin?} What time is it? {Kolik je vám let?} How old are you?</li></ul>",
+  "exercises": [
+    {"type": "match", "q": "Match the question word with its meaning.", "pairs": [["kdo", "who"], ["co", "what"], ["kdy", "when"], ["jak", "how"], ["proč", "why"]]},
+    {"type": "match", "q": "Match the question word with its meaning.", "pairs": [["kde", "where (place)"], ["kam", "where (direction)"], ["odkud", "where from"], ["kolik", "how much"], ["čí", "whose"]]},
+    {"type": "choice", "q": "How do you make a yes or no question in Czech?", "options": ["Your voice goes up at the end", "You add a word like “do”", "You put {kdo} at the beginning"], "answer": 0, "explain": "{Máte pas.} is a sentence, {Máte pas?} is a question."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Kde jste se narodil?", "options": ["{Kdy jste se narodil?}", "{Kde jste se narodil?}", "{Kde bydlíte?}"], "answer": 1, "explain": "{kde} is where, {kdy} is when."},
+    {"type": "choice", "q": "What does {Kdo to je?} mean?", "options": ["Who is it?", "Where is it?", "What is it?"], "answer": 0},
+    {"type": "choice", "q": "What does {Kdy jste se narodil?} mean?", "options": ["Who was born?", "When were you born?", "Where were you born?"], "answer": 1},
+    {"type": "choice", "q": "What does {Kolik to stojí?} mean?", "options": ["How far is it?", "How long is it?", "How much is it?"], "answer": 2},
+    {"type": "choice", "q": "What does {Co potřebujete?} mean?", "options": ["What do you need?", "Where did you get it?", "Why do you need it?"], "answer": 0},
+    {"type": "choice", "q": "What does {Odkud je váš kamarád?} mean?", "options": ["Who is your friend?", "Where is your friend from?", "How old is your friend?"], "answer": 1},
+    {"type": "choice", "q": "What does {Proč hledáte poštu?} mean?", "options": ["Where is the post office?", "How long have you been looking for the post office?", "Why are you looking for the post office?"], "answer": 2},
+    {"type": "choice", "q": "Complete the question “Where is this bus going?”: <b lang=\"cs\">___ jede ten autobus?</b>", "options": ["{Kde}", "{Kam}", "{Odkud}"], "answer": 1, "shuffle": false, "explain": "The bus is moving to a place, so we ask about the direction: {Kam jede ten autobus?}"},
+    {"type": "choice", "q": "Complete the question “Where do you live?”: <b lang=\"cs\">___ bydlíte?</b>", "options": ["{Kde}", "{Kam}", "{Odkud}"], "answer": 0, "shuffle": false, "explain": "Living is about a place, not a direction: {Kde bydlíte?}"},
+    {"type": "choice", "q": "Ask a woman formally: When were you born?", "options": ["{Kdy jste se narodil?}", "{Kdy jste se narodila?}", "{Kde jste se narodila?}"], "answer": 1, "shuffle": false, "explain": "For a woman the verb ends in <b>-a</b>: {narodila}."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Kolik je hodin?", "options": ["{Kolik to stojí?}", "{Kolik je vám let?}", "{Kolik je hodin?}"], "answer": 2},
+    {"type": "choice", "q": "Translate, formally: How old are you?", "options": ["{Kolik je vám let?}", "{Kolik je hodin?}", "{Jak se máte?}"], "answer": 0, "explain": "Czech asks “how many years”: {Kolik je vám let?}"},
+    {"type": "type", "q": "Complete the question “Whose car is it?”: <b lang=\"cs\">___ je to auto?</b>", "answer": ["Čí"], "explain": "{Čí je to auto?}"},
+    {"type": "type", "q": "Complete the question “Why are you learning Czech?”: <b lang=\"cs\">___ se učíte česky?</b>", "answer": ["Proč"], "explain": "{Proč se učíte česky?}"},
+    {"type": "type", "q": "Complete the question “How long have you been in the Czech Republic?”: <b lang=\"cs\">Jak ___ jste v České republice?</b>", "answer": ["dlouho"], "explain": "{Jak dlouho jste v České republice?}"},
+    {"type": "type", "q": "Translate into formal Czech: Do you have a passport?", "answer": ["Máte pas?"], "explain": "{Máte pas?} There is no word for “do”."},
+    {"type": "type", "q": "Translate into formal Czech: Where are you from?", "answer": ["Odkud jste?", "Odkud jste vy?"], "explain": "{Odkud jste?}"}
+  ]
+}

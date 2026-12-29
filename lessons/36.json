@@ -1,0 +1,97 @@
+{
+  "title": "What is it like? Jaký, jaká, jaké",
+  "topic": "Describing things",
+  "intro": "{Dobrý den!} In the last lesson you learned ten question words. Today you will add one more, and it is a special one, because it has three forms: {jaký}, {jaká}, {jaké}. You use it when you ask about the quality of something: What is it like? What kind is it? The good news is that the question already tells you which ending to use in the answer.",
+  "goals": [
+    "Ask what something is like: {Jaký je tvůj nový mobil?}",
+    "Choose {jaký}, {jaká} or {jaké} by the gender of the noun",
+    "Answer with an adjective in the same gender: {Dobrý.} {Dobrá.} {Dobré.}",
+    "Understand spoken Czech, where neuter often sounds like masculine"
+  ],
+  "sections": [
+    {
+      "h": "One question word, three forms",
+      "html": "<p>{Jaký} means “what kind of” or “what is it like”. It behaves like an adjective, so it has the same three endings as {nový} or {dobrý}:</p><table><thead><tr><th>Gender</th><th>Question word</th><th>Adjective</th></tr></thead><tbody><tr><td>masculine - {ten}</td><td>{jaký}</td><td>{nový}</td></tr><tr><td>feminine - {ta}</td><td>{jaká}</td><td>{nová}</td></tr><tr><td>neuter - {to}</td><td>{jaké}</td><td>{nové}</td></tr></tbody></table><div class=\"tip\"><b>Pronunciation:</b> the letter <b>j</b> sounds like “y” in “yes”. The first <b>a</b> is short and the last vowel is long: {jaký} is “ya-kee”, {jaká} is “ya-kaa”, {jaké} is “ya-keh” with a long “eh”.</div>"
+    },
+    {
+      "h": "Three model questions",
+      "html": "<ul><li>{Jaký je můj nový svetr?} - What is my new sweater like? {Modrý.} Blue.</li><li>{Jaká je moje nová bunda?} - What is my new jacket like? {Červená.} Red.</li><li>{Jaké je moje nové auto?} - What is my new car like? {Zelené.} Green.</li></ul><p>In each group all the words match the noun:</p><ul><li>{svetr} is masculine: {jaký}, {můj}, {nový}, {modrý}.</li><li>{bunda} is feminine: {jaká}, {moje}, {nová}, {červená}.</li><li>{auto} is neuter: {jaké}, {moje}, {nové}, {zelené}.</li></ul><div class=\"tip\"><b>The ending is a gift.</b> You can choose the correct form of the answer even if you do not understand the noun. If you hear {jaký}, answer with <b>-ý</b>. If you hear {jaká}, answer with <b>-á</b>. If you hear {jaké}, answer with <b>-é</b>.</div>"
+    },
+    {
+      "h": "Short and long answers",
+      "html": "<p>One adjective is enough for an answer, but you can also make a full sentence with {je}:</p><ul><li>{Jaký je ten nový film?} - What is the new film like? {Dobrý.} Or: {Ten film je dobrý.}</li><li>{Jaká je ta nová kniha?} - What is the new book like? {Dobrá.} Or: {Ta kniha je dobrá.}</li><li>{Jaké je to nové kino?} - What is the new cinema like? {Dobré.} Or: {To kino je dobré.}</li></ul><p>You can ask about people too: {Jaká je tvoje nová doktorka?} - {Je dobrá.} What is your new doctor like? She is good.</p>"
+    },
+    {
+      "h": "Masculine: {jaký}",
+      "html": "<table><thead><tr><th>Question</th><th>English</th><th>Answer</th></tr></thead><tbody><tr><td>{Jaký je tvůj nový mobil?}</td><td>your new mobile phone</td><td>{Dobrý.} Good.</td></tr><tr><td>{Jaký je váš nový byt?}</td><td>your new flat</td><td>{Velký.} Big.</td></tr><tr><td>{Jaký je náš nový šéf?}</td><td>our new boss</td><td>{Dobrý.} Good.</td></tr><tr><td>{Jaký je můj nový úkol?}</td><td>my new task</td><td>{Těžký.} Difficult.</td></tr><tr><td>{Jaký je jejich nový dům?}</td><td>their new house</td><td>{Malý.} Small.</td></tr><tr><td>{Jaký je její nový svetr?}</td><td>her new sweater</td><td>{Modrý.} Blue.</td></tr><tr><td>{Jaký je jeho nový kabát?}</td><td>his new coat</td><td>{Černý.} Black.</td></tr></tbody></table><p>{Těžký} means “difficult”, but also “heavy”. In this word <b>ž</b> sounds like “sh”, because it stands before <b>k</b>: “tyesh-kee”.</p>"
+    },
+    {
+      "h": "Feminine: {jaká}",
+      "html": "<table><thead><tr><th>Question</th><th>English</th><th>Answer</th></tr></thead><tbody><tr><td>{Jaká je moje nová kniha?}</td><td>my new book</td><td>{Hezká.} Nice.</td></tr><tr><td>{Jaká je tvoje nová doktorka?}</td><td>your new doctor (a woman)</td><td>{Dobrá.} Good.</td></tr><tr><td>{Jaká je naše nová práce?}</td><td>our new work</td><td>{Lehká.} Easy.</td></tr><tr><td>{Jaká je vaše nová kuchyň?}</td><td>your new kitchen</td><td>{Pěkná.} Nice.</td></tr><tr><td>{Jaká je jeho nová bunda?}</td><td>his new jacket</td><td>{Červená.} Red.</td></tr><tr><td>{Jaká je její nová kamarádka?}</td><td>her new friend (a woman)</td><td>{Hodná.} Kind.</td></tr><tr><td>{Jaká je jejich nová zahrada?}</td><td>their new garden</td><td>{Krásná.} Beautiful.</td></tr></tbody></table><p>Two nouns to remember: {kuchyň}, kitchen, ends in a consonant, and {práce}, work, ends in -e, but both are feminine. {Lehký} is the opposite of {těžký}: it means “easy”, but also “light”.</p>"
+    },
+    {
+      "h": "Neuter: {jaké}",
+      "html": "<table><thead><tr><th>Question</th><th>English</th><th>Answer</th></tr></thead><tbody><tr><td>{Jaké je moje nové křeslo?}</td><td>my new armchair</td><td>{Hezké.} Nice.</td></tr><tr><td>{Jaké je tvoje nové pracoviště?}</td><td>your new workplace</td><td>{Pěkné.} Nice.</td></tr><tr><td>{Jaké je naše nové zrcadlo?}</td><td>our new mirror</td><td>{Velké.} Big.</td></tr><tr><td>{Jaké je vaše nové auto?}</td><td>your new car</td><td>{Rychlé.} Fast.</td></tr><tr><td>{Jaké je jeho nové oblečení?}</td><td>his new clothes</td><td>{Pěkné.} Nice.</td></tr><tr><td>{Jaké je její nové jméno?}</td><td>her new name</td><td>{Dlouhé.} Long.</td></tr><tr><td>{Jaké je jejich nové nádobí?}</td><td>their new dishes</td><td>{Bílé.} White.</td></tr></tbody></table><p>{Oblečení}, clothes, and {nádobí}, dishes, are plural in English, but in Czech they are singular and neuter. That is why we use {je} and {jaké}.</p><div class=\"tip\">The words {jeho}, his, {její}, her, and {jejich}, their, do not help you with the gender, because they stay the same for every noun. Listen to {jaký}, {jaká}, {jaké} instead.</div>"
+    },
+    {
+      "h": "{Jak} or {jaký}?",
+      "html": "<p>English often says “how” where Czech needs {jaký}. Compare:</p><ul><li>{Jak se máte?} - How are you? {Jak} asks <b>how</b> something happens or how somebody is doing. It never changes.</li><li>{Jaká je ta káva?} - How is the coffee? What is it like? {Jaká} asks about the <b>quality</b> of a thing, so it matches the noun.</li></ul><p>{Jaký} also means “what kind of”, and you can use it to ask about a type or a colour:</p><ul><li>{Jaký je to čaj?} - What kind of tea is it? {Zelený.} Green.</li><li>{Jaká je to barva?} - What colour is it? {Modrá.} Blue.</li></ul>"
+    },
+    {
+      "h": "How people really speak",
+      "html": "<p>In everyday spoken Czech you will often hear the ending <b>-ý</b> with neuter nouns, where the correct written form has <b>-é</b>:</p><table><thead><tr><th>Written, standard Czech</th><th>Spoken, informal Czech</th></tr></thead><tbody><tr><td>{Jaké je moje nové auto?}</td><td>{Jaký je moje nový auto?}</td></tr><tr><td>{Zelené.}</td><td>{Zelený.}</td></tr></tbody></table><p>So if a friend says {nový auto}, the noun has not changed its gender. {Auto} is still neuter: {to auto}.</p><div class=\"tip\"><b>Our advice:</b> understand the spoken form, but use <b>-é</b> yourself. It is always correct. In writing, in tests and in formal situations, use only {jaké}, {nové}, {zelené}.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>Two friends (informal)</b></p><p>- {Ahoj! Jaká je tvoje nová práce?}<br>- {Dobrá, ale těžká.}<br>- {A jaký je tvůj nový šéf?}<br>- {Je hodný.}</p><p><b>Neighbours (formal)</b></p><p>- {Dobrý den. Jaký je váš nový byt?}<br>- {Je velký a hezký.}<br>- {A jaká je kuchyň?}<br>- {Malá, ale pěkná.}<br>- {A jaké je vaše nové auto?}<br>- {Rychlé a drahé!}</p>"
+    }
+  ],
+  "vocab": [
+    ["jaký / jaká / jaké", "what kind of, what is it like", "masculine / feminine / neuter"],
+    ["těžký", "difficult; heavy", "{těžký}, {těžká}, {těžké}"],
+    ["lehký", "easy; light", "opposite of {těžký}"],
+    ["rychlý", "fast", ""],
+    ["hodný", "kind, good", "for people and animals"],
+    ["pěkný", "nice", "almost the same as {hezký}"],
+    ["film", "film, movie", "masculine - {ten}"],
+    ["byt", "flat, apartment", "masculine - {ten}"],
+    ["šéf", "boss", "masculine - {ten}"],
+    ["úkol", "task", "masculine - {ten}; {domácí úkol} is homework"],
+    ["svetr", "sweater", "masculine - {ten}"],
+    ["kabát", "coat", "masculine - {ten}"],
+    ["doktorka", "doctor (woman)", "feminine - {ta}"],
+    ["práce", "work, job", "feminine - {ta}"],
+    ["kuchyň", "kitchen", "feminine - {ta}; also {kuchyně}"],
+    ["kamarádka", "friend (woman)", "feminine - {ta}"],
+    ["zahrada", "garden", "feminine - {ta}"],
+    ["křeslo", "armchair", "neuter - {to}"],
+    ["pracoviště", "workplace", "neuter - {to}"],
+    ["zrcadlo", "mirror", "neuter - {to}"],
+    ["oblečení", "clothes, clothing", "neuter - {to}"],
+    ["jméno", "name", "neuter - {to}"],
+    ["nádobí", "dishes", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>Ask about quality with {jaký} (masculine), {jaká} (feminine) and {jaké} (neuter).</li><li>The answer has the same ending as the question: {Jaký je ten film?} {Dobrý.} {Jaká je ta kniha?} {Dobrá.} {Jaké je to kino?} {Dobré.}</li><li>{Jak} means “how” and never changes: {Jak se máte?}</li><li>New adjectives: {těžký}, {lehký}, {rychlý}, {hodný}.</li><li>In informal speech you may hear {jaký}, {nový}, {zelený} with neuter nouns. In writing use {jaké}, {nové}, {zelené}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Jaká je moje nová bunda?", "options": ["{Jaký je můj nový svetr?}", "{Jaká je moje nová bunda?}", "{Jaké je moje nové auto?}"], "answer": 1},
+    {"type": "choice", "q": "What does {Jaký je ten nový film?} mean?", "options": ["What is the new film like?", "Where is the new film?", "Whose is the new film?"], "answer": 0},
+    {"type": "match", "q": "Match the adjective with its meaning.", "pairs": [["těžký", "difficult, heavy"], ["lehký", "easy, light"], ["rychlý", "fast"], ["hodný", "kind"], ["pěkný", "nice"]]},
+    {"type": "choice", "q": "Answer with “good” ({dobrý}): {Jaký je tvůj nový mobil?}", "options": ["{Dobrý.}", "{Dobrá.}", "{Dobré.}"], "answer": 0, "shuffle": false, "explain": "{jaký} asks, so the answer ends in <b>-ý</b>."},
+    {"type": "choice", "q": "Answer with “kind” ({hodný}): {Jaká je její nová kamarádka?}", "options": ["{Hodný.}", "{Hodná.}", "{Hodné.}"], "answer": 1, "shuffle": false, "explain": "{jaká} asks, so the answer ends in <b>-á</b>."},
+    {"type": "choice", "q": "Answer with “fast” ({rychlý}): {Jaké je vaše nové auto?}", "options": ["{Rychlý.}", "{Rychlá.}", "{Rychlé.}"], "answer": 2, "shuffle": false, "explain": "{jaké} asks, so the answer ends in <b>-é</b>."},
+    {"type": "choice", "q": "Answer with “difficult” ({těžký}): {Jaký je můj nový úkol?}", "options": ["{Těžký.}", "{Těžká.}", "{Těžké.}"], "answer": 0, "shuffle": false, "explain": "{úkol} is masculine."},
+    {"type": "choice", "q": "Answer with “easy” ({lehký}): {Jaká je naše nová práce?}", "options": ["{Lehký.}", "{Lehká.}", "{Lehké.}"], "answer": 1, "shuffle": false, "explain": "{práce} is feminine."},
+    {"type": "choice", "q": "Answer with “white” ({bílý}): {Jaké je jejich nové nádobí?}", "options": ["{Bílý.}", "{Bílá.}", "{Bílé.}"], "answer": 2, "shuffle": false, "explain": "{nádobí} is neuter and singular in Czech."},
+    {"type": "type", "q": "Answer with “big” ({velký}): {Jaké je naše nové zrcadlo?}", "answer": ["Velké", "Je velké", "To zrcadlo je velké", "Naše nové zrcadlo je velké", "Vaše nové zrcadlo je velké"], "explain": "{zrcadlo} is neuter: {Velké.}"},
+    {"type": "type", "q": "Answer with “beautiful” ({krásný}): {Jaká je jejich nová zahrada?}", "answer": ["Krásná", "Je krásná", "Ta zahrada je krásná", "Jejich nová zahrada je krásná"], "explain": "{zahrada} is feminine: {Krásná.}"},
+    {"type": "type", "q": "Answer with “black” ({černý}): {Jaký je jeho nový kabát?}", "answer": ["Černý", "Je černý", "Ten kabát je černý", "Jeho nový kabát je černý"], "explain": "{kabát} is masculine: {Černý.}"},
+    {"type": "choice", "q": "Complete the question “What is your new kitchen like?”: <b lang=\"cs\">___ je vaše nová kuchyň?</b>", "options": ["{Jaký}", "{Jaká}", "{Jaké}"], "answer": 1, "shuffle": false, "explain": "{kuchyň} is feminine, and {nová} shows it too."},
+    {"type": "choice", "q": "Complete the question “What is her new name like?”: <b lang=\"cs\">___ je její nové jméno?</b>", "options": ["{Jaký}", "{Jaká}", "{Jaké}"], "answer": 2, "shuffle": false, "explain": "{jméno} is neuter: {Jaké je její nové jméno?}"},
+    {"type": "type", "q": "Complete the question “What is their new house like?”: <b lang=\"cs\">___ je jejich nový dům?</b>", "answer": ["Jaký"], "explain": "{dům} is masculine: {Jaký je jejich nový dům?}"},
+    {"type": "choice", "q": "Complete the question “How are you?”: <b lang=\"cs\">___ se máte?</b>", "options": ["{Jak}", "{Jaký}", "{Jaké}"], "answer": 0, "shuffle": false, "explain": "{Jak} means “how” and never changes. {Jaký} asks about the quality of a thing."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Jaké je tvoje nové pracoviště?", "options": ["{Jaká je tvoje nová práce?}", "{Jaký je tvůj nový šéf?}", "{Jaké je tvoje nové pracoviště?}"], "answer": 2},
+    {"type": "choice", "q": "A friend says {nový auto} in a chat over coffee. What is true?", "options": ["{auto} is masculine", "It is informal spoken Czech; in writing it is {nové auto}", "It is the only correct form"], "answer": 1, "explain": "In speech <b>-ý</b> often replaces <b>-é</b>, but {auto} is still neuter."},
+    {"type": "choice", "q": "Translate into standard written Czech: What is my new car like?", "options": ["{Jaké je moje nové auto?}", "{Jaký je moje nový auto?}", "{Jaká je moje nová auto?}"], "answer": 0, "explain": "{auto} is neuter, so in writing we use <b>-é</b>."},
+    {"type": "type", "q": "Translate into Czech, with {ta}: What is the new book like?", "answer": ["Jaká je ta nová kniha?"], "explain": "{kniha} is feminine: {Jaká je ta nová kniha?}"}
+  ]
+}

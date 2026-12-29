@@ -1,0 +1,87 @@
+{
+  "title": "Drinks: nápoje",
+  "topic": "Food and drink",
+  "intro": "{Dobrý den!} After food comes something to drink. Today you will learn the names of common Czech drinks, from water and coffee to beer and wine, and a few things that go with them, such as a mug, a glass and ice. One drink is {nápoj}, and more drinks are {nápoje}. We will also practise adjectives, so that you can say {černá káva}, {studené pivo} or {horký čaj}.",
+  "goals": [
+    "Name common drinks: {voda}, {čaj}, {káva}, {pivo}, {víno}",
+    "Tell the difference between {perlivá voda} and {neperlivá voda}",
+    "Name what you drink from: {hrnek}, {sklenice}, {láhev}",
+    "Choose the right adjective form: {silný čaj}, {černá káva}, {červené víno}"
+  ],
+  "sections": [
+    {
+      "h": "Water: {voda}",
+      "html": "<p>{voda} is feminine, so every adjective before it ends in -á.</p><table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{voda}</td><td>water</td></tr><tr><td>{pitná voda}</td><td>drinking water</td></tr><tr><td>{neperlivá voda}</td><td>still water</td></tr><tr><td>{perlivá voda}</td><td>sparkling water</td></tr></tbody></table><p>The word {perlivá} is related to {perla}, a pearl. Think of the bubbles as small pearls. The little part <b>ne-</b> at the beginning means “not”, so {neperlivá voda} is water without bubbles.</p><div class=\"tip\">The sign {pitná voda} on a tap or a fountain means that you can drink the water. If you see {nepitná voda}, do not drink it.</div>"
+    },
+    {
+      "h": "Hot drinks and something sweet",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{čaj}</td><td>tea</td></tr><tr><td>{káva}</td><td>coffee</td></tr><tr><td>{kakao}</td><td>cocoa</td></tr><tr><td>{horká čokoláda}</td><td>hot chocolate</td></tr><tr><td>{zmrzlina}</td><td>ice cream</td></tr></tbody></table><p>{čaj} is masculine, {káva}, {čokoláda} and {zmrzlina} are feminine, and {kakao} is neuter. {zmrzlina} is not a drink, of course, but you will find it on the same café menu.</p><div class=\"tip\"><b>Pronunciation:</b> {čaj} rhymes with the English word “eye”: “chai”. In {káva} the first <b>á</b> is long: “kaa-va”. {kakao} has three syllables: “ka-ka-o”. In {zmrzlina} there is no vowel at the beginning. The <b>r</b> does the work of a vowel: “zmr-zli-na”.</div>"
+    },
+    {
+      "h": "Cold drinks",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th></tr></thead><tbody><tr><td>{džus}</td><td>juice</td></tr><tr><td>{ledový čaj}</td><td>iced tea</td></tr><tr><td>{mléko}</td><td>milk</td></tr><tr><td>{mléčný koktejl}</td><td>milkshake</td></tr><tr><td>{pivo}</td><td>beer</td></tr><tr><td>{víno}</td><td>wine</td></tr></tbody></table><p>{džus}, {čaj} and {koktejl} are masculine. {mléko}, {pivo} and {víno} end in -o, so they are neuter.</p><p>Two of these names are built from a word you can learn at the same time:</p><ul><li>{led} is ice, and {ledový čaj} is iced tea.</li><li>{mléko} is milk, and {mléčný koktejl} is a milkshake.</li></ul><div class=\"tip\"><b>Spoken Czech:</b> {mléko} is the correct written form, but in everyday speech most people say {mlíko}. Both are neuter.</div><p>The letters <b>dž</b> in {džus} are one sound, like “j” in “juice”. When Czechs raise a glass, they say {Na zdraví!}, which means “Cheers!” or literally “To health!”</p>"
+    },
+    {
+      "h": "Mug, glass, bottle, ice and lemon",
+      "html": "<table><thead><tr><th>Czech</th><th>English</th><th>Gender</th></tr></thead><tbody><tr><td>{hrnek}</td><td>mug</td><td>masculine - {ten hrnek}</td></tr><tr><td>{sklenice}</td><td>glass</td><td>feminine - {ta sklenice}</td></tr><tr><td>{sklenička}</td><td>small glass</td><td>feminine - {ta sklenička}</td></tr><tr><td>{láhev}</td><td>bottle</td><td>feminine - {ta láhev}</td></tr><tr><td>{led}</td><td>ice</td><td>masculine - {ten led}</td></tr><tr><td>{citron}</td><td>lemon</td><td>masculine - {ten citron}</td></tr></tbody></table><p>Be careful with two of them. {sklenice} ends in -e, but it is feminine. {láhev} ends in a consonant, but it is also feminine: {velká láhev}, a big bottle. The final <b>v</b> of {láhev} sounds like “f”, and the final <b>d</b> of {led} sounds like “t”.</p>"
+    },
+    {
+      "h": "Drinks with adjectives",
+      "html": "<p>The adjective comes before the drink and takes its gender. You need only the last letter: -ý for masculine, -á for feminine and -é for neuter.</p><table><thead><tr><th>Masculine -ý</th><th>Feminine -á</th><th>Neuter -é</th></tr></thead><tbody><tr><td>{silný čaj} - strong tea</td><td>{černá káva} - black coffee</td><td>{studené pivo} - cold beer</td></tr><tr><td>{pomerančový džus} - orange juice</td><td>{studená voda} - cold water</td><td>{červené víno} - red wine</td></tr><tr><td>{horký nápoj} - a hot drink</td><td>{malá sklenice} - a small glass</td><td>{bílé mléko} - white milk</td></tr><tr><td>{velký hrnek} - a big mug</td><td>{čokoládová zmrzlina} - chocolate ice cream</td><td>{sladké kakao} - sweet cocoa</td></tr></tbody></table><p>Flavours are adjectives in Czech. They are made from the noun with the ending -ový: {pomeranč} is an orange and {pomerančový} is orange-flavoured, {jahoda} is a strawberry and {jahodový} is strawberry-flavoured, {čokoláda} is chocolate and {čokoládový} is chocolate-flavoured.</p><div class=\"tip\">Sometimes two adjectives stand before one noun. Both must match it: {dobrý ledový čaj}, {jahodový mléčný koktejl}, {dobrá neperlivá voda}.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>At a reception (formal)</b></p><p>- {Dobrý den. To je káva?}<br>- {Dobrý den. Ne, to je čaj.}<br>- {Je horký?}<br>- {Ano, je horký a silný. A to je černá káva.}<br>- {Děkuji.}</p><p><b>Two friends in a café (informal)</b></p><p>- {Co je to?}<br>- {To je mléčný koktejl.}<br>- {Je čokoládový?}<br>- {Ne, je jahodový. Je sladký a studený.}</p>"
+    }
+  ],
+  "vocab": [
+    ["nápoj", "drink", "masculine - {ten}, more drinks: {nápoje}"],
+    ["voda", "water", "feminine - {ta}"],
+    ["pitná voda", "drinking water", "feminine - {ta}"],
+    ["neperlivá voda", "still water", "feminine - {ta}"],
+    ["perlivá voda", "sparkling water", "feminine - {ta}"],
+    ["čaj", "tea", "masculine - {ten}"],
+    ["ledový čaj", "iced tea", "masculine - {ten}"],
+    ["káva", "coffee", "feminine - {ta}"],
+    ["horká čokoláda", "hot chocolate", "feminine - {ta}"],
+    ["kakao", "cocoa", "neuter - {to}"],
+    ["mléko", "milk", "neuter - {to}, spoken Czech: {mlíko}"],
+    ["mléčný koktejl", "milkshake", "masculine - {ten}"],
+    ["džus", "juice", "masculine - {ten}"],
+    ["pivo", "beer", "neuter - {to}"],
+    ["víno", "wine", "neuter - {to}"],
+    ["citron", "lemon", "masculine - {ten}"],
+    ["led", "ice", "masculine - {ten}"],
+    ["zmrzlina", "ice cream", "feminine - {ta}"],
+    ["hrnek", "mug", "masculine - {ten}"],
+    ["sklenice", "glass", "feminine - {ta}"],
+    ["sklenička", "small glass", "feminine - {ta}"],
+    ["láhev", "bottle", "feminine - {ta}, although it ends in a consonant"],
+    ["studený / studená / studené", "cold", "masculine / feminine / neuter"],
+    ["silný / silná / silné", "strong", ""],
+    ["Na zdraví!", "Cheers!", "when you raise a glass"]
+  ],
+  "summary": "<ul><li>One drink is {nápoj}, and more drinks are {nápoje}.</li><li>Masculine: {čaj}, {džus}, {koktejl}, {hrnek}, {led}, {citron}.</li><li>Feminine: {voda}, {káva}, {čokoláda}, {zmrzlina}, {sklenice}, {láhev}.</li><li>Neuter: {mléko}, {kakao}, {pivo}, {víno}.</li><li>{perlivá voda} has bubbles, {neperlivá voda} does not.</li><li>Adjectives match the drink: {silný čaj}, {černá káva}, {studené pivo}.</li><li>Spoken Czech: {mlíko} for {mléko}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "perlivá voda", "options": ["{perlivá voda}", "{pitná voda}", "{neperlivá voda}"], "answer": 0},
+    {"type": "match", "q": "Match the drinks.", "pairs": [["čaj", "tea"], ["káva", "coffee"], ["mléko", "milk"], ["pivo", "beer"], ["víno", "wine"], ["džus", "juice"]]},
+    {"type": "match", "q": "Match the words.", "pairs": [["hrnek", "mug"], ["sklenice", "glass"], ["láhev", "bottle"], ["led", "ice"], ["zmrzlina", "ice cream"]]},
+    {"type": "choice", "q": "Translate: still water", "options": ["{neperlivá voda}", "{perlivá voda}", "{nepitná voda}"], "answer": 0, "explain": "{perlivá voda} has bubbles, and {nepitná voda} is not safe to drink."},
+    {"type": "type", "q": "Type the Czech word for “water”.", "answer": ["voda"], "explain": "{ta voda}"},
+    {"type": "type", "q": "Type the Czech word for “milk”.", "answer": ["mléko", "mlíko"], "explain": "{to mléko}. The form {mlíko} is spoken Czech."},
+    {"type": "choice", "q": "What gender is {láhev}?", "options": ["masculine - {ten}", "feminine - {ta}", "neuter - {to}"], "answer": 1, "shuffle": false, "explain": "It ends in a consonant, but it is feminine: {ta láhev}."},
+    {"type": "choice", "q": "Complete with “strong” ({silný}): <b lang=\"cs\">To je ___ čaj.</b>", "options": ["{silný}", "{silná}", "{silné}"], "answer": 0, "shuffle": false, "explain": "{čaj} is masculine: {silný čaj}"},
+    {"type": "choice", "q": "Complete with “black” ({černý}): <b lang=\"cs\">To je ___ káva.</b>", "options": ["{černý}", "{černá}", "{černé}"], "answer": 1, "shuffle": false, "explain": "{káva} is feminine: {černá káva}"},
+    {"type": "choice", "q": "Complete with “cold” ({studený}): <b lang=\"cs\">To je ___ pivo.</b>", "options": ["{studený}", "{studená}", "{studené}"], "answer": 2, "shuffle": false, "explain": "{pivo} is neuter: {studené pivo}"},
+    {"type": "choice", "q": "Complete with “orange-flavoured” ({pomerančový}): <b lang=\"cs\">To je ___ džus.</b>", "options": ["{pomerančový}", "{pomerančová}", "{pomerančové}"], "answer": 0, "shuffle": false, "explain": "{džus} is masculine: {pomerančový džus}"},
+    {"type": "choice", "q": "Complete with “big” ({velký}): <b lang=\"cs\">To je ___ láhev.</b>", "options": ["{velký}", "{velká}", "{velké}"], "answer": 1, "shuffle": false, "explain": "{láhev} ends in a consonant but is feminine: {velká láhev}"},
+    {"type": "choice", "q": "Complete with “small” ({malý}): <b lang=\"cs\">To je ___ sklenice.</b>", "options": ["{malý}", "{malá}", "{malé}"], "answer": 1, "shuffle": false, "explain": "{sklenice} ends in -e but is feminine: {malá sklenice}"},
+    {"type": "choice", "q": "Complete with “sweet” ({sladký}): <b lang=\"cs\">To je ___ kakao.</b>", "options": ["{sladký}", "{sladká}", "{sladké}"], "answer": 2, "shuffle": false, "explain": "{kakao} is neuter: {sladké kakao}"},
+    {"type": "type", "q": "Complete with “red” ({červený}): <b lang=\"cs\">To je ___ víno.</b>", "answer": ["červené"], "explain": "{víno} is neuter: {červené víno}"},
+    {"type": "type", "q": "Complete with “white” ({bílý}): <b lang=\"cs\">To je ___ mléko.</b>", "answer": ["bílé"], "explain": "{mléko} is neuter: {bílé mléko}"},
+    {"type": "type", "q": "Complete with “chocolate-flavoured” ({čokoládový}): <b lang=\"cs\">To je ___ zmrzlina.</b>", "answer": ["čokoládová"], "explain": "{zmrzlina} is feminine: {čokoládová zmrzlina}"},
+    {"type": "choice", "q": "Complete with “strawberry-flavoured” ({jahodový}): <b lang=\"cs\">To je ___ mléčný koktejl.</b>", "options": ["{jahodový}", "{jahodová}", "{jahodové}"], "answer": 0, "shuffle": false, "explain": "{mléčný koktejl} is masculine: {jahodový mléčný koktejl}"},
+    {"type": "choice", "q": "Translate: hot chocolate", "options": ["{horká čokoláda}", "{horký čokoláda}", "{horké čokoláda}"], "answer": 0, "explain": "{čokoláda} is feminine, so {horká}."},
+    {"type": "type", "q": "Translate into Czech: It is cold water.", "answer": ["To je studená voda", "Je to studená voda"], "explain": "{To je studená voda.}"}
+  ]
+}

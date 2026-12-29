@@ -1,0 +1,390 @@
+{
+  "title": "Masculine nouns: the groups",
+  "topic": "Noun groups",
+  "intro": "{Dobrý den!} Yesterday you learned which consonants are hard, soft and neutral. Today you will use it. Masculine nouns, the ones with {ten}, are divided into groups by two simple questions. Is it living or non-living? Is it hard or soft? Nouns in the same group take the same endings. At the end you will see the first result: how to say “castles” and “machines”.",
+  "goals": [
+    "Divide masculine nouns into living and non-living",
+    "Use the last letter to see if a noun is hard or soft",
+    "Recognise men with the endings -a and -e: {táta}, {soudce}",
+    "Make the plural of non-living nouns: {hrad}, {hrady}; {stroj}, {stroje}"
+  ],
+  "sections": [
+    {
+      "h": "Question 1: living or non-living?",
+      "html": "<p>The first question is about meaning. <b>Living</b>, in Czech {živé}, means people and animals. <b>Non-living</b>, in Czech {neživé}, means everything else. In textbooks you will see the grammar words {životné} and {neživotné}.</p><ul><li><b>Living:</b> {otec} father, {bratr} brother, {kamarád} friend, {pes} dog, {kůň} horse</li><li><b>Non-living:</b> {dům} house, {česnek} garlic, {čaj} tea, {mobil} mobile phone, {počítač} computer</li></ul><p>In English this is a little like the difference between “who” and “what”. If you ask {Kdo to je?}, who is it, the answer is a person. If you ask {Co to je?}, what is it, the answer is usually a thing.</p><div class=\"tip\">Plants are <b>non-living</b> in Czech grammar. A tree grows, but {strom}, tree, is in the same group as {hrad}, castle. Only people and animals count as living.</div>"
+    },
+    {
+      "h": "Question 2: hard or soft?",
+      "html": "<p>The second question is about the <b>last letter</b>. You know the lists from yesterday:</p><ul><li>Hard, {tvrdé}: {h}, {ch}, {k}, {g}, {r}, {d}, {t}, {n}</li><li>Soft, {měkké}: {ž}, {š}, {č}, {ř}, {c}, {j}, {ď}, {ť}, {ň}</li></ul><p>If the last letter is <b>neutral</b>, the noun is usually hard: {dům}, {strom}, {mobil}, {pes}. There is one important exception. Words for people that end in <b>-tel</b> are soft: {učitel} teacher, {ředitel} director, {přítel} close friend or boyfriend.</p><div class=\"tip\">First check that the noun really is masculine. Some feminine nouns end in a consonant too, for example {ta noc}, night, and {ta loď}, boat. They have their own groups, and you will meet them in the next lesson.</div>"
+    },
+    {
+      "h": "Living nouns: people and animals",
+      "html": "<table><thead><tr><th>Group</th><th>Examples</th></tr></thead><tbody><tr><td>hard</td><td>{pán} gentleman, {kamarád} friend, {bratr} brother, {soused} neighbour, {student} student, {pes} dog</td></tr><tr><td>soft</td><td>{řidič} driver, {kuchař} cook, {učitel} teacher, {muž} man, {otec} father, {kůň} horse</td></tr><tr><td>ending in -a</td><td>{táta} dad, {brácha} brother (informal), {kolega} colleague, and the names {Jirka} and {Honza}</td></tr><tr><td>ending in -e</td><td>{správce} caretaker, {soudce} judge, {průvodce} guide</td></tr></tbody></table><p>The nouns ending in <b>-a</b> look feminine, but they are men, so they are masculine: {ten táta}, {můj brácha}, {dobrý kolega}. {Jirka} is a friendly form of {Jiří}, and {Honza} is a friendly form of {Jan}.</p><p>The nouns ending in <b>-e</b> are mostly jobs: {ten soudce}, {ten správce}. Many of them end in <b>-ce</b>, pronounced “tseh”.</p><div class=\"tip\"><b>Pronunciation:</b> {soudce} is said “SOHT-tseh”: the <b>d</b> sounds like <b>t</b> before {c}. In {průvodce} it is the same. In {řidič} the {di} is soft, and the last letter is “ch” as in “chip”.</div>"
+    },
+    {
+      "h": "Non-living nouns: things",
+      "html": "<table><thead><tr><th>Group</th><th>Examples</th></tr></thead><tbody><tr><td>hard</td><td>{hrad} castle, {vlak} train, {oběd} lunch, {nábytek} furniture, {česnek} garlic, {dárek} gift, {chodník} pavement, {lék} medicine, {med} honey, {cukr} sugar, {hrnek} mug, {listopad} November</td></tr><tr><td>soft</td><td>{stroj} machine, {čaj} tea, {nápoj} drink, {talíř} plate, {pepř} pepper, {nůž} knife, {počítač} computer, {kalendář} calendar, {hrnec} pot, {nástroj} tool or instrument, {kraj} region</td></tr></tbody></table><p>Be careful with two pairs from the kitchen. {cukr}, sugar, ends in {r} and is hard, but {pepř}, pepper, ends in {ř} and is soft. {hrnek}, a mug, ends in {k} and is hard, but {hrnec}, a pot, ends in {c} and is soft.</p><div class=\"tip\">Czech schoolbooks name every group after one model word, called {vzor}. The living models are {pán}, {muž}, {předseda} and {soudce}. The non-living models are {hrad} and {stroj}. If you know that {vlak} works like {hrad}, you know all its endings.</div>"
+    },
+    {
+      "h": "Plural: more than one thing",
+      "html": "<p>Now you can use the groups. For <b>non-living</b> masculine nouns the plural is easy:</p><ul><li><b>hard</b> nouns add <b>-y</b>: {hrad} castle, {hrady} castles</li><li><b>soft</b> nouns add <b>-e</b>: {stroj} machine, {stroje} machines</li></ul><table><thead><tr><th>Hard: one</th><th>Hard: more</th><th>Soft: one</th><th>Soft: more</th></tr></thead><tbody><tr><td>{hrad}</td><td>{hrady}</td><td>{stroj}</td><td>{stroje}</td></tr><tr><td>{vlak}</td><td>{vlaky}</td><td>{čaj}</td><td>{čaje}</td></tr><tr><td>{oběd}</td><td>{obědy}</td><td>{nápoj}</td><td>{nápoje}</td></tr><tr><td>{lék}</td><td>{léky}</td><td>{talíř}</td><td>{talíře}</td></tr><tr><td>{chodník}</td><td>{chodníky}</td><td>{počítač}</td><td>{počítače}</td></tr><tr><td>{mobil}</td><td>{mobily}</td><td>{kalendář}</td><td>{kalendáře}</td></tr></tbody></table><p>It fits yesterday's spelling rule: after a hard consonant we write {y}. With “these” we say {ty}: {ty hrady}, {ty stroje}. And “is” changes to “are”: {To je vlak.} It is a train. {To jsou vlaky.} They are trains.</p><p>Some words also change a little inside:</p><ul><li>The <b>e</b> before the last letter often disappears: {dárek}, {dárky}; {hrnek}, {hrnky}; {hrnec}, {hrnce}.</li><li>The {ů} can change to <b>o</b>: {dům}, {domy}; {nůž}, {nože}.</li></ul><div class=\"tip\">This rule is only for <b>things</b>. People and animals have other plural endings, for example {kamarád}, {kamarádi}. You don't need to learn them today. Some words, such as {nábytek}, furniture, are normally used only in the singular, as in English.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In the kitchen</b></p><p>- {Kde jsou talíře?}<br>- {Talíře jsou na stole.}<br>- {A kde jsou hrnky?}<br>- {Hrnky jsou v kuchyni.}<br>- {A nože?}<br>- {Nože jsou taky na stole.}</p><p><b>Looking at a photo</b></p><p>- {Kdo to je?}<br>- {To je můj táta. Je soudce.}<br>- {A to je tvůj brácha?}<br>- {Ano, to je Honza. Je řidič.}<br>- {A kdo je Jirka?}<br>- {Jirka je můj kamarád. Je učitel.}</p><p>Notice that Czech has no word for “a”: {Je učitel.} means “He is a teacher.”</p>"
+    }
+  ],
+  "vocab": [
+    [
+      "živý / neživý",
+      "living / non-living",
+      ""
+    ],
+    [
+      "pán",
+      "gentleman",
+      "living, hard"
+    ],
+    [
+      "kamarád",
+      "friend",
+      "living, hard"
+    ],
+    [
+      "bratr",
+      "brother",
+      "living, hard"
+    ],
+    [
+      "řidič",
+      "driver",
+      "living, soft"
+    ],
+    [
+      "kuchař",
+      "cook",
+      "living, soft"
+    ],
+    [
+      "učitel",
+      "teacher",
+      "living, soft"
+    ],
+    [
+      "táta",
+      "dad",
+      "living, ends in -a"
+    ],
+    [
+      "brácha",
+      "brother (informal)",
+      "living, ends in -a"
+    ],
+    [
+      "správce",
+      "caretaker, administrator",
+      "living, ends in -e"
+    ],
+    [
+      "soudce",
+      "judge",
+      "living, ends in -e"
+    ],
+    [
+      "hrad",
+      "castle",
+      "hard; plural {hrady}"
+    ],
+    [
+      "vlak",
+      "train",
+      "hard; plural {vlaky}"
+    ],
+    [
+      "oběd",
+      "lunch",
+      "hard; plural {obědy}"
+    ],
+    [
+      "dárek",
+      "gift",
+      "hard; plural {dárky}"
+    ],
+    [
+      "hrnek",
+      "mug",
+      "hard; plural {hrnky}"
+    ],
+    [
+      "dům",
+      "house",
+      "hard; plural {domy}"
+    ],
+    [
+      "lék",
+      "medicine",
+      "hard; plural {léky}"
+    ],
+    [
+      "stroj",
+      "machine",
+      "soft; plural {stroje}"
+    ],
+    [
+      "nástroj",
+      "tool, instrument",
+      "soft; plural {nástroje}"
+    ],
+    [
+      "nápoj",
+      "drink",
+      "soft; plural {nápoje}"
+    ],
+    [
+      "talíř",
+      "plate",
+      "soft; plural {talíře}"
+    ],
+    [
+      "hrnec",
+      "pot",
+      "soft; plural {hrnce}"
+    ],
+    [
+      "nůž",
+      "knife",
+      "soft; plural {nože}"
+    ],
+    [
+      "kraj",
+      "region",
+      "soft; plural {kraje}"
+    ]
+  ],
+  "summary": "<ul><li>Masculine nouns are <b>living</b> (people and animals) or <b>non-living</b> (everything else).</li><li>The last letter shows if they are hard or soft: {vlak} is hard, {čaj} is soft.</li><li>With a neutral last letter most nouns are hard, like {dům}, but people with -tel are soft, like {učitel}.</li><li>Some words for men end in -a, like {táta} and {Honza}, or in -e, like {správce} and {soudce}.</li><li>Plural of non-living hard nouns: -y, as in {hrad}, {hrady}.</li><li>Plural of non-living soft nouns: -e, as in {stroj}, {stroje}.</li></ul>",
+  "exercises": [
+    {
+      "type": "choice",
+      "q": "Which group of masculine nouns is <b>living</b>?",
+      "options": [
+        "{otec}, {pes}, {kůň}",
+        "{dům}, {čaj}, {mobil}",
+        "{strom}, {vlak}, {stroj}"
+      ],
+      "answer": 0,
+      "explain": "Living means people and animals. Trees are non-living in Czech grammar."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {vlak}, train?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "It ends in {k}, so it is hard."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {čaj}, tea?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "It ends in {j}, so it is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {oběd}, lunch?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "It ends in {d}, so it is hard."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {nůž}, knife?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "It ends in {ž}, so it is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {cukr}, sugar?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "It ends in {r}, so it is hard."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {pepř}, pepper?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "It ends in {ř}, so it is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {počítač}, computer?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "It ends in {č}, so it is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {řidič}, driver?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "It ends in {č}, so it is soft."
+    },
+    {
+      "type": "choice",
+      "q": "Is this masculine noun hard or soft: {učitel}, teacher?",
+      "options": [
+        "hard",
+        "soft"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "The letter {l} is neutral, but words for people ending in -tel are soft."
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "hrnec",
+      "options": [
+        "{hrnek}",
+        "{hrnec}",
+        "{hrad}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Translate: dad. The word ends in -a, but it is masculine.",
+      "options": [
+        "{táta}",
+        "{máma}",
+        "{káva}"
+      ],
+      "answer": 0,
+      "explain": "{táta} is a man, so we say {ten táta}."
+    },
+    {
+      "type": "match",
+      "q": "Match the people with their meaning.",
+      "pairs": [
+        [
+          "soudce",
+          "judge"
+        ],
+        [
+          "správce",
+          "caretaker"
+        ],
+        [
+          "kuchař",
+          "cook"
+        ],
+        [
+          "kamarád",
+          "friend"
+        ],
+        [
+          "brácha",
+          "brother"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "q": "Translate: castles",
+      "options": [
+        "{hrade}",
+        "{hrady}",
+        "{hrad}"
+      ],
+      "answer": 1,
+      "explain": "{hrad} is hard, so the plural ends in -y: {hrady}."
+    },
+    {
+      "type": "choice",
+      "q": "Translate: machines",
+      "options": [
+        "{stroje}",
+        "{stroji}",
+        "{stroj}"
+      ],
+      "answer": 0,
+      "explain": "{stroj} is soft, so the plural ends in -e: {stroje}."
+    },
+    {
+      "type": "type",
+      "q": "Type the plural of {vlak}, train.",
+      "answer": [
+        "vlaky"
+      ],
+      "explain": "{vlak} ends in hard {k}: {vlaky}."
+    },
+    {
+      "type": "type",
+      "q": "Type the plural of {talíř}, plate.",
+      "answer": [
+        "talíře"
+      ],
+      "explain": "{talíř} ends in soft {ř}: {talíře}."
+    },
+    {
+      "type": "type",
+      "q": "Type the plural of {dárek}, gift.",
+      "answer": [
+        "dárky"
+      ],
+      "explain": "It is hard, and the e disappears: {dárky}."
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "Nože jsou na stole.",
+      "options": [
+        "{Nůž je na stole.}",
+        "{Nože jsou na stole.}",
+        "{Talíře jsou na stole.}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: They are drinks. Start with <b lang=\"cs\">To jsou</b>.",
+      "answer": [
+        "To jsou nápoje"
+      ],
+      "explain": "{nápoj} is soft: {To jsou nápoje.}"
+    }
+  ]
+}

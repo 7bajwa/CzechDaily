@@ -1,0 +1,90 @@
+{
+  "title": "Adjectives for food",
+  "topic": "Food and drink",
+  "intro": "{Dobrý den!} You already know many foods and drinks. Today you will learn how to describe them: sweet or salty, hot or cold, raw or fried, crispy or soft. All these adjectives work like {dobrý}, {dobrá}, {dobré}, so the grammar is easy. You will also meet one famous trap: two words that look almost the same but mean “hot” and “bitter”.",
+  "goals": [
+    "Describe taste: {sladký}, {slaný}, {kyselý}, {hořký}, {pálivý}",
+    "Hear and say the difference between {horký}, hot, and {hořký}, bitter",
+    "Say how food is prepared: {vařený}, {pečený}, {smažený}",
+    "Match the adjective to the food: {sladký dort}, {slaná polévka}, {pečené kuře}"
+  ],
+  "sections": [
+    {
+      "h": "How does it taste?",
+      "html": "<p>Here are the five basic taste words in all three genders:</p><table><thead><tr><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>English</th></tr></thead><tbody><tr><td>{sladký}</td><td>{sladká}</td><td>{sladké}</td><td>sweet</td></tr><tr><td>{slaný}</td><td>{slaná}</td><td>{slané}</td><td>salty</td></tr><tr><td>{kyselý}</td><td>{kyselá}</td><td>{kyselé}</td><td>sour</td></tr><tr><td>{hořký}</td><td>{hořká}</td><td>{hořké}</td><td>bitter</td></tr><tr><td>{pálivý}</td><td>{pálivá}</td><td>{pálivé}</td><td>hot, spicy</td></tr></tbody></table><ul><li>{sladký dort} - a sweet cake</li><li>{slaná polévka} - a salty soup</li><li>{kyselý citron} - a sour lemon</li><li>{hořká káva} - bitter coffee</li><li>{pálivá omáčka} - a hot, spicy sauce</li></ul><div class=\"tip\">{kyselé zelí}, literally “sour cabbage”, is the Czech name for sauerkraut.</div>"
+    },
+    {
+      "h": "How warm is it?",
+      "html": "<table><thead><tr><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>English</th></tr></thead><tbody><tr><td>{horký}</td><td>{horká}</td><td>{horké}</td><td>hot</td></tr><tr><td>{teplý}</td><td>{teplá}</td><td>{teplé}</td><td>warm</td></tr><tr><td>{studený}</td><td>{studená}</td><td>{studené}</td><td>cold</td></tr><tr><td>{mražený}</td><td>{mražená}</td><td>{mražené}</td><td>frozen</td></tr></tbody></table><ul><li>{horký čaj} - hot tea</li><li>{teplé kakao} - warm cocoa</li><li>{studený džus} - cold juice</li><li>{mražené kuře} - a frozen chicken</li></ul><div class=\"tip\">English uses “hot” for two different things. Czech does not. {horký} is about temperature and {pálivý} is about spice. A soup can be both: {horká a pálivá polévka}.</div>"
+    },
+    {
+      "h": "The trap: {horký} and {hořký}",
+      "html": "<p>Only one small mark makes the difference:</p><ul><li>{horký} with a plain <b>r</b> means <b>hot</b>.</li><li>{hořký} with <b>ř</b> means <b>bitter</b>.</li></ul><p>The plain <b>r</b> is a short tap of the tongue. For <b>ř</b>, say a Czech “r” and “sh” at the same time. Before the letter <b>k</b> it is whispered, without voice. Listen to the pair: {horký}, {hořký}. And once more: {horká}, {hořká}.</p><div class=\"tip\">The two words can change your order in a café. {horká čokoláda} is a cup of hot chocolate. {hořká čokoláda} is dark chocolate, the bitter kind.</div>"
+    },
+    {
+      "h": "How is it prepared?",
+      "html": "<table><thead><tr><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>English</th></tr></thead><tbody><tr><td>{syrový}</td><td>{syrová}</td><td>{syrové}</td><td>raw</td></tr><tr><td>{vařený}</td><td>{vařená}</td><td>{vařené}</td><td>boiled, cooked</td></tr><tr><td>{pečený}</td><td>{pečená}</td><td>{pečené}</td><td>baked, roast</td></tr><tr><td>{smažený}</td><td>{smažená}</td><td>{smažené}</td><td>fried</td></tr><tr><td>{dušený}</td><td>{dušená}</td><td>{dušené}</td><td>stewed</td></tr><tr><td>{grilovaný}</td><td>{grilovaná}</td><td>{grilované}</td><td>grilled</td></tr></tbody></table><ul><li>{syrové rajče} - a raw tomato</li><li>{vařená brambora} - a boiled potato</li><li>{pečené kuře} - a roast chicken</li><li>{smažený sýr} - fried cheese</li><li>{dušené zelí} - stewed cabbage</li><li>{grilované maso} - grilled meat</li></ul><p>{pečený} is used for bread and cakes, where English says “baked”, and also for meat, where English says “roast”. {smažený sýr} is a very popular Czech dish: a thick slice of cheese in breadcrumbs, fried until it is golden.</p><div class=\"tip\">{syrový} with a short <b>y</b> means raw. It has nothing to do with {sýr}, cheese, which has a long <b>ý</b>.</div>"
+    },
+    {
+      "h": "Is it good?",
+      "html": "<table><thead><tr><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>English</th></tr></thead><tbody><tr><td>{chutný}</td><td>{chutná}</td><td>{chutné}</td><td>tasty</td></tr><tr><td>{dobrý}</td><td>{dobrá}</td><td>{dobré}</td><td>good</td></tr><tr><td>{křupavý}</td><td>{křupavá}</td><td>{křupavé}</td><td>crispy, crunchy</td></tr><tr><td>{měkký}</td><td>{měkká}</td><td>{měkké}</td><td>soft</td></tr><tr><td>{tvrdý}</td><td>{tvrdá}</td><td>{tvrdé}</td><td>hard</td></tr><tr><td>{mastný}</td><td>{mastná}</td><td>{mastné}</td><td>fatty, greasy</td></tr></tbody></table><ul><li>{chutný dort} - a tasty cake</li><li>{křupavé pečivo} - crispy rolls</li><li>{měkká rýže} - soft rice</li><li>{tvrdé pečivo} - hard, old rolls</li><li>{mastné jídlo} - greasy food</li></ul><p>In {měkký} the letters <b>mě</b> sound like “mnye”: “mnyeh-kee”. In {mastný} the <b>t</b> is usually silent: “mas-nee”. {měkký} and {tvrdý} are opposites.</p>"
+    },
+    {
+      "h": "Asking about food",
+      "html": "<p>You know the question words {jaký}, {jaká} and {jaké}, “what is it like?”. Now you can use them at the table:</p><ul><li>{Jaký je ten čaj? Je horký.} - What is the tea like? It is hot.</li><li>{Jaká je ta polévka? Je slaná.} - What is the soup like? It is salty.</li><li>{Jaké je to maso? Je měkké.} - What is the meat like? It is soft.</li></ul><p>The question word, {ten}, {ta} or {to}, and the adjective all follow the same noun. Remember the -e words: {rýže} is feminine, but {kuře} and {rajče} are neuter.</p>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>Lunch</b></p><p>- {Jaká je polévka?}<br>- {Je horká, ale slaná.}<br>- {A jaké je kuře?}<br>- {Kuře je pečené, křupavé a chutné!}</p><p><b>In a café</b></p><p>- {Ta káva je hořká!}<br>- {Ano, to je černá káva. A jaký je dort?}<br>- {Dort je sladký a měkký. Je dobrý.}<br>- {A čaj?}<br>- {Čaj je studený.}</p>"
+    }
+  ],
+  "vocab": [
+    ["sladký / sladká / sladké", "sweet", "masculine / feminine / neuter"],
+    ["slaný / slaná / slané", "salty", ""],
+    ["kyselý / kyselá / kyselé", "sour", ""],
+    ["hořký / hořká / hořké", "bitter", "with {ř}"],
+    ["pálivý / pálivá / pálivé", "hot, spicy", "taste, not temperature"],
+    ["horký / horká / horké", "hot", "temperature, with a plain {r}"],
+    ["teplý / teplá / teplé", "warm", ""],
+    ["studený / studená / studené", "cold", ""],
+    ["mražený / mražená / mražené", "frozen", ""],
+    ["syrový / syrová / syrové", "raw", "short y, not like {sýr}"],
+    ["vařený / vařená / vařené", "boiled, cooked", ""],
+    ["pečený / pečená / pečené", "baked, roast", ""],
+    ["smažený / smažená / smažené", "fried", ""],
+    ["dušený / dušená / dušené", "stewed", ""],
+    ["grilovaný / grilovaná / grilované", "grilled", ""],
+    ["chutný / chutná / chutné", "tasty", ""],
+    ["dobrý / dobrá / dobré", "good", ""],
+    ["křupavý / křupavá / křupavé", "crispy, crunchy", ""],
+    ["měkký / měkká / měkké", "soft", "opposite of {tvrdý}"],
+    ["tvrdý / tvrdá / tvrdé", "hard", "opposite of {měkký}"],
+    ["mastný / mastná / mastné", "fatty, greasy", ""],
+    ["smažený sýr", "fried cheese", "masculine - {ten}, a popular Czech dish"],
+    ["hořká čokoláda", "dark chocolate", "feminine - {ta}"],
+    ["kyselé zelí", "sauerkraut", "neuter - {to}"]
+  ],
+  "summary": "<ul><li>Taste: {sladký}, {slaný}, {kyselý}, {hořký}, {pálivý}.</li><li>Temperature: {horký}, {teplý}, {studený}, {mražený}.</li><li>Preparation: {syrový}, {vařený}, {pečený}, {smažený}, {dušený}, {grilovaný}.</li><li>Quality: {chutný}, {dobrý}, {křupavý}, {měkký}, {tvrdý}, {mastný}.</li><li>{horký} is hot and {hořký} is bitter.</li><li>{horký} is hot in temperature, {pálivý} is hot in taste.</li><li>The adjective matches the food: {sladký dort}, {slaná polévka}, {pečené kuře}.</li></ul>",
+  "exercises": [
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "hořký", "options": ["{hořký}", "{horký}", "{mokrý}"], "answer": 0},
+    {"type": "match", "q": "Match the tastes.", "pairs": [["sladký", "sweet"], ["slaný", "salty"], ["kyselý", "sour"], ["hořký", "bitter"], ["pálivý", "spicy"]]},
+    {"type": "match", "q": "Match the ways of preparing food.", "pairs": [["syrový", "raw"], ["vařený", "boiled"], ["pečený", "baked"], ["smažený", "fried"], ["dušený", "stewed"], ["grilovaný", "grilled"]]},
+    {"type": "match", "q": "Match the words.", "pairs": [["křupavý", "crispy"], ["měkký", "soft"], ["tvrdý", "hard"], ["mastný", "fatty"], ["chutný", "tasty"]]},
+    {"type": "choice", "q": "Which word means “hot” in temperature?", "options": ["{horký}", "{hořký}", "{pálivý}"], "answer": 0, "explain": "{hořký} is bitter and {pálivý} is spicy."},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "horká čokoláda", "options": ["{horká čokoláda}", "{hořká čokoláda}", "{sladká čokoláda}"], "answer": 0},
+    {"type": "type", "q": "Type the opposite of {horký}, in the masculine form.", "answer": ["studený", "chladný"], "explain": "{horký} is hot, {studený} is cold."},
+    {"type": "choice", "q": "Complete with “sweet” ({sladký}): <b lang=\"cs\">To je ___ cukr.</b>", "options": ["{sladký}", "{sladká}", "{sladké}"], "answer": 0, "shuffle": false, "explain": "{cukr} is masculine: {sladký cukr}"},
+    {"type": "choice", "q": "Complete with “salty” ({slaný}): <b lang=\"cs\">To je ___ polévka.</b>", "options": ["{slaný}", "{slaná}", "{slané}"], "answer": 1, "shuffle": false, "explain": "{polévka} is feminine: {slaná polévka}"},
+    {"type": "choice", "q": "Complete with “sour” ({kyselý}): <b lang=\"cs\">To je ___ citron.</b>", "options": ["{kyselý}", "{kyselá}", "{kyselé}"], "answer": 0, "shuffle": false, "explain": "{citron} is masculine: {kyselý citron}"},
+    {"type": "choice", "q": "Complete with “bitter” ({hořký}): <b lang=\"cs\">To je ___ káva.</b>", "options": ["{hořký}", "{hořká}", "{hořké}"], "answer": 1, "shuffle": false, "explain": "{káva} is feminine: {hořká káva}"},
+    {"type": "type", "q": "Complete with “spicy” ({pálivý}): <b lang=\"cs\">To je ___ omáčka.</b>", "answer": ["pálivá"], "explain": "{omáčka} is feminine: {pálivá omáčka}"},
+    {"type": "choice", "q": "Complete with “warm” ({teplý}): <b lang=\"cs\">To je ___ kakao.</b>", "options": ["{teplý}", "{teplá}", "{teplé}"], "answer": 2, "shuffle": false, "explain": "{kakao} is neuter: {teplé kakao}"},
+    {"type": "choice", "q": "Complete with “frozen” ({mražený}): <b lang=\"cs\">To je ___ kuře.</b>", "options": ["{mražený}", "{mražená}", "{mražené}"], "answer": 2, "shuffle": false, "explain": "{kuře} ends in -e and is neuter: {mražené kuře}"},
+    {"type": "type", "q": "Complete with “boiled” ({vařený}): <b lang=\"cs\">To je ___ brambora.</b>", "answer": ["vařená"], "explain": "{brambora} is feminine: {vařená brambora}"},
+    {"type": "choice", "q": "Complete with “fried” ({smažený}): <b lang=\"cs\">To je ___ sýr.</b>", "options": ["{smažený}", "{smažená}", "{smažené}"], "answer": 0, "shuffle": false, "explain": "{sýr} is masculine: {smažený sýr}"},
+    {"type": "choice", "q": "Complete with “stewed” ({dušený}): <b lang=\"cs\">To je ___ zelí.</b>", "options": ["{dušený}", "{dušená}", "{dušené}"], "answer": 2, "shuffle": false, "explain": "{zelí} ends in long -í and is neuter: {dušené zelí}"},
+    {"type": "type", "q": "Complete with “grilled” ({grilovaný}): <b lang=\"cs\">To je ___ maso.</b>", "answer": ["grilované"], "explain": "{maso} is neuter: {grilované maso}"},
+    {"type": "choice", "q": "Complete with “soft” ({měkký}): <b lang=\"cs\">To je ___ rýže.</b>", "options": ["{měkký}", "{měkká}", "{měkké}"], "answer": 1, "shuffle": false, "explain": "{rýže} ends in -e but is feminine: {měkká rýže}"},
+    {"type": "type", "q": "Translate into Czech: The cake is tasty.", "answer": ["Ten dort je chutný", "Dort je chutný", "Ten dort je dobrý", "Dort je dobrý"], "explain": "{Ten dort je chutný.}"}
+  ]
+}

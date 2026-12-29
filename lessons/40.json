@@ -1,0 +1,397 @@
+{
+  "title": "Food and drink: short sentences",
+  "topic": "Food and drink",
+  "intro": "{Dobrý den!} In the last few days you learned the names of food and drinks, and adjectives such as {sladký}, sweet, and {horký}, hot. Today you will put them together. You will ask and answer three simple questions: What is it? What is it like? And where is it? There is no new grammar. The only thing to watch is the gender of the noun, because the adjective must match it.",
+  "goals": [
+    "Name food and drink with an adjective: {To je červené víno.}",
+    "Ask and say what something is like: {Jaký je tvůj čaj?} {Můj čaj není sladký.}",
+    "Join two adjectives with {a}: {Omáčka je horká a pálivá.}",
+    "Say where the food is: {na stole}, {v kuchyni}, {v ledničce}"
+  ],
+  "sections": [
+    {
+      "h": "Question 1: What is it?",
+      "html": "<p>The question is {Co to je?} The answer starts with {To je}, then comes the adjective, and then the noun:</p><ul><li>{Co to je? To je červené víno.} - What is it? It is red wine.</li><li>{Co to je? To je žlutý citron.} - What is it? It is a yellow lemon.</li><li>{Co to je? To je kyselé zelí.} - What is it? It is sauerkraut, literally sour cabbage.</li><li>{Co to je? To je horká káva.} - What is it? It is hot coffee.</li></ul><p>Look at the endings. {citron} is masculine, so the adjective ends in <b>-ý</b>. {káva} is feminine, so it ends in <b>-á</b>. {víno} and {zelí} are neuter, so it ends in <b>-é</b>.</p><div class=\"tip\">You may see lemon written in two ways: {citron} with a short o, or {citrón} with a long {ó}. Both are correct.</div>"
+    },
+    {
+      "h": "Question 2: What is it like?",
+      "html": "<p>To ask what something is like, use {jaký}, {jaká} or {jaké}. The question word follows the gender too, so it already tells you which ending the answer needs.</p><table><thead><tr><th>Gender</th><th>Question</th><th>Answer</th></tr></thead><tbody><tr><td>masculine</td><td>{Jaký je tvůj čaj?}</td><td>{Můj čaj není sladký. Kde je cukr?} My tea is not sweet. Where is the sugar?</td></tr><tr><td>masculine</td><td>{Jaký je tvůj oběd?}</td><td>{Můj oběd je moc dobrý.} My lunch is very good.</td></tr><tr><td>feminine</td><td>{Jaká je vařená rýže?}</td><td>{Vařená rýže je měkká.} Boiled rice is soft.</td></tr><tr><td>feminine</td><td>{Jaká je ta polévka?}</td><td>{Polévka je moc dobrá.} The soup is very good.</td></tr><tr><td>neuter</td><td>{Jaké je vejce?}</td><td>{Vejce není vařené, je syrové.} The egg is not boiled, it is raw.</td></tr><tr><td>neuter</td><td>{Jaké je pivo?}</td><td>{Pivo není dobré, je hořké.} The beer is not good, it is bitter.</td></tr></tbody></table><p>To say “is not”, use {není}. It is one word, and it replaces {je}: {čaj je sladký}, the tea is sweet; {čaj není sladký}, the tea is not sweet.</p><div class=\"tip\"><b>The word {moc}</b> before an adjective means “very”: {moc dobrý}, very good. With something unpleasant it often means “too”: {Čaj je moc sladký.} The tea is too sweet. It is pronounced “mots” and it never changes.</div>"
+    },
+    {
+      "h": "Two adjectives in one sentence",
+      "html": "<p>You can describe one thing with two adjectives. Join them with {a}, which means “and”. Both adjectives must have the same ending, because they describe the same noun.</p><ul><li>{Citron je žlutý a kyselý.} - The lemon is yellow and sour.</li><li>{Omáčka je horká a pálivá.} - The sauce is hot and spicy.</li><li>{Moje káva je horká a sladká.} - My coffee is hot and sweet.</li><li>{Mléko je bílé a studené.} - The milk is white and cold.</li><li>{Víno je bílé a červené.} - Wine is white and red.</li><li>{Můj smažený sýr není dobrý, je studený a mastný.} - My fried cheese is not good, it is cold and greasy.</li></ul><p>In the last sentence even {smažený}, fried, has the masculine ending, because {sýr} is masculine. {Smažený sýr} is a popular Czech meal: a thick slice of cheese fried in breadcrumbs.</p><div class=\"tip\"><b>Three words for “hot” and “bitter”.</b> {horký} is hot to touch, like fresh coffee. {pálivý} is hot like chilli. And {hořký}, with {ř}, is bitter. Compare: {horká káva} is hot coffee, but {hořká káva} is bitter coffee.</div>"
+    },
+    {
+      "h": "Question 3: Where is it?",
+      "html": "<p>The question word {kde} means “where”. Learn these three answers as ready-made phrases:</p><ul><li>{na stole} - on the table</li><li>{v kuchyni} - in the kitchen</li><li>{v ledničce} - in the fridge</li></ul><p>Now use them in questions and answers:</p><ul><li>{Kde je čaj? Čaj je na stole.} - Where is the tea? The tea is on the table.</li><li>{Kde je okurka? Okurka je na stole.} - Where is the cucumber? The cucumber is on the table.</li><li>{Kde je pečivo? Pečivo je v kuchyni.} - Where is the bread and pastry? It is in the kitchen.</li><li>{Kde je káva? Káva je v kuchyni.} - Where is the coffee? The coffee is in the kitchen.</li><li>{Kde je chleba? Chleba není v kuchyni.} - Where is the bread? The bread is not in the kitchen.</li><li>{Kde je maso? Maso je v ledničce.} - Where is the meat? The meat is in the fridge.</li><li>{Kde je mléko? Mléko není v ledničce.} - Where is the milk? The milk is not in the fridge.</li></ul><div class=\"tip\"><b>Pronunciation:</b> say the small word and the noun together, as one word. In {na stole} the stress is on {na}: <b>NA</b>-stole. In {v kuchyni} the <b>v</b> sounds like <b>f</b>: “fkuchyni”.</div>"
+    },
+    {
+      "h": "What is on the table?",
+      "html": "<p>You can also turn the sentence around and start with the place. Ask with {co}, what:</p><ul><li>{Co je na stole? Na stole je červené a bílé víno.} - What is on the table? There is red and white wine on the table.</li><li>{Co je v kuchyni? V kuchyni je pitná voda.} - What is in the kitchen? There is drinking water in the kitchen.</li><li>{Co je v ledničce? V ledničce je čokoládová zmrzlina.} - What is in the fridge? There is chocolate ice cream in the fridge.</li></ul><p>English needs “there is”. Czech needs only {je}. The place comes first and the new information comes last.</p><div class=\"tip\"><b>Do not mix up the three question words.</b> {Co je na stole?} asks for a thing. {Kde je čaj?} asks for a place. {Jaký je čaj?} asks what the tea is like.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In a restaurant (formal)</b></p><p>- {Dobrý den. Jaká je ta polévka?}<br>- {Dobrý den. Polévka je moc dobrá. Je horká a trochu pálivá.}<br>- {A co to je?}<br>- {To je smažený sýr. Je teplý a křupavý.}<br>- {Děkuji.}</p><p>The word {trochu} means “a little”, and {křupavý} means crispy.</p><p><b>At home (informal)</b></p><p>- {Kde je chleba?}<br>- {Chleba je na stole.}<br>- {A co je v ledničce?}<br>- {V ledničce je studené mléko a bílé víno.}<br>- {Jaký je tvůj čaj?}<br>- {Můj čaj není sladký. Kde je cukr?}</p>"
+    }
+  ],
+  "vocab": [
+    [
+      "Co to je?",
+      "What is it?",
+      ""
+    ],
+    [
+      "Kde je…?",
+      "Where is…?",
+      ""
+    ],
+    [
+      "jaký / jaká / jaké",
+      "what like, what kind of",
+      "masculine / feminine / neuter"
+    ],
+    [
+      "není",
+      "is not",
+      "the opposite of {je}"
+    ],
+    [
+      "moc",
+      "very; too",
+      "{moc dobrý}"
+    ],
+    [
+      "na stole",
+      "on the table",
+      ""
+    ],
+    [
+      "v kuchyni",
+      "in the kitchen",
+      ""
+    ],
+    [
+      "v ledničce",
+      "in the fridge",
+      ""
+    ],
+    [
+      "čaj",
+      "tea",
+      "masculine - {ten}"
+    ],
+    [
+      "cukr",
+      "sugar",
+      "masculine - {ten}"
+    ],
+    [
+      "citron",
+      "lemon",
+      "masculine - {ten}"
+    ],
+    [
+      "oběd",
+      "lunch",
+      "masculine - {ten}"
+    ],
+    [
+      "chleba",
+      "bread",
+      "masculine - {ten}; also {chléb}"
+    ],
+    [
+      "smažený sýr",
+      "fried cheese",
+      "masculine - {ten}"
+    ],
+    [
+      "káva",
+      "coffee",
+      "feminine - {ta}"
+    ],
+    [
+      "omáčka",
+      "sauce",
+      "feminine - {ta}"
+    ],
+    [
+      "polévka",
+      "soup",
+      "feminine - {ta}"
+    ],
+    [
+      "rýže",
+      "rice",
+      "feminine - {ta}"
+    ],
+    [
+      "okurka",
+      "cucumber",
+      "feminine - {ta}"
+    ],
+    [
+      "zmrzlina",
+      "ice cream",
+      "feminine - {ta}"
+    ],
+    [
+      "pitná voda",
+      "drinking water",
+      "feminine - {ta}"
+    ],
+    [
+      "kyselé zelí",
+      "sauerkraut",
+      "neuter - {to}"
+    ],
+    [
+      "vejce",
+      "egg",
+      "neuter - {to}"
+    ],
+    [
+      "maso",
+      "meat",
+      "neuter - {to}"
+    ],
+    [
+      "pečivo",
+      "bread rolls and pastry",
+      "neuter - {to}"
+    ]
+  ],
+  "summary": "<ul><li>{Co to je?} asks what something is: {To je červené víno.}</li><li>{Jaký}, {jaká}, {jaké} ask what something is like: {Jaký je tvůj čaj? Můj čaj není sladký.}</li><li>The adjective always matches the noun: {žlutý citron}, {horká káva}, {kyselé zelí}.</li><li>Two adjectives have the same ending: {Omáčka je horká a pálivá.}</li><li>{Kde je} asks for a place: {na stole}, {v kuchyni}, {v ledničce}.</li><li>Remember: {horký} is hot, {pálivý} is spicy, {hořký} is bitter.</li></ul>",
+  "exercises": [
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "horká káva",
+      "options": [
+        "{hořká káva}",
+        "{horká káva}",
+        "{sladká káva}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match",
+      "q": "Match the Czech phrase with its meaning.",
+      "pairs": [
+        [
+          "na stole",
+          "on the table"
+        ],
+        [
+          "v kuchyni",
+          "in the kitchen"
+        ],
+        [
+          "v ledničce",
+          "in the fridge"
+        ],
+        [
+          "pitná voda",
+          "drinking water"
+        ],
+        [
+          "kyselé zelí",
+          "sauerkraut"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "q": "Complete with “red” ({červený}): <b lang=\"cs\">Co to je? To je ___ víno.</b>",
+      "options": [
+        "{červený}",
+        "{červená}",
+        "{červené}"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "{víno} is neuter: {To je červené víno.}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete with “yellow” ({žlutý}): <b lang=\"cs\">Co to je? To je ___ citron.</b>",
+      "options": [
+        "{žlutý}",
+        "{žlutá}",
+        "{žluté}"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "{citron} is masculine: {To je žlutý citron.}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete with “sour” ({kyselý}): <b lang=\"cs\">Co to je? To je ___ zelí.</b>",
+      "options": [
+        "{kyselý}",
+        "{kyselá}",
+        "{kyselé}"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "{zelí} ends in long -í, so it is neuter: {To je kyselé zelí.}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete with “sweet” ({sladký}): <b lang=\"cs\">Můj čaj není ___. Kde je cukr?</b>",
+      "options": [
+        "{sladký}",
+        "{sladká}",
+        "{sladké}"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "{čaj} is masculine: {Můj čaj není sladký.}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete with “soft” ({měkký}): <b lang=\"cs\">Vařená rýže je ___.</b>",
+      "options": [
+        "{měkký}",
+        "{měkká}",
+        "{měkké}"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{rýže} is feminine. The word {vařená} shows it too: {Vařená rýže je měkká.}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete with “raw” ({syrový}): <b lang=\"cs\">Vejce není vařené, je ___.</b>",
+      "options": [
+        "{syrový}",
+        "{syrová}",
+        "{syrové}"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "{vejce} is neuter: {Vejce není vařené, je syrové.}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete the question about soup: <b lang=\"cs\">___ je ta polévka? Polévka je moc dobrá.</b>",
+      "options": [
+        "{Jaký}",
+        "{Jaká}",
+        "{Jaké}"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{polévka} is feminine: {Jaká je ta polévka?}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete the question: <b lang=\"cs\">___ je maso? Maso je v ledničce.</b>",
+      "options": [
+        "{Kde}",
+        "{Co}",
+        "{Jaké}"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "The answer is a place, so ask {kde}: {Kde je maso?}"
+    },
+    {
+      "type": "choice",
+      "q": "Complete the question: <b lang=\"cs\">___ je na stole? Na stole je bílé víno.</b>",
+      "options": [
+        "{Kde}",
+        "{Co}",
+        "{Jaké}"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "The answer is a thing, so ask {co}: {Co je na stole?}"
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "Chleba není v kuchyni.",
+      "options": [
+        "{Chleba je v kuchyni.}",
+        "{Chleba není v kuchyni.}",
+        "{Chleba není v ledničce.}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "type",
+      "q": "Complete with “good”: <b lang=\"cs\">Můj oběd je moc ___.</b>",
+      "answer": [
+        "dobrý"
+      ],
+      "explain": "{oběd} is masculine: {Můj oběd je moc dobrý.}"
+    },
+    {
+      "type": "type",
+      "q": "Complete with “spicy” ({pálivý}): <b lang=\"cs\">Omáčka je horká a ___.</b>",
+      "answer": [
+        "pálivá"
+      ],
+      "explain": "{omáčka} is feminine: {Omáčka je horká a pálivá.}"
+    },
+    {
+      "type": "type",
+      "q": "Complete with “cold”: <b lang=\"cs\">Mléko je bílé a ___.</b>",
+      "answer": [
+        "studené"
+      ],
+      "explain": "{mléko} is neuter: {Mléko je bílé a studené.}"
+    },
+    {
+      "type": "type",
+      "q": "Complete with “chocolate” ({čokoládový}): <b lang=\"cs\">V ledničce je ___ zmrzlina.</b>",
+      "answer": [
+        "čokoládová"
+      ],
+      "explain": "{zmrzlina} is feminine: {V ledničce je čokoládová zmrzlina.}"
+    },
+    {
+      "type": "choice",
+      "q": "Your friend says: {Můj smažený sýr není dobrý, je studený a mastný.} What is wrong with the cheese?",
+      "options": [
+        "It is cold and greasy",
+        "It is raw and sour",
+        "It is too spicy"
+      ],
+      "answer": 0,
+      "explain": "{studený} is cold and {mastný} is greasy."
+    },
+    {
+      "type": "choice",
+      "q": "Translate: The beer is bitter.",
+      "options": [
+        "{Pivo je horké.}",
+        "{Pivo je hořké.}",
+        "{Pivo je hořký.}"
+      ],
+      "answer": 1,
+      "explain": "{hořké} with {ř} is bitter. {horké} is hot."
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: Where is the coffee?",
+      "answer": [
+        "Kde je káva",
+        "Kde je kafe"
+      ],
+      "explain": "{Kde je káva?}"
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: It is hot coffee.",
+      "answer": [
+        "To je horká káva",
+        "Je to horká káva",
+        "To je horké kafe",
+        "Je to horké kafe"
+      ],
+      "explain": "{To je horká káva.}"
+    }
+  ]
+}

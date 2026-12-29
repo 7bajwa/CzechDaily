@@ -1,0 +1,91 @@
+{
+  "title": "Small and big letters",
+  "topic": "Reading and writing",
+  "intro": "{Dobrý den!} In the last lesson you learned the words {velké písmeno}, big letter, and {malé písmeno}, small letter. Today you will learn when to use them. Many rules are the same as in English, but some are different: for example, days and months start with a small letter in Czech. If your own language uses a different script, this topic may be harder for you, but it is worth the time, especially if you plan to take the A2 exam.",
+  "goals": [
+    "Use a big letter for names: {Praha}, {Eva Nováková}, {Česká televize}",
+    "Use a small letter for days and months: {pondělí}, {leden}",
+    "Write {Čech} and {Češka} with a big letter, but {český} and {čeština} with a small one",
+    "Know how to practise writing small letters by hand"
+  ],
+  "sections": [
+    {
+      "h": "Two sizes of every letter",
+      "html": "<p>Every Czech letter has two forms:</p><ul><li>{velké písmeno}, a big letter: <b>A B C D E F</b></li><li>{malé písmeno}, a small letter: <b>a b c d e f</b></li></ul><p>Letters with a hook or a stick work in the same way, and the mark stays: big <b>Č</b> and small <b>č</b>, big <b>Š</b> and small <b>š</b>, big <b>Ú</b> and small <b>ú</b>.</p><div class=\"tip\">The Czech letter <b>ch</b> is one letter written with two signs. At the start of a name only the first sign is big: {Chorvatsko}, Croatia.</div>"
+    },
+    {
+      "h": "Writing by hand",
+      "html": "<p>Printed letters and letters written by hand can look quite different. In Czech schools children learn to write by hand with joined letters, so handwriting from a Czech friend or doctor may be difficult to read at first.</p><p>Do not write everything in big letters only. You need small letters for normal writing, and also for the A2 exam. How can you learn them?</p><ul><li>A good teacher can show you how to write each letter.</li><li>Books for Czech schoolchildren are sold in bookshops, and you can use them too. An exercise book for learning to write is called {písanka}.</li><li>Copy a few short Czech sentences by hand every day.</li></ul>"
+    },
+    {
+      "h": "Big letters: names",
+      "html": "<p>A big letter is used at the start of every sentence and at the start of names:</p><table><thead><tr><th>What</th><th>Examples</th></tr></thead><tbody><tr><td>people</td><td>{Jack}, {Jane}, {Eva Nováková}, {Václav Havel}</td></tr><tr><td>animals</td><td>{Max}, {Micka}</td></tr><tr><td>countries, cities and towns</td><td>{Česko}, {Praha}, {Brno}</td></tr><tr><td>continents and rivers</td><td>{Evropa}, {Afrika}, {Vltava}, {Nil}</td></tr><tr><td>streets and squares</td><td>{Dlouhá}, {Václavské náměstí}</td></tr><tr><td>companies and organisations</td><td>{Česká televize}, {Česká národní banka}</td></tr><tr><td>books and films</td><td>{Babička}</td></tr></tbody></table><p>{Babička} means “Grandmother”. It is a famous Czech book by the writer {Božena Němcová}. When you speak about your own grandmother, {babička} is an ordinary word and has a small letter.</p><p>The words for city, river and Mr or Mrs are ordinary words, so they are small: {město Brno}, {řeka Vltava}, {pan Novák}, {paní Nováková}.</p>"
+    },
+    {
+      "h": "Names with more words",
+      "html": "<p>In English almost every word of a name is big: Czech National Bank. In Czech usually only the <b>first word</b> is big:</p><ul><li>{Česká republika} - the Czech Republic</li><li>{Česká národní banka} - the Czech National Bank</li><li>{Česká televize} - Czech Television</li><li>{Václavské náměstí} - Wenceslas Square</li><li>{Hlavní nádraží} - the name of a metro station in Prague</li></ul><p>Names of cities and towns are different. There, each main word is big: {Karlovy Vary}, {Mladá Boleslav}.</p><div class=\"tip\">{Hlavní nádraží} has a big <b>H</b> when it is the name of the metro station. When you only mean “the main railway station” in some town, it is not a name, so it is small: {To je hlavní nádraží.}</div>"
+    },
+    {
+      "h": "Small letters: days and months",
+      "html": "<p>In English you write Monday and January with a big letter. In Czech, days and months are ordinary words with a small letter.</p><p><b>Days of the week:</b></p><ul><li>{pondělí} - Monday</li><li>{úterý} - Tuesday</li><li>{středa} - Wednesday</li><li>{čtvrtek} - Thursday</li><li>{pátek} - Friday</li><li>{sobota} - Saturday</li><li>{neděle} - Sunday</li></ul><p><b>Months:</b></p><ul><li>{leden}, {únor}, {březen} - January, February, March</li><li>{duben}, {květen}, {červen} - April, May, June</li><li>{červenec}, {srpen}, {září} - July, August, September</li><li>{říjen}, {listopad}, {prosinec} - October, November, December</li></ul><p>Of course, at the start of a sentence even these words have a big letter: {Pondělí je první den.} It means: Monday is the first day.</p><div class=\"tip\">You do not have to remember all the months today. Just notice that they are small. And be careful with two similar words: {červen} is June, but {červenec} is July.</div>"
+    },
+    {
+      "h": "Czech person, Czech language",
+      "html": "<p>In English the word “Czech” always has a big letter. Czech makes a difference between a person and everything else.</p><p><b>Big letter:</b> a person from a country.</p><ul><li>{Čech} - a Czech man, {Češka} - a Czech woman</li><li>{Angličan} - an Englishman, {Angličanka} - an Englishwoman</li></ul><p><b>Small letter:</b> languages and adjectives.</p><ul><li>{čeština} - the Czech language, {angličtina} - the English language</li><li>{český} - Czech, as an adjective: {český film}, {česká kniha}, {české město}</li><li>{anglický} - English, as an adjective: {anglický čaj}</li><li>{Mluvím česky.} - I speak Czech.</li></ul><p>So why is there a big letter in {Česká republika}? Because {Česká} is the first word of an official name.</p><div class=\"tip\">The word {já}, “I”, is also small in Czech, unless it starts the sentence: {Eva a já}, Eva and I.</div>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>Two friends (informal)</b></p><p>- {Ahoj, Evo! Jsi Češka?}<br>- {Ano, jsem Češka. A ty?}<br>- {Já jsem Angličan. Dnes je pondělí?}<br>- {Ne, dnes je úterý.}</p><p><b>At an office (formal)</b></p><p>- {Dobrý den. Vaše jméno?}<br>- {Eva Nováková.}<br>- {A město?}<br>- {Karlovy Vary.}<br>- {Velké K a velké V?}<br>- {Ano, velké K a velké V.}</p><p>{dnes} means “today”.</p>"
+    }
+  ],
+  "vocab": [
+    ["velké písmeno", "big letter, capital letter", ""],
+    ["malé písmeno", "small letter", ""],
+    ["písanka", "handwriting exercise book", "feminine - {ta}"],
+    ["Česko", "Czechia", "big letter"],
+    ["Česká republika", "the Czech Republic", "only the first word is big"],
+    ["Praha", "Prague", "big letter"],
+    ["Hlavní nádraží", "a metro station in Prague", "as an ordinary phrase it means “main railway station”"],
+    ["Čech / Češka", "Czech man / Czech woman", "big letter"],
+    ["český", "Czech (adjective)", "small letter"],
+    ["čeština", "the Czech language", "small letter"],
+    ["řeka", "river", "feminine - {ta}"],
+    ["dnes", "today", ""],
+    ["pondělí", "Monday", "small letter"],
+    ["úterý", "Tuesday", "small letter"],
+    ["středa", "Wednesday", "small letter"],
+    ["čtvrtek", "Thursday", "small letter"],
+    ["pátek", "Friday", "small letter"],
+    ["sobota", "Saturday", "small letter"],
+    ["neděle", "Sunday", "small letter"],
+    ["leden", "January", "small letter"],
+    ["únor", "February", "small letter"],
+    ["březen", "March", "small letter"],
+    ["červen", "June", "small letter"],
+    ["září", "September", "small letter"],
+    ["prosinec", "December", "small letter"]
+  ],
+  "summary": "<ul><li>Big letter: the start of a sentence and names of people, animals, places, organisations, books and films.</li><li>In names with more words, usually only the first word is big: {Česká republika}, {Česká národní banka}, {Hlavní nádraží}.</li><li>In names of cities and towns each main word is big: {Karlovy Vary}.</li><li>Small letter: days and months, for example {pondělí} and {leden}.</li><li>People have a big letter: {Čech}, {Češka}. Languages and adjectives have a small one: {čeština}, {český}.</li><li>Practise writing small letters by hand, a little every day.</li></ul>",
+  "exercises": [
+    {"type": "choice", "q": "What does {malé písmeno} mean?", "options": ["small letter", "big letter", "small word"], "answer": 0},
+    {"type": "choice", "q": "Which group of words has a small letter in Czech?", "options": ["days and months", "cities and rivers", "names of people"], "answer": 0, "explain": "For example {pondělí} and {leden}."},
+    {"type": "choice", "q": "My name is Eva Nováková. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Moje jméno je Eva Nováková.</b>", "<b lang=\"cs\">Moje jméno je eva nováková.</b>"], "answer": 0, "explain": "Names of people have big letters: {Moje jméno je Eva Nováková.}"},
+    {"type": "choice", "q": "It is Tuesday today. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Dnes je Úterý.</b>", "<b lang=\"cs\">Dnes je úterý.</b>"], "answer": 1, "explain": "Days of the week are small: {Dnes je úterý.}"},
+    {"type": "match", "q": "Match the day with its meaning.", "pairs": [["pondělí", "Monday"], ["středa", "Wednesday"], ["čtvrtek", "Thursday"], ["pátek", "Friday"], ["sobota", "Saturday"], ["neděle", "Sunday"]]},
+    {"type": "choice", "q": "The biggest city in the Czech Republic is Prague. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Největší město v české republice je praha.</b>", "<b lang=\"cs\">Největší město v České republice je Praha.</b>"], "answer": 1, "explain": "Names of countries and cities have a big letter: {Největší město v České republice je Praha.}"},
+    {"type": "choice", "q": "The river Nile is in Africa. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Řeka Nil je v Africe.</b>", "<b lang=\"cs\">Řeka nil je v africe.</b>"], "answer": 0, "explain": "Names of rivers and continents have a big letter: {Řeka Nil je v Africe.}"},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "Dnes je čtvrtek.", "options": ["{Dnes je čtvrtek.}", "{Dnes je pátek.}", "{Dnes je středa.}"], "answer": 0},
+    {"type": "choice", "q": "The first month of the year is January. Which sentence is written correctly?", "options": ["<b lang=\"cs\">První měsíc roku je Leden.</b>", "<b lang=\"cs\">První měsíc roku je leden.</b>"], "answer": 1, "explain": "Months are small: {První měsíc roku je leden.}"},
+    {"type": "choice", "q": "The autumn starts in September. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Podzim začíná v září.</b>", "<b lang=\"cs\">Podzim začíná v Září.</b>"], "answer": 0, "explain": "Months are small: {Podzim začíná v září.}"},
+    {"type": "choice", "q": "Božena Němcová wrote the book Grandmother. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Božena němcová napsala knihu babička.</b>", "<b lang=\"cs\">Božena Němcová napsala knihu Babička.</b>"], "answer": 1, "explain": "Surnames and names of books have a big letter: {Božena Němcová napsala knihu Babička.}"},
+    {"type": "choice", "q": "I am going by metro. The name of my station means “main railway station”. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Jedu metrem na stanici Hlavní nádraží.</b>", "<b lang=\"cs\">Jedu metrem na stanici hlavní nádraží.</b>", "<b lang=\"cs\">Jedu metrem na stanici Hlavní Nádraží.</b>"], "answer": 0, "explain": "It is the name of a station, and only the first word is big: {Jedu metrem na stanici Hlavní nádraží.}"},
+    {"type": "choice", "q": "How do you write the name of the Czech National Bank?", "options": ["<b lang=\"cs\">Česká Národní Banka</b>", "<b lang=\"cs\">česká národní banka</b>", "<b lang=\"cs\">Česká národní banka</b>"], "answer": 2, "explain": "Only the first word is big: {Česká národní banka}."},
+    {"type": "choice", "q": "I am a Czech man. Which sentence is written correctly?", "options": ["<b lang=\"cs\">Jsem Čech.</b>", "<b lang=\"cs\">Jsem čech.</b>"], "answer": 0, "explain": "A person from a country has a big letter: {Jsem Čech.}"},
+    {"type": "choice", "q": "It is a Czech book. Which sentence is written correctly?", "options": ["<b lang=\"cs\">To je Česká kniha.</b>", "<b lang=\"cs\">To je česká kniha.</b>"], "answer": 1, "explain": "The adjective {český} has a small letter: {To je česká kniha.}"},
+    {"type": "choice", "q": "Translate: the Czech Republic", "options": ["{Česká republika}", "{Česká televize}", "{Česká národní banka}"], "answer": 0},
+    {"type": "listen", "q": "Listen and choose what you heard.", "say": "červenec", "options": ["{červen}", "{červenec}", "{březen}"], "answer": 1, "explain": "{červenec} is July, {červen} is June."},
+    {"type": "type", "q": "Type the Czech word for “Monday”. Remember the small letter.", "answer": ["pondělí"], "explain": "{pondělí}"},
+    {"type": "type", "q": "Type the Czech word for “January”. Remember the small letter.", "answer": ["leden"], "explain": "{leden}"},
+    {"type": "type", "q": "Translate into Czech: It is Saturday today. ({dnes} means today)", "answer": ["Dnes je sobota", "Je dnes sobota"], "explain": "{Dnes je sobota.}"}
+  ]
+}

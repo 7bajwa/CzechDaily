@@ -1,0 +1,392 @@
+{
+  "title": "Neuter nouns: four groups",
+  "topic": "Nouns and plural",
+  "intro": "{Dobrý den!} You have divided masculine and feminine nouns into groups. Today we finish with the <b>neuter</b> nouns, the {to} words. There are four groups again, and the good news is that in two of them the plural is exactly the same as the singular. You will also find out why two eggs and two tomatoes behave differently in Czech.",
+  "goals": [
+    "Divide neuter nouns into four groups: {město}, {moře}, {kuře} and {stavení}",
+    "Make the plural: {města}, {moře}, {kuřata}, {stavení}",
+    "Know the difference between {vejce} and {rajče}",
+    "Count two things with {dvě}: {dvě auta}, {dvě kafe}"
+  ],
+  "sections": [
+    {
+      "h": "Four pattern words",
+      "html": "<table><thead><tr><th>Group</th><th>The noun ends in</th><th>Plural</th><th>Example</th></tr></thead><tbody><tr><td>{město}, town</td><td>-o</td><td>-a</td><td>{město} - {města}</td></tr><tr><td>{moře}, sea</td><td>-e or -ě</td><td>no change</td><td>{moře} - {moře}</td></tr><tr><td>{kuře}, chicken</td><td>-e or -ě</td><td>-ata</td><td>{kuře} - {kuřata}</td></tr><tr><td>{stavení}, building</td><td>long -í</td><td>no change</td><td>{stavení} - {stavení}</td></tr></tbody></table><p>One neuter thing is {jedno} and two neuter things are {dvě}: {jedno město}, {dvě města}. So {dvě} is the same as with feminine nouns.</p>"
+    },
+    {
+      "h": "Group 1: {město}, words ending in -o",
+      "html": "<p>Take away <b>-o</b> and add <b>-a</b>. This is a very regular group.</p><table><thead><tr><th>One</th><th>More than one</th><th>English</th></tr></thead><tbody><tr><td>{město}</td><td>{města}</td><td>town, towns</td></tr><tr><td>{jídlo}</td><td>{jídla}</td><td>food or meal, meals</td></tr><tr><td>{jméno}</td><td>{jména}</td><td>name, names</td></tr><tr><td>{auto}</td><td>{auta}</td><td>car, cars</td></tr><tr><td>{jablko}</td><td>{jablka}</td><td>apple, apples</td></tr><tr><td>{číslo}</td><td>{čísla}</td><td>number, numbers</td></tr></tbody></table><div class=\"tip\">Be careful: a word ending in -a is not always feminine singular. {žena} is one woman, but {auta} are two or more cars. Look at the words around it: {To je žena.} but {To jsou auta.}</div>"
+    },
+    {
+      "h": "Group 2: {moře}, no change",
+      "html": "<p>These nouns end in <b>-e</b> or <b>-ě</b> and their plural is the same as the singular.</p><ul><li>{jedno kafe} - one coffee</li><li>{dvě kafe} - two coffees</li><li>{jedno vejce} - one egg</li><li>{dvě vejce} - two eggs</li><li>{jedno pole} - one field</li><li>{dvě pole} - two fields</li></ul><p>More words in this group: {slunce} sun, {srdce} heart and {odpoledne} afternoon. Words with the ending -iště belong here too: {jedno letiště}, one airport, {dvě letiště}, two airports.</p><p>{nebe}, sky, is also in this group, but we normally use it only in the singular. It has a special, poetic plural {nebesa}, heavens.</p><div class=\"tip\">{kafe} is the everyday, informal word for coffee, and it is neuter. The standard word is {káva}, and it is feminine. So you can order {dvě kafe} or {dvě kávy}.</div>"
+    },
+    {
+      "h": "Group 3: {kuře}, plural in -ata",
+      "html": "<p>These nouns also end in <b>-e</b> or <b>-ě</b>, but the plural is longer. Take away the -e and add <b>-ata</b>. The group contains mainly young animals and a few other common words.</p><table><thead><tr><th>One</th><th>More than one</th><th>English</th></tr></thead><tbody><tr><td>{kuře}</td><td>{kuřata}</td><td>chicken, chickens</td></tr><tr><td>{zvíře}</td><td>{zvířata}</td><td>animal, animals</td></tr><tr><td>{rajče}</td><td>{rajčata}</td><td>tomato, tomatoes</td></tr><tr><td>{dvojče}</td><td>{dvojčata}</td><td>twin, twins</td></tr><tr><td>{kotě}</td><td>{koťata}</td><td>kitten, kittens</td></tr><tr><td>{štěně}</td><td>{štěňata}</td><td>puppy, puppies</td></tr></tbody></table><p>{kotě} and {štěně} look a little different in the plural, but the sound before the ending stays soft: {koťata}, {štěňata}.</p><p>The stress is always on the first syllable: {kuřata}, {rajčata}, {zvířata}.</p>"
+    },
+    {
+      "h": "{vejce} or {rajče}?",
+      "html": "<p>Both words end in -e, both are neuter and both are food. But they are in different groups:</p><ul><li>{jedno vejce}, {dvě vejce} - one egg, two eggs</li><li>{jedno rajče}, {dvě rajčata} - one tomato, two tomatoes</li></ul><p>Look at the letter before the last -e. Neuter words ending in <b>-ce</b> are like {moře}: {vejce}, {slunce}, {srdce}. Neuter words ending in <b>-če</b>, with the hook, are like {kuře}: {rajče}, {dvojče}.</p><div class=\"tip\"><b>A common exception:</b> one child is {dítě}, but children are {děti}. Learn these two words as a pair.</div>"
+    },
+    {
+      "h": "Group 4: {stavení}, words ending in long -í",
+      "html": "<p>The plural is the same as the singular again.</p><ul><li>{jedno nádraží} - one railway station</li><li>{dvě nádraží} - two railway stations</li><li>{jedno zaměstnání} - one job</li><li>{dvě zaměstnání} - two jobs</li></ul><p>You also know {oblečení}, clothes. In Czech it is singular: {To je moje nové oblečení.} And {narození} means birth.</p><p>Many words in this group are activities made from verbs. You use them mostly in the singular:</p><ul><li>{čtení} - reading</li><li>{psaní} - writing</li><li>{plavání} - swimming</li><li>{hraní} - playing</li></ul>"
+    },
+    {
+      "h": "Two mini-dialogues",
+      "html": "<p><b>In a café</b></p><p>- {Dobrý den. Dvě kafe, prosím.}<br>- {Dvě kafe. A jídlo?}<br>- {Dvě vejce, prosím.}<br>- {Dobře, děkuji.}</p><p>Hello. Two coffees, please. Two coffees. And food? Two eggs, please. All right, thank you.</p><p><b>In the kitchen</b></p><p>- {Co je to?}<br>- {To jsou rajčata.}<br>- {A to jsou jablka?}<br>- {Ano, to jsou jablka.}</p><p>What is it? These are tomatoes. And are these apples? Yes, these are apples.</p>"
+    }
+  ],
+  "vocab": [
+    [
+      "město",
+      "town, city",
+      "plural {města}"
+    ],
+    [
+      "jídlo",
+      "food, meal",
+      "plural {jídla}"
+    ],
+    [
+      "jméno",
+      "name",
+      "plural {jména}"
+    ],
+    [
+      "auto",
+      "car",
+      "plural {auta}"
+    ],
+    [
+      "jablko",
+      "apple",
+      "plural {jablka}"
+    ],
+    [
+      "číslo",
+      "number",
+      "plural {čísla}"
+    ],
+    [
+      "moře",
+      "sea",
+      "plural {moře}"
+    ],
+    [
+      "slunce",
+      "sun",
+      "plural {slunce}"
+    ],
+    [
+      "odpoledne",
+      "afternoon",
+      "plural {odpoledne}"
+    ],
+    [
+      "vejce",
+      "egg",
+      "plural {vejce}"
+    ],
+    [
+      "kafe",
+      "coffee (informal)",
+      "plural {kafe}"
+    ],
+    [
+      "pole",
+      "field",
+      "plural {pole}"
+    ],
+    [
+      "nebe",
+      "sky",
+      "normally only singular"
+    ],
+    [
+      "kuře",
+      "chicken",
+      "plural {kuřata}"
+    ],
+    [
+      "rajče",
+      "tomato",
+      "plural {rajčata}"
+    ],
+    [
+      "dvojče",
+      "twin",
+      "plural {dvojčata}"
+    ],
+    [
+      "zvíře",
+      "animal",
+      "plural {zvířata}"
+    ],
+    [
+      "stavení",
+      "building, farmhouse",
+      "plural {stavení}"
+    ],
+    [
+      "nádraží",
+      "railway station",
+      "plural {nádraží}"
+    ],
+    [
+      "zaměstnání",
+      "job",
+      "plural {zaměstnání}"
+    ],
+    [
+      "narození",
+      "birth",
+      "mostly singular"
+    ],
+    [
+      "čtení",
+      "reading",
+      "mostly singular"
+    ],
+    [
+      "psaní",
+      "writing",
+      "mostly singular"
+    ],
+    [
+      "plavání",
+      "swimming",
+      "mostly singular"
+    ],
+    [
+      "hraní",
+      "playing",
+      "mostly singular"
+    ]
+  ],
+  "summary": "<ul><li>Group {město}: -o changes to -a. {auto} - {auta}.</li><li>Group {moře}: the plural is the same. {jedno vejce}, {dvě vejce}.</li><li>Group {kuře}: the plural ends in -ata. {rajče} - {rajčata}, {zvíře} - {zvířata}.</li><li>Group {stavení}: the plural is the same. {jedno nádraží}, {dvě nádraží}.</li><li>Neuter words in -ce are like {moře}, words in -če are like {kuře}.</li><li>An exception: {dítě} - {děti}.</li></ul>",
+  "exercises": [
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "jablka",
+      "options": [
+        "{jablko}",
+        "{jablka}",
+        "{jídla}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match",
+      "q": "Match the plural with its meaning.",
+      "pairs": [
+        [
+          "města",
+          "towns"
+        ],
+        [
+          "auta",
+          "cars"
+        ],
+        [
+          "zvířata",
+          "animals"
+        ],
+        [
+          "jména",
+          "names"
+        ],
+        [
+          "rajčata",
+          "tomatoes"
+        ]
+      ]
+    },
+    {
+      "type": "choice",
+      "q": "Which pattern word is in the same group as {číslo}, number: {město}, {moře}, {kuře} or {stavení}?",
+      "options": [
+        "{město}",
+        "{moře}",
+        "{kuře}",
+        "{stavení}"
+      ],
+      "answer": 0,
+      "shuffle": false,
+      "explain": "{číslo} ends in -o: {číslo} - {čísla}."
+    },
+    {
+      "type": "choice",
+      "q": "Which pattern word is in the same group as {dvojče}, twin: {město}, {moře}, {kuře} or {stavení}?",
+      "options": [
+        "{město}",
+        "{moře}",
+        "{kuře}",
+        "{stavení}"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "{dvojče} - {dvojčata}."
+    },
+    {
+      "type": "choice",
+      "q": "Which pattern word is in the same group as {nádraží}, railway station: {město}, {moře}, {kuře} or {stavení}?",
+      "options": [
+        "{město}",
+        "{moře}",
+        "{kuře}",
+        "{stavení}"
+      ],
+      "answer": 3,
+      "shuffle": false,
+      "explain": "It ends in long -í."
+    },
+    {
+      "type": "choice",
+      "q": "Which pattern word is in the same group as {vejce}, egg: {město}, {moře}, {kuře} or {stavení}?",
+      "options": [
+        "{město}",
+        "{moře}",
+        "{kuře}",
+        "{stavení}"
+      ],
+      "answer": 1,
+      "shuffle": false,
+      "explain": "{jedno vejce}, {dvě vejce}. Words in -ce are like {moře}."
+    },
+    {
+      "type": "choice",
+      "q": "Which pattern word is in the same group as {plavání}, swimming: {město}, {moře}, {kuře} or {stavení}?",
+      "options": [
+        "{město}",
+        "{moře}",
+        "{kuře}",
+        "{stavení}"
+      ],
+      "answer": 3,
+      "shuffle": false,
+      "explain": "It ends in long -í."
+    },
+    {
+      "type": "choice",
+      "q": "Which pattern word is in the same group as {zvíře}, animal: {město}, {moře}, {kuře} or {stavení}?",
+      "options": [
+        "{město}",
+        "{moře}",
+        "{kuře}",
+        "{stavení}"
+      ],
+      "answer": 2,
+      "shuffle": false,
+      "explain": "{zvíře} - {zvířata}."
+    },
+    {
+      "type": "listen",
+      "q": "Listen and choose what you heard.",
+      "say": "dvě kuřata",
+      "options": [
+        "{jedno kuře}",
+        "{dvě rajčata}",
+        "{dvě kuřata}"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "What is the plural of {auto}, car?",
+      "options": [
+        "{auty}",
+        "{auta}",
+        "{autata}"
+      ],
+      "answer": 1,
+      "explain": "-o changes to -a."
+    },
+    {
+      "type": "choice",
+      "q": "What is the plural of {rajče}, tomato?",
+      "options": [
+        "{rajče}",
+        "{rajča}",
+        "{rajčata}"
+      ],
+      "answer": 2,
+      "explain": "{rajče} is in the group {kuře}."
+    },
+    {
+      "type": "choice",
+      "q": "Translate: two eggs",
+      "options": [
+        "{dvě vejce}",
+        "{dvě vejčata}",
+        "{dvě vejca}"
+      ],
+      "answer": 0,
+      "explain": "The plural of {vejce} is the same as the singular."
+    },
+    {
+      "type": "choice",
+      "q": "In which two groups is the plural the same as the singular?",
+      "options": [
+        "{město} and {kuře}",
+        "{moře} and {stavení}",
+        "{kuře} and {moře}"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "type",
+      "q": "Write the plural of {jméno}, name.",
+      "answer": [
+        "jména"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Write the plural of {zvíře}, animal.",
+      "answer": [
+        "zvířata"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Write the plural of {město}, town.",
+      "answer": [
+        "města"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Complete with the right form of {jablko}: <b lang=\"cs\">dvě ___</b>",
+      "answer": [
+        "jablka"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Complete with the right form of {kafe}: <b lang=\"cs\">Dvě ___, prosím.</b>",
+      "answer": [
+        "kafe"
+      ],
+      "explain": "The plural of {kafe} is the same: {Dvě kafe, prosím.}"
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: two railway stations",
+      "answer": [
+        "dvě nádraží"
+      ]
+    },
+    {
+      "type": "type",
+      "q": "Translate into Czech: These are tomatoes.",
+      "answer": [
+        "To jsou rajčata",
+        "Tohle jsou rajčata",
+        "Toto jsou rajčata"
+      ]
+    }
+  ]
+}
